@@ -490,7 +490,7 @@ html, body {
 .card-equation.is-typeset .katex-html,
 #inspector-equation.is-typeset .katex-html,
 .print-eq.is-typeset .katex-html {
-    white-space: normal;
+    white-space: nowrap;
     text-align: left;
     max-width: 100%;
 }

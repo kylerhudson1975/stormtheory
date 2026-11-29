@@ -622,7 +622,27 @@ const TAXONOMY_DATA = {
    Kingdoms 4–6 are marked as counterfeit indeterminism by id only. */
 
 const EQUATION_TEX = {
-  "kingdom-7": "\\begin{aligned}\\mathcal{L}_{\\mathrm{coh}} &= \\tfrac{1}{2} \\rho_C(\\sigma,\\Omega)\\,(\\partial_t C)^{2} \\\\&\\quad -\\bigl[(\\kappa(\\sigma)/2)\\,|\\nabla C|^{2} \\\\&\\qquad - (\\alpha(\\sigma,\\Omega)/2)\\,C^{2} \\\\&\\qquad + (\\beta/4)\\,C^{4} + \\mu(\\sigma)\\,C \\\\&\\qquad - \\lambda(\\sigma,\\Omega)\\,\\rho_F C \\\\&\\qquad + \\mathcal{I}[C,\\rho_F]\\bigr]\\end{aligned}"
+  "fw-1b-2": "|\\delta x(t)| \\approx |\\delta x(0)|\\, e^{\\lambda t} \\quad (\\lambda > 0)",
+  "phylum-1c": "\\partial_u F^{uv} = \\mu_0 J^v,\\quad \\partial_{[\\alpha} F_{\\beta\\gamma]} = 0",
+  "fw-2a-1": "x^{\\prime u} = \\Lambda^u_{\\,v} x^v,\\quad \\eta_{uv}\\Lambda^u_{\\alpha}\\Lambda^v_{\\beta} = \\eta_{\\alpha\\beta}",
+  "fw-2b-1": "d^2 x^u/d\\tau^2 + \\Gamma^u_{\\alpha\\beta}\\,(dx^\\alpha/d\\tau)(dx^\\beta/d\\tau) = 0",
+  "phylum-3a": "|\\Psi(t)\\rangle = e^{-i\\hat{H}t/\\hbar}\\,|\\Psi(0)\\rangle",
+  "fw-3a-1": "\\begin{aligned}&\\hat{U}_{\\mathrm{total}}|\\psi\\rangle_{\\mathrm{sys}}\\otimes|E_0\\rangle_{\\mathrm{env}} \\\\&\\quad = \\sum c_i |\\psi_i\\rangle_{\\mathrm{sys}}\\otimes|E_i\\rangle_{\\mathrm{env}}\\end{aligned}",
+  "fw-3c-1": "\\mathcal{L}_{\\mathrm{YM}} = -\\tfrac{1}{4} F^{uv}_a F^a_{\\mu\\nu} + \\bar{\\psi}(i\\gamma^u D_u - m)\\psi",
+  "fw-4b-1": "\\lambda_{\\mathrm{macro}} \\approx N \\cdot \\lambda_{\\mathrm{micro}}",
+  "fw-4b-2": "\\tau \\approx \\hbar / E_G",
+  "phylum-5b": "\\begin{aligned}\\langle e^{-\\beta W}\\rangle &= e^{-\\beta\\Delta F}, \\\\dS &= d_i S + d_e S \\quad (d_i S \\ge 0)\\end{aligned}",
+  "fw-5b-2": "P(+\\Delta S)/P(-\\Delta S) = e^{\\Delta S/k_{\\mathrm{B}}}",
+  "phylum-5c": "\\delta x(t) \\approx \\delta x(0)\\, e^{\\lambda t} \\quad (\\lambda > 0)",
+  "phylum-6a": "P(n) = (\\rho V)^n e^{-\\rho V}/n!",
+  "domain-indeterminism": "\\begin{aligned}dX_t &= (\\alpha\\, X_t - \\beta\\, X_t^3 + \\sum \\gamma_i X_t^{i})\\,dt \\\\&\\quad + \\sigma X_t\\,dW_t\\end{aligned}",
+  "kingdom-7": "\\begin{aligned}\\mathcal{L}_{\\mathrm{coh}} &= \\tfrac{1}{2} \\rho_C(\\sigma,\\Omega)\\,(\\partial_t C)^{2} \\\\&\\quad -\\bigl[(\\kappa(\\sigma)/2)\\,|\\nabla C|^{2} \\\\&\\qquad - (\\alpha(\\sigma,\\Omega)/2)\\,C^{2} \\\\&\\qquad + (\\beta/4)\\,C^{4} + \\mu(\\sigma)\\,C \\\\&\\qquad - \\lambda(\\sigma,\\Omega)\\,\\rho_F C \\\\&\\qquad + \\mathcal{I}[C,\\rho_F]\\bigr]\\end{aligned}",
+  "phylum-7a": "\\begin{aligned}dX_t &= (\\alpha\\, X_t - \\beta\\, X_t^3 + \\sum \\gamma_i X_t^{i})\\,dt \\\\&\\quad + \\sigma X_t\\,dW_t; \\\\\\tau &= C/\\sigma_{\\mathrm{local}}\\end{aligned}",
+  "fw-7a-1": "\\begin{aligned}&\\sigma > 0\\text{ everywhere}; \\\\&C(X) > 0 \\iff \\\\&\\quad\\text{local self-maintenance}; \\\\&\\tau(X) = C(X)/\\sigma_{\\mathrm{local}}\\end{aligned}",
+  "fw-7a-2": "\\begin{aligned}\\mathcal{L}_{\\mathrm{coh}} &= \\tfrac{1}{2} \\rho_C (\\partial_t C)^{2} \\\\&\\quad -\\bigl[\\kappa(\\sigma)/2\\,|\\nabla C|^{2} + V(C;\\sigma,\\Omega) \\\\&\\qquad - \\lambda \\rho_F C + \\mathcal{J}\\bigr]\\end{aligned}",
+  "phylum-7b": "\\begin{aligned}&G_{\\mu\\nu}(g^{(\\sigma)}) + (\\sigma/C)\\,dW_{\\mu\\nu} \\\\&\\quad = 8\\pi T_{\\mu\\nu} + O(\\sigma^2/C^2); \\\\&\\Phi = C_{\\mathrm{env}}/(C_{\\mathrm{env}}+\\sigma)\\end{aligned}",
+  "fw-7b-1": "\\begin{aligned}&G_{\\mu\\nu}(g^{(\\sigma)}) + \\sigma\\,dW_{\\mu\\nu}/C \\\\&\\quad = 8\\pi T_{\\mu\\nu} + O(\\sigma^2/C^2); \\\\&\\lim_{C\\to 0} K = 0\\end{aligned}",
+  "fw-7b-2": "\\begin{aligned}F &= -m\\nabla\\Phi_{\\mathrm{coh}} + F_{\\mathrm{stoch}}; \\\\\\Phi_{\\mathrm{coh}} &= \\Phi_{\\mathrm{N}}\\cdot\\Phi(C_{\\mathrm{env}},\\sigma)\\end{aligned}",
 };
 
 const COUNTERFEIT_KINGDOM_IDS = ["kingdom-4", "kingdom-5", "kingdom-6"];
