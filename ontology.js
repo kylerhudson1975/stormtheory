@@ -621,6 +621,10 @@ const TAXONOMY_DATA = {
    Node titles, premises, equations, and figures are Kyle's and are not edited here.
    Kingdoms 4–6 are marked as counterfeit indeterminism by id only. */
 
+const EQUATION_TEX = {
+  "kingdom-7": "\\begin{aligned}\\mathcal{L}_{\\mathrm{coh}} &= \\tfrac{1}{2} \\rho_C(\\sigma,\\Omega)\\,(\\partial_t C)^{2} \\\\&\\quad -\\bigl[(\\kappa(\\sigma)/2)\\,|\\nabla C|^{2} \\\\&\\qquad - (\\alpha(\\sigma,\\Omega)/2)\\,C^{2} \\\\&\\qquad + (\\beta/4)\\,C^{4} + \\mu(\\sigma)\\,C \\\\&\\qquad - \\lambda(\\sigma,\\Omega)\\,\\rho_F C \\\\&\\qquad + \\mathcal{I}[C,\\rho_F]\\bigr]\\end{aligned}"
+};
+
 const COUNTERFEIT_KINGDOM_IDS = ["kingdom-4", "kingdom-5", "kingdom-6"];
 
 const state = {
@@ -645,6 +649,30 @@ const CARD_WIDTH = 340;
 const HORIZONTAL_GAP = 94;
 const VERTICAL_GAP = 22;
 const CANVAS_PADDING = 120;
+
+function renderEquation(el, node, fontPx) {
+  const tex = EQUATION_TEX[node.id];
+  el.classList.toggle("is-typeset", !!tex);
+  if (!tex || typeof katex === "undefined") {
+    el.textContent = node.equation;
+    return;
+  }
+  if (fontPx) el.style.fontSize = `${fontPx}px`;
+  try {
+    katex.render(tex, el, {
+      throwOnError: false,
+      displayMode: false,
+      output: "html",
+      strict: "ignore",
+      trust: false,
+      maxSize: 24,
+      fleqn: true
+    });
+  } catch (err) {
+    el.classList.remove("is-typeset");
+    el.textContent = node.equation;
+  }
+}
 
 const viewportEl = document.getElementById("viewport");
 const worldEl = document.getElementById("world");
@@ -980,7 +1008,7 @@ function buildCardElement(node, hasChildren, isExpanded, isInteractive = true) {
 
   const eqBox = document.createElement("div");
   eqBox.className = "card-equation font-math";
-  eqBox.textContent = node.equation;
+  renderEquation(eqBox, node);
   body.appendChild(eqBox);
 
   const figuresEl = document.createElement("div");
@@ -1087,7 +1115,7 @@ function renderInspector() {
 
   inspectorRankBadgeEl.textContent = node.rank;
   inspectorTitleEl.textContent = node.title;
-  inspectorEquationEl.textContent = node.equation;
+  renderEquation(inspectorEquationEl, node, 18);
   inspectorFiguresEl.textContent = node.figures;
   inspectorPremiseEl.textContent = node.premise;
 
@@ -1310,7 +1338,7 @@ function walkPrint(node, depth) {
 
   const eq = document.createElement("dd");
   eq.className = "print-eq";
-  eq.textContent = node.equation;
+  renderEquation(eq, node, 13);
   block.appendChild(eq);
   const fig = document.createElement("dd");
   fig.textContent = "Key figures: " + node.figures;
@@ -1578,6 +1606,13 @@ async function start() {
   if (document.fonts && document.fonts.ready) {
     try {
       await document.fonts.ready;
+      await Promise.all([
+        document.fonts.load("16px KaTeX_Main"),
+        document.fonts.load("italic 16px KaTeX_Math"),
+        document.fonts.load("16px KaTeX_Caligraphic"),
+        document.fonts.load("16px KaTeX_Size1"),
+        document.fonts.load("16px KaTeX_AMS")
+      ]);
     } catch (err) {
       /* continue with fallback metrics */
     }

@@ -27,6 +27,7 @@ html, body {
     color: var(--fg);
     font-family: Inter, system-ui, sans-serif;
     line-height: 1.5;
+    font-synthesis: none;
 }
 
 .hidden { display: none !important; }
@@ -458,6 +459,49 @@ html, body {
 .taxon-card.indeterminism .card-equation { color: #e8dcc8; }
 .taxon-card.counterfeit .card-equation,
 .taxon-card.counterfeit-line .card-equation { color: #cfc4b0; }
+
+/* Properly typeset Storm Theory equations (KaTeX). Others keep the original Garamond italic. */
+.card-equation.is-typeset,
+#inspector-equation.is-typeset,
+.print-eq.is-typeset {
+    font-style: normal;
+    font-synthesis: none;
+    font-family: inherit;
+}
+.card-equation.is-typeset .katex,
+#inspector-equation.is-typeset .katex,
+.print-eq.is-typeset .katex,
+.card-equation.is-typeset .katex *,
+#inspector-equation.is-typeset .katex *,
+.print-eq.is-typeset .katex * {
+    font-synthesis: none !important;
+    color: inherit;
+}
+.card-equation.is-typeset .katex,
+#inspector-equation.is-typeset .katex {
+    font-size: 1.05em;
+    line-height: 1.45;
+}
+.card-equation.is-typeset,
+#inspector-equation.is-typeset,
+.print-eq.is-typeset {
+    overflow: visible;
+}
+.card-equation.is-typeset .katex-html,
+#inspector-equation.is-typeset .katex-html,
+.print-eq.is-typeset .katex-html {
+    white-space: normal;
+    text-align: left;
+    max-width: 100%;
+}
+#inspector-equation.is-typeset {
+    font-size: 18px;
+}
+@media print {
+    .print-eq.is-typeset,
+    .print-eq.is-typeset .katex,
+    .print-eq.is-typeset .katex * { color: #000; font-style: normal; }
+}
 
 .card-figures {
     margin-top: 7px;
