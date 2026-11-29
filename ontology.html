@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ontology of Physical Reality: a taxonomy of determinism and indeterminism, and the place of Storm Theory. By Kyle R. Hudson.">
+    <meta name="robots" content="index, follow">
+    <title>Ontology of Physical Reality • Storm Theory</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ontology.css">
+</head>
+<body>
+    <a class="skip-link" href="#workspace">Skip to taxonomy</a>
+
+    <header class="site-chrome">
+        <div class="brand-block">
+            <a class="wordmark" href="index.html" title="Back to Storm Theory">Storm Theory <span class="sigma-mark">σ</span></a>
+            <div class="title-block">
+                <h1>Ontology of Physical Reality</h1>
+                <p class="hint">Determinism vs. Indeterminism &nbsp;·&nbsp; Drag to pan &nbsp;·&nbsp; Scroll to zoom &nbsp;·&nbsp; Arrow keys to move &nbsp;·&nbsp; Enter to expand</p>
+            </div>
+        </div>
+
+        <div class="controls" role="toolbar" aria-label="Taxonomy controls">
+            <div class="search-wrap">
+                <label class="visually-hidden" for="search-input">Search the taxonomy</label>
+                <input id="search-input" type="search" placeholder="Search the taxonomy…" autocomplete="off">
+                <button id="btn-clear-search" type="button" class="hidden text-btn" title="Clear search" aria-label="Clear search">&times;</button>
+            </div>
+            <button id="btn-expand-all" type="button" class="ctrl">Expand All</button>
+            <button id="btn-collapse-kingdoms" type="button" class="ctrl">Collapse to Kingdoms</button>
+            <div class="ctrl-group zoom-group" aria-label="Zoom">
+                <button id="btn-zoom-out" type="button" class="ctrl" title="Zoom out" aria-label="Zoom out">−</button>
+                <span id="zoom-readout" aria-live="polite">100%</span>
+                <button id="btn-zoom-in" type="button" class="ctrl" title="Zoom in" aria-label="Zoom in">+</button>
+            </div>
+            <button id="btn-reset-view" type="button" class="ctrl">Reset View</button>
+            <button id="btn-copy-outline" type="button" class="ctrl-primary">Copy Full Outline</button>
+        </div>
+    </header>
+
+    <div id="toast-banner" role="status" aria-live="polite" class="hidden"></div>
+
+    <div id="workspace" class="workspace">
+        <main id="viewport" class="viewport" tabindex="0" aria-label="Taxonomy canvas. Drag to pan, scroll to zoom.">
+            <div class="legend" aria-hidden="false">
+                <div class="legend-row">
+                    <span class="legend-item"><i class="swatch swatch-root"></i> Pre-Physics Ontology</span>
+                    <span class="legend-rule"></span>
+                    <span class="legend-item"><i class="swatch swatch-det"></i> Domain I: Determinism</span>
+                    <span class="legend-rule"></span>
+                    <span class="legend-item"><i class="swatch swatch-ind"></i> Domain II: Indeterminism</span>
+                    <span id="search-match-pill" class="search-pill hidden"></span>
+                </div>
+                <div class="legend-row">
+                    <span class="legend-item legend-counterfeit"><i class="swatch swatch-counterfeit"></i> Kingdoms 4–6 · Counterfeit indeterminism — apparent openness, determined ground</span>
+                </div>
+            </div>
+            <div id="world">
+                <svg id="connector-svg" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+                <div id="nodes-layer"></div>
+            </div>
+        </main>
+
+        <aside id="inspector" aria-label="Selected taxon">
+            <div class="inspector-head">
+                <span id="inspector-rank-badge" class="rank-badge">Pre-Physics Root</span>
+                <button id="btn-copy-node" type="button" class="ctrl">Copy Selected Node</button>
+            </div>
+            <p id="inspector-counterfeit" class="counterfeit-label hidden">Counterfeit indeterminism</p>
+            <h2 id="inspector-title">Ontology of Physical Reality</h2>
+
+            <div class="inspector-section">
+                <h3>Taxonomic Lineage Path</h3>
+                <p id="inspector-lineage"></p>
+            </div>
+            <div class="inspector-section">
+                <h3>Mathematical Signature / Core Equation</h3>
+                <p id="inspector-equation" class="font-math"></p>
+            </div>
+            <div class="inspector-section">
+                <h3>Key Thinkers / Formulators</h3>
+                <p id="inspector-figures"></p>
+            </div>
+            <div class="inspector-section">
+                <h3>Ontological &amp; Physical Premise</h3>
+                <p id="inspector-premise"></p>
+            </div>
+            <div class="inspector-actions">
+                <button id="btn-inspector-toggle" type="button" class="ctrl hidden">Expand Branch</button>
+                <span id="inspector-child-count"></span>
+            </div>
+        </aside>
+    </div>
+
+    <section id="mobile-outline" class="mobile-outline" aria-label="Taxonomy outline"></section>
+
+    <section id="print-outline" class="print-outline" aria-hidden="true"></section>
+
+    <script src="ontology.js" defer></script>
+</body>
+</html>
