@@ -1296,5 +1296,221 @@
         "url": "https://arxiv.org/abs/0911.5004"
       }
     ]
+  },
+  "phylum-7a": {
+    "quotes": [
+      {
+        "text": "This equation defines the fundamental dynamical form for any coherent entity Xₜ persisting within an indeterministic substrate.",
+        "cite": "Kyle R. Hudson, Storm Theory: σ, Coherence, and the End of Singularities (2026), ch. 0, p. 13."
+      },
+      {
+        "text": "The stochastic term is not the perturbation. It is the ground. The deterministic term is the exception— the local achievement of coherence.",
+        "cite": "Hudson, Storm Theory (2026), ch. 0, p. 13."
+      },
+      {
+        "text": "No form persists by metaphysical guarantee. There are no absolute laws of stability. Existence is not static. Persistence is an achievement.",
+        "cite": "Hudson, Storm Theory (2026), ch. 0, p. 16."
+      }
+    ],
+    "footnotes": [
+      "Page numbers refer to the 2026 edition of Storm Theory: σ, Coherence, and the End of Singularities. The first two quotations immediately follow the Storm Equation on p. 13, which is the equation written on this phylum (together with the persistence ratio τ = C / σ_local, introduced in the same chapter). In the original, “It is the ground.” is set in bold, and an em dash with a following space appears in “the exception— the local achievement of coherence.”",
+      "The third quotation joins four consecutive bullet points under the heading “0.5 Consequence,” after “Since σ → ∞ :”. In the original, “no absolute laws of stability” and “achievement” are set in bold. The seven axioms, including “There is no zero-noise universe and no perfectly deterministic system,” are quoted on the Seven Axioms node rather than repeated here."
+    ],
+    "sources": [
+      {
+        "label": "Storm Theory: σ, Coherence, and the End of Singularities (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory.pdf"
+      },
+      {
+        "label": "Storm Theory: Further Derivations (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory-Further-Derivations.pdf"
+      }
+    ]
+  },
+  "fw-7a-1": {
+    "quotes": [
+      {
+        "text": "Being is ontically stochastic. Reality is not grounded in order, law, symmetry, or purpose. σ > 0 everywhere, always. There is no zero-noise universe and no perfectly deterministic system. Being is activity.",
+        "cite": "Kyle R. Hudson, Storm Theory: σ, Coherence, and the End of Singularities (2026), Appendix B, Axiom 1, p. 170."
+      },
+      {
+        "text": "Coherence is self-maintenance, not guaranteed structure. No entity persists because it \"must.\" Every entity persists only while it is actively repairing itself against σ.",
+        "cite": "Hudson, Storm Theory (2026), Appendix B, Axiom 2, p. 170."
+      },
+      {
+        "text": "Time is the endurance of identity in the presence of σ. Time does not \"flow.\" Entities either continue to be themselves - or they dissolve.",
+        "cite": "Hudson, Storm Theory (2026), Appendix B, Axiom 3, p. 170."
+      },
+      {
+        "text": "Nothing disappears. What ends is the ability to maintain difference.",
+        "cite": "Hudson, Storm Theory (2026), Appendix B, Axiom 4, p. 171."
+      },
+      {
+        "text": "Gravity is the migration of identity toward stability.",
+        "cite": "Hudson, Storm Theory (2026), Appendix B, Axiom 5, p. 171."
+      },
+      {
+        "text": "This is the core of black holes: Not \"maximum order\" - but maximum erasure. Not a perfect structure - but the absence of one.",
+        "cite": "Hudson, Storm Theory (2026), Appendix B, Axiom 6, p. 171."
+      },
+      {
+        "text": "Agency does not emerge. Agency does not average. Agency does not scale. Everything else behaves; a person chooses.",
+        "cite": "Hudson, Storm Theory (2026), Appendix B, Axiom 7, p. 172."
+      }
+    ],
+    "footnotes": [
+      "Page numbers refer to the 2026 edition. The quotations are from Appendix B, “The 7 Axioms of Storm Theory,” pp. 170–172. Straight double quotation marks, and the spaced hyphens in “themselves - or they dissolve” and “order\" - but maximum erasure,” follow the printing. Several phrases are set in bold in the original, including “σ > 0 everywhere, always,” “the endurance of identity,” “the migration of identity toward stability,” the three displayed Agency sentences, and “chooses.” Axiom titles (including the typographic mix of dashes in “Axiom 1 − σ Exists” and “Axiom 2 - …”) are omitted from the quoted sentences and given in the citations.",
+      "The displayed persistence ratio on this node, τ(X) = C(X)/σ_local, is written under Axiom 3 on p. 170. The fuller account of the Storm Equation is quoted on the parent Core Ontic Indeterminacy node."
+    ],
+    "sources": [
+      {
+        "label": "Storm Theory: σ, Coherence, and the End of Singularities (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory.pdf"
+      }
+    ]
+  },
+  "fw-7a-2": {
+    "quotes": [
+      {
+        "text": "The fundamental action governing coherence networks and filament dynamics inside the unbounded ontic fluctuation σ is the Coherence Lagrangian density.",
+        "cite": "Kyle R. Hudson, Storm Theory: σ, Coherence, and the End of Singularities (2026), Derivations, § 5.1, p. 759."
+      },
+      {
+        "text": "This Lagrangian is the fundamental action of Storm Theory.",
+        "cite": "Hudson, Storm Theory (2026), Derivations, § 5.1, p. 759."
+      },
+      {
+        "text": "All identity is knotting in the σ-filament network. Particles are not the foundation. They are what appears when a coherence web compresses into a local, persistent knot.",
+        "cite": "Hudson, Storm Theory (2026), Part III, ch. 1, p. 427."
+      },
+      {
+        "text": "Particles aren't things. Particles are traffic jams in coherence flow.",
+        "cite": "Hudson, Storm Theory (2026), Part III, ch. 1, p. 441."
+      },
+      {
+        "text": "In Storm Theory, the \"wavefunction\" is not a mysterious mathematical object. It is the shadow-the geometric projection-of something real and ontological:",
+        "cite": "Hudson, Storm Theory (2026), Part III, ch. 7, p. 601."
+      }
+    ],
+    "footnotes": [
+      "Page numbers refer to the 2026 edition. The first two quotations frame the displayed Coherence Lagrangian on p. 759. In the same passage, 𝒥[C, ρ_F] is defined as encoding higher-order filament interactions. (Part III, p. 399, writes the same slot as ℐ[C, ρ_F]; the node equation follows the later, 𝒥, typography.) In the second sentence, “fundamental” is italic.",
+      "The wavefunction sentence on p. 601 is printed with unspaced hyphens, “shadow-the geometric projection-of,” which are followed exactly; the quotation marks around “wavefunction” are straight. The sentence ends with a colon, after which the book identifies the wavefunction as “A filament's probability-support density across σ-space before geometry emerges.” The phrase “paths of least σ-shear,” used in this node’s premise, is not quoted here; a nearby formulation in Further Derivations, ch. 6, p. 48, calls geodesics “coherence-weighted paths of least action” and “paths of least coherence cost,” which is a related but not identical wording."
+    ],
+    "sources": [
+      {
+        "label": "Storm Theory: σ, Coherence, and the End of Singularities (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory.pdf"
+      },
+      {
+        "label": "Storm Theory: Further Derivations (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory-Further-Derivations.pdf"
+      }
+    ]
+  },
+  "phylum-7b": {
+    "quotes": [
+      {
+        "text": "I placed geometry firmly in fourth-order position: not substance, not substrate, but the emergent language that coherent entities speak while they resist the storm. Spacetime curvature is not fundamental; it is a description that appears only where coherence is sufficient to support it.",
+        "cite": "Kyle R. Hudson, Storm Theory: Further Derivations (2026), ch. 1, p. 2."
+      },
+      {
+        "text": "As coherence drops, Φ → 0 and the metric vanishes smoothly rather than diverging.",
+        "cite": "Hudson, Further Derivations (2026), ch. 1, p. 3."
+      },
+      {
+        "text": "Singularities are impossible; space simply loses its geometric character and returns to undifferentiated σ.",
+        "cite": "Hudson, Further Derivations (2026), ch. 1, p. 3."
+      }
+    ],
+    "footnotes": [
+      "Page numbers refer to the 2026 edition of Storm Theory: Further Derivations. The suppression factor written on this phylum, Φ = C_env / (C_env + σ), is displayed on p. 2 immediately before the second quotation. The third quotation follows a displayed invariant-annihilation limit, lim_(C→0) I = 0, and the sentence “proves that every curvature invariant (Ricci, Kretschmann, Weyl) annihilates to zero rather than diverging,” in which that last clause is set in bold.",
+      "The high-coherence recovery of classical general relativity, and the σ-Einstein field equation itself, are quoted on the σ-Einstein Field Equation node rather than repeated here."
+    ],
+    "sources": [
+      {
+        "label": "Storm Theory: Further Derivations (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory-Further-Derivations.pdf"
+      },
+      {
+        "label": "Storm Theory: σ, Coherence, and the End of Singularities (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory.pdf"
+      }
+    ]
+  },
+  "fw-7b-1": {
+    "quotes": [
+      {
+        "text": "Starting from the two primitives, the Storm Equation and the Coherence Lagrangian, I constructed the σ-dependent metric, varied the Lagrangian with respect to that metric, and obtained the σ-Einstein Field Equation.",
+        "cite": "Kyle R. Hudson, Storm Theory: Further Derivations (2026), ch. 3, p. 22."
+      },
+      {
+        "text": "I showed that this equation recovers classical General Relativity exactly in the high-coherence limit and replaces singularities with soft cores in the low-coherence limit. Curvature invariants remain finite wherever C > 0 and annihilate to zero as C → 0.",
+        "cite": "Hudson, Further Derivations (2026), ch. 3, p. 22."
+      },
+      {
+        "text": "Physically, this means there are no true singularities in Storm Theory. What GR interprets as an infinite-curvature singularity is, in this framework, a region of coherence collapse: a “soft core” where space loses its geometric character and returns to undifferentiated ontic indeterminacy (σ).",
+        "cite": "Hudson, Further Derivations (2026), ch. 3, p. 21."
+      },
+      {
+        "text": "Storm Theory predicts all collapsed objects have soft cores, not singular ones.",
+        "cite": "Hudson, Storm Theory (2026), Part II, ch. 8, p. 388."
+      }
+    ],
+    "footnotes": [
+      "The first two quotations are from Further Derivations, ch. 3, p. 22. Between them the book displays the σ-Einstein Field Equation, G_μν(g^(σ)) + σ dW_μν / C = 8π T_μν + O(σ²/C²), which is the equation written on this node (together with lim_(C→0) K = 0). The typographic quotation marks around “soft core” on p. 21 follow the Further Derivations printing. On p. 388 of the first book, “soft cores” is italic and the surrounding sentence is set in bold.",
+      "A sentence on p. 21 that misspells “General Relativity” is not quoted. The fourth-order status of geometry, and the slogan “Singularities are impossible,” are quoted on the parent Emergent Geometry node."
+    ],
+    "sources": [
+      {
+        "label": "Storm Theory: Further Derivations (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory-Further-Derivations.pdf"
+      },
+      {
+        "label": "Storm Theory: σ, Coherence, and the End of Singularities (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory.pdf"
+      }
+    ]
+  },
+  "fw-7b-2": {
+    "quotes": [
+      {
+        "text": "Gravitation is not the pulling of one mass toward another. Gravitation is not curvature of a background geometry. Gravitation is not a force. Gravitation is: the tendency of structures with lower coherence to lose identity in the presence of structures with higher coherence density.",
+        "cite": "Kyle R. Hudson, Storm Theory: σ, Coherence, and the End of Singularities (2026), ch. 6, p. 45."
+      },
+      {
+        "text": "Coherence gradients, not forces, determine motion.",
+        "cite": "Hudson, Storm Theory (2026), ch. 6, p. 45."
+      },
+      {
+        "text": "Storm Theory resolves this crisis automatically. The effective cosmological constant that appears in the σ-dependent Friedmann equations is suppressed by the same coherence factor Φ that appears everywhere else in the theory:",
+        "cite": "Hudson, Storm Theory: Further Derivations (2026), ch. 9, p. 93."
+      },
+      {
+        "text": "When coherence is high (as it is today on cosmological scales), Φ ≈ 1 and we recover the observed acceleration. When coherence drops (as it did in the early universe or near black-hole horizons), Φ → 0 and the effective vacuum energy is dynamically suppressed. No fine-tuning is required. The storm itself provides the dynamical mechanism that keeps the vacuum energy under control.",
+        "cite": "Hudson, Further Derivations (2026), ch. 9, p. 93."
+      },
+      {
+        "text": "Cosmic redshift does not require space to grow. It only requires Being to get tired.",
+        "cite": "Hudson, Storm Theory (2026), Part IV, p. 635."
+      },
+      {
+        "text": "Redshift is a persistence effect, not a metric expansion.",
+        "cite": "Hudson, Storm Theory (2026), Part IV, p. 635."
+      }
+    ],
+    "footnotes": [
+      "Page numbers refer to the 2026 editions. The first two quotations are from Chapter 6 of the first book, “Gravitation as Coherence Gradient Dynamics.” The displayed definition after “Gravitation is:” is set as a centered block in the original. Axiom 5’s compact line, “Gravity is the migration of identity toward stability,” is quoted on the Seven Axioms node rather than repeated here.",
+      "The third and fourth quotations are from Further Derivations, ch. 9, “The Coherence-Dependent Friedmann Equation,” p. 93. The third quotation ends with a colon, after which the book displays Λ_eff = Λ_bare · Φ(t) = Λ_bare · C(t)/(C(t)+σ(t)); the fourth quotation is the paragraph that immediately follows that equation. This is the book’s resolution of vacuum energy and fine-tuning “without ad-hoc Λ,” as the node’s premise puts it. The redshift sentences are from p. 635 of the first book."
+    ],
+    "sources": [
+      {
+        "label": "Storm Theory: σ, Coherence, and the End of Singularities (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory.pdf"
+      },
+      {
+        "label": "Storm Theory: Further Derivations (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory-Further-Derivations.pdf"
+      }
+    ]
   }
 }
