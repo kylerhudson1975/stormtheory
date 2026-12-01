@@ -1050,16 +1050,17 @@ function buildCardElement(node, hasChildren, isExpanded, isInteractive = true) {
     card.addEventListener("click", (e) => {
       if (e.target.closest(".branch-toggle-btn")) return;
       if (e.target.closest("a.card-title-link")) return;
+      if (pointerGesture && pointerGesture.panned) return;
       const selection = window.getSelection ? window.getSelection().toString() : "";
       if (selection && selection.trim().length > 0) return;
-      selectNode(node.id);
+      selectNode(node.id, { zoom: "click" });
     });
     card.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         if (e.target.classList.contains("branch-toggle-btn")) return;
         e.preventDefault();
-        if (hasChildren && e.key === "Enter") toggleNode(node.id);
-        else selectNode(node.id);
+        if (hasChildren && e.key === "Enter") toggleNode(node.id, { reveal: "center" });
+        else selectNode(node.id, { zoom: "click" });
       }
     });
 
@@ -1073,7 +1074,7 @@ function buildCardElement(node, hasChildren, isExpanded, isInteractive = true) {
       toggleBtn.textContent = isExpanded ? "−" : "+";
       toggleBtn.addEventListener("click", (e) => {
         e.stopPropagation();
-        toggleNode(node.id);
+        toggleNode(node.id, { reveal: "center" });
       });
       card.appendChild(toggleBtn);
     }
@@ -1091,14 +1092,16 @@ function selectNode(id, options = {}) {
     const card = nodesLayerEl.querySelector(`.taxon-card[data-node-id="${CSS.escape(id)}"]`);
     if (card) card.focus({ preventScroll: true });
   }
+  if (options.zoom) revealNode(id, options.zoom, options);
 }
 
-function toggleNode(id) {
+function toggleNode(id, options = {}) {
   if (state.expandedIds.has(id)) state.expandedIds.delete(id);
   else state.expandedIds.add(id);
   state.selectedId = id;
   renderTaxonomy();
   renderMobileOutline();
+  if (options.reveal) revealNode(id, options.reveal, options);
 }
 
 function renderConnectors(minX, minY, totalWidth, totalHeight) {
@@ -1174,10 +1177,13 @@ function renderInspector() {
 const MIN_SCALE = 0.4;
 const MAX_SCALE = 1.8;
 const FOCUS_SCALE = 1;
+const KEYBOARD_ZOOM_IN_BELOW = 0.75;
 const ZOOM_DURATION = 300;
 const WHEEL_ZOOM_DURATION = 220;
+const PAN_CLICK_THRESHOLD = 8;
 
 let zoomAnim = null;
+let pointerGesture = null;
 
 function clampScale(value) {
   return Math.min(MAX_SCALE, Math.max(MIN_SCALE, value));
@@ -1271,6 +1277,31 @@ function targetForNode(id, scale) {
     panX: vw / 2 - (pos.x + pos.width / 2) * s,
     panY: vh / 2 - (pos.y + pos.height / 2) * s
   };
+}
+
+function scaleForReveal(mode) {
+  const current = state.scale;
+  if (mode === "click") {
+    return current >= FOCUS_SCALE ? current : FOCUS_SCALE;
+  }
+  if (mode === "keyboard") {
+    return current < KEYBOARD_ZOOM_IN_BELOW ? FOCUS_SCALE : current;
+  }
+  return current;
+}
+
+function revealNode(id, mode, options = {}) {
+  const target = targetForNode(id, scaleForReveal(mode));
+  if (!target) return;
+  const animate = options.animate !== false && !reduceMotion;
+  if (animate) animateTo(target.scale, target.panX, target.panY, options.duration || ZOOM_DURATION);
+  else {
+    cancelZoomAnim();
+    state.scale = target.scale;
+    state.panX = target.panX;
+    state.panY = target.panY;
+    applyTransform();
+  }
 }
 
 function targetFitView() {
@@ -1502,12 +1533,12 @@ function moveSelection(direction) {
   if (items.length === 0) return;
   const current = state.layoutNodes.get(state.selectedId);
   if (!current) {
-    selectNode(items[0].node.id);
+    selectNode(items[0].node.id, { zoom: "keyboard" });
     return;
   }
   if (direction === "parent") {
     const parent = findParent(TAXONOMY_DATA, state.selectedId);
-    if (parent) selectNode(parent.id);
+    if (parent) selectNode(parent.id, { zoom: "keyboard" });
     return;
   }
   if (direction === "child") {
@@ -1516,9 +1547,9 @@ function moveSelection(direction) {
       if (!state.expandedIds.has(node.id)) {
         toggleNode(node.id);
         const first = node.children[0];
-        if (first) selectNode(first.id);
+        if (first) selectNode(first.id, { zoom: "keyboard" });
       } else {
-        selectNode(node.children[0].id);
+        selectNode(node.children[0].id, { zoom: "keyboard" });
       }
     }
     return;
@@ -1533,7 +1564,7 @@ function moveSelection(direction) {
       direction === "down"
         ? ordered[idx >= 0 ? idx + 1 : 0] || ordered.find((item) => item.y > current.y)
         : ordered[idx > 0 ? idx - 1 : -1] || [...ordered].reverse().find((item) => item.y < current.y);
-    if (next) selectNode(next.node.id);
+    if (next) selectNode(next.node.id, { zoom: "keyboard" });
     return;
   }
 }
@@ -1604,7 +1635,7 @@ function setupControls() {
   inspectorToggleBtn.addEventListener("click", () => {
     const node = findNodeById(TAXONOMY_DATA, state.selectedId);
     if (!node || !node.children || node.children.length === 0) return;
-    toggleNode(node.id);
+    toggleNode(node.id, { reveal: "center" });
   });
 
   viewportEl.addEventListener(
@@ -1622,14 +1653,34 @@ function setupControls() {
   );
 
   viewportEl.addEventListener("mousedown", (e) => {
-    if (e.target.closest(".taxon-card") || e.target.closest(".branch-toggle-btn")) return;
     if (e.button !== 0) return;
+    const onCard = !!e.target.closest(".taxon-card");
+    pointerGesture = {
+      x: e.clientX,
+      y: e.clientY,
+      onCard,
+      panned: false,
+      startPanX: state.panX,
+      startPanY: state.panY
+    };
+    if (onCard) return;
     cancelZoomAnim();
     state.isPanning = true;
     state.panStartX = e.clientX - state.panX;
     state.panStartY = e.clientY - state.panY;
   });
   window.addEventListener("mousemove", (e) => {
+    if (pointerGesture && !pointerGesture.panned) {
+      const dx = e.clientX - pointerGesture.x;
+      const dy = e.clientY - pointerGesture.y;
+      if (Math.hypot(dx, dy) >= PAN_CLICK_THRESHOLD) {
+        pointerGesture.panned = true;
+        cancelZoomAnim();
+        state.isPanning = true;
+        state.panStartX = pointerGesture.x - pointerGesture.startPanX;
+        state.panStartY = pointerGesture.y - pointerGesture.startPanY;
+      }
+    }
     if (!state.isPanning) return;
     state.panX = e.clientX - state.panStartX;
     state.panY = e.clientY - state.panStartY;
@@ -1637,14 +1688,28 @@ function setupControls() {
   });
   window.addEventListener("mouseup", () => {
     state.isPanning = false;
+    const gesture = pointerGesture;
+    window.setTimeout(() => {
+      if (pointerGesture === gesture) pointerGesture = null;
+    }, 0);
   });
 
   let lastTouch = null;
   viewportEl.addEventListener(
     "touchstart",
     (e) => {
-      if (e.target.closest(".taxon-card") || e.target.closest(".branch-toggle-btn")) return;
-      if (e.touches.length === 1) lastTouch = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+      if (e.touches.length !== 1) return;
+      const touch = e.touches[0];
+      const onCard = !!e.target.closest(".taxon-card");
+      lastTouch = { x: touch.clientX, y: touch.clientY };
+      pointerGesture = {
+        x: touch.clientX,
+        y: touch.clientY,
+        onCard,
+        panned: false,
+        startPanX: state.panX,
+        startPanY: state.panY
+      };
     },
     { passive: true }
   );
@@ -1653,6 +1718,14 @@ function setupControls() {
     (e) => {
       if (!lastTouch || e.touches.length !== 1) return;
       const touch = e.touches[0];
+      if (pointerGesture && !pointerGesture.panned) {
+        const dx = touch.clientX - pointerGesture.x;
+        const dy = touch.clientY - pointerGesture.y;
+        if (Math.hypot(dx, dy) < PAN_CLICK_THRESHOLD) return;
+        pointerGesture.panned = true;
+        cancelZoomAnim();
+      }
+      if (pointerGesture && pointerGesture.onCard && !pointerGesture.panned) return;
       state.panX += touch.clientX - lastTouch.x;
       state.panY += touch.clientY - lastTouch.y;
       lastTouch = { x: touch.clientX, y: touch.clientY };
@@ -1662,6 +1735,11 @@ function setupControls() {
   );
   viewportEl.addEventListener("touchend", () => {
     lastTouch = null;
+    state.isPanning = false;
+    const gesture = pointerGesture;
+    window.setTimeout(() => {
+      if (pointerGesture === gesture) pointerGesture = null;
+    }, 0);
   });
 
   document.addEventListener("keydown", (e) => {
