@@ -244,6 +244,38 @@ function loadExtras() {
   }
 }
 
+function quoteBodyHtml(q) {
+  const raw = q && typeof q === "object" ? q.text || "" : q;
+  const tex = q && typeof q === "object" ? q.tex : null;
+  if (tex && String(raw).includes("{{math}}")) {
+    const display = q.display !== false;
+    let math;
+    try {
+      math = katex.renderToString(tex, {
+        throwOnError: false,
+        displayMode: display,
+        output: "html",
+        strict: "ignore",
+        trust: false,
+        maxSize: 24,
+        fleqn: false
+      });
+    } catch (err) {
+      math = null;
+    }
+    const parts = String(raw).split("{{math}}");
+    if (parts.length === 2 && math) {
+      const before = esc(parts[0]);
+      const after = esc(parts[1]);
+      if (display) {
+        return `<p>${before.trimEnd()}</p>${math}${after.trim() ? `<p>${after.trimStart()}</p>` : ""}`;
+      }
+      return `<p>${before}${math}${after}</p>`;
+    }
+  }
+  return `<p>${esc(raw)}</p>`;
+}
+
 function extrasHtml(extra) {
   if (!extra) return "";
   let html = "";
@@ -251,7 +283,7 @@ function extrasHtml(extra) {
   if (Array.isArray(extra.quotes) && extra.quotes.length) {
     html += `<section class="section source-quotes"><h2>From the primary sources</h2>`;
     extra.quotes.forEach((q) => {
-      html += `<figure class="source-quote"><blockquote><p>${esc(q.text || q)}</p></blockquote>`;
+      html += `<figure class="source-quote"><blockquote>${quoteBodyHtml(q)}</blockquote>`;
       if (q.cite) html += `<figcaption>${esc(q.cite)}</figcaption>`;
       html += `</figure>`;
     });
