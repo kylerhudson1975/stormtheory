@@ -155,7 +155,7 @@ function chrome(depth, current, title) {
 </head>`;
 }
 
-function header(depth, current) {
+function header(depth, current, treeNodeId) {
   return `
 <body class="${esc(current.bodyClass || "")}">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -163,21 +163,21 @@ function header(depth, current) {
         <div class="brand-block">
             <a class="wordmark" href="${homeHref(depth)}" title="Back to Storm Theory">Storm Theory <span class="sigma-mark">σ</span></a>
             <div class="title-block">
-                <h1><a href="${treeHref(depth)}">Ontology of Physical Reality</a></h1>
+                <h1><a href="${treeHref(depth, treeNodeId)}">Ontology of Physical Reality</a></h1>
             </div>
         </div>
         <nav class="chrome-links" aria-label="Ontology section">
-            <a href="${treeHref(depth)}"${current === "tree" ? ' aria-current="page"' : ""}>Interactive tree</a>
+            <a href="${treeHref(depth, treeNodeId)}"${current === "tree" ? ' aria-current="page"' : ""}>Interactive tree</a>
             <a href="${indexHref(depth)}"${current === "index" ? ' aria-current="page"' : ""}>Node pages</a>
             <a href="${glossaryHref(depth)}"${current === "glossary" ? ' aria-current="page"' : ""}>Symbol glossary</a>
         </nav>
     </header>`;
 }
 
-function footer(depth) {
+function footer(depth, treeNodeId) {
   return `
     <p class="page-footer">
-        <a href="${treeHref(depth)}">Interactive tree</a>
+        <a href="${treeHref(depth, treeNodeId)}">Interactive tree</a>
         &nbsp;·&nbsp;
         <a href="${indexHref(depth)}">All nodes</a>
         &nbsp;·&nbsp;
@@ -368,7 +368,7 @@ function writeNodePage(node, texMap, seeAlso, extras) {
   const depth = 2;
   const theme = themeClass(node);
   const title = node.title;
-  let crumbs = `<nav class="crumbs" aria-label="Breadcrumb"><a href="${treeHref(depth)}">Interactive tree</a>`;
+  let crumbs = `<nav class="crumbs" aria-label="Breadcrumb"><a href="${treeHref(depth, node.id)}">Interactive tree</a>`;
   node.lineage.forEach((anc) => {
     crumbs += `<span class="sep">/</span><a href="${nodeHref(depth, anc.id)}">${esc(anc.title)}</a>`;
   });
@@ -441,7 +441,7 @@ function writeNodePage(node, texMap, seeAlso, extras) {
   }
 
   const html = `${chrome(depth, { bodyClass: theme }, title)}
-${header(depth, { bodyClass: theme })}
+${header(depth, { bodyClass: theme }, node.id)}
     <main id="main" class="page">
         ${crumbs}
         <p><span class="rank-badge">${esc(node.rank)}</span>${cf}</p>
@@ -469,7 +469,7 @@ ${header(depth, { bodyClass: theme })}
         <p class="page-footer" style="border-top:0;margin-top:2rem;padding-top:0;">
             <a href="${treeHref(depth, node.id)}">View this node in the interactive tree</a>
         </p>
-${footer(depth)}`;
+${footer(depth, node.id)}`;
 
   const dir = path.join(OUT, node.id);
   fs.mkdirSync(dir, { recursive: true });

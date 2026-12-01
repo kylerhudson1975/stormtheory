@@ -1171,9 +1171,132 @@ function renderInspector() {
   }
 }
 
+const MIN_SCALE = 0.4;
+const MAX_SCALE = 1.8;
+const FOCUS_SCALE = 1;
+const ZOOM_DURATION = 300;
+const WHEEL_ZOOM_DURATION = 220;
+
+let zoomAnim = null;
+
+function clampScale(value) {
+  return Math.min(MAX_SCALE, Math.max(MIN_SCALE, value));
+}
+
+function easeInOutCubic(t) {
+  return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+}
+
+function cancelZoomAnim() {
+  if (zoomAnim && zoomAnim.raf) cancelAnimationFrame(zoomAnim.raf);
+  zoomAnim = null;
+}
+
 function applyTransform() {
   worldEl.style.transform = `translate(${state.panX}px, ${state.panY}px) scale(${state.scale})`;
   zoomReadoutEl.textContent = `${Math.round(state.scale * 100)}%`;
+}
+
+function animateTo(targetScale, targetPanX, targetPanY, duration) {
+  cancelZoomAnim();
+  const dur = duration == null ? ZOOM_DURATION : duration;
+  if (reduceMotion || dur <= 0) {
+    state.scale = targetScale;
+    state.panX = targetPanX;
+    state.panY = targetPanY;
+    applyTransform();
+    return;
+  }
+  const fromS = state.scale;
+  const fromX = state.panX;
+  const fromY = state.panY;
+  const start = performance.now();
+  function step(now) {
+    const t = Math.min(1, (now - start) / dur);
+    const e = easeInOutCubic(t);
+    state.scale = fromS + (targetScale - fromS) * e;
+    state.panX = fromX + (targetPanX - fromX) * e;
+    state.panY = fromY + (targetPanY - fromY) * e;
+    applyTransform();
+    if (t < 1) {
+      zoomAnim = { raf: requestAnimationFrame(step) };
+    } else {
+      state.scale = targetScale;
+      state.panX = targetPanX;
+      state.panY = targetPanY;
+      applyTransform();
+      zoomAnim = null;
+    }
+  }
+  zoomAnim = { raf: requestAnimationFrame(step) };
+}
+
+function zoomAround(nextScale, anchorX, anchorY, duration) {
+  const scale = clampScale(nextScale);
+  const worldX = (anchorX - state.panX) / state.scale;
+  const worldY = (anchorY - state.panY) / state.scale;
+  const panX = anchorX - worldX * scale;
+  const panY = anchorY - worldY * scale;
+  animateTo(scale, panX, panY, duration);
+}
+
+function zoomBy(delta, anchorX, anchorY, duration) {
+  const vw = viewportEl.clientWidth || 800;
+  const vh = viewportEl.clientHeight || 600;
+  const ax = anchorX == null ? vw / 2 : anchorX;
+  const ay = anchorY == null ? vh / 2 : anchorY;
+  zoomAround(state.scale + delta, ax, ay, duration);
+}
+
+function worldPosForId(id) {
+  if (!nodesLayerEl) return null;
+  const el = nodesLayerEl.querySelector(`.taxon-card[data-node-id="${CSS.escape(id)}"]`);
+  if (!el) return null;
+  return {
+    x: parseFloat(el.style.left) || 0,
+    y: parseFloat(el.style.top) || 0,
+    width: el.offsetWidth,
+    height: el.offsetHeight
+  };
+}
+
+function targetForNode(id, scale) {
+  const pos = worldPosForId(id);
+  if (!pos) return null;
+  const s = clampScale(scale);
+  const vw = viewportEl.clientWidth || 800;
+  const vh = viewportEl.clientHeight || 600;
+  return {
+    scale: s,
+    panX: vw / 2 - (pos.x + pos.width / 2) * s,
+    panY: vh / 2 - (pos.y + pos.height / 2) * s
+  };
+}
+
+function targetFitView() {
+  if (!state.layoutNodes || state.layoutNodes.size === 0) return null;
+  let minX = Infinity;
+  let minY = Infinity;
+  let maxX = -Infinity;
+  let maxY = -Infinity;
+  state.layoutNodes.forEach((n) => {
+    minX = Math.min(minX, n.x);
+    minY = Math.min(minY, n.y);
+    maxX = Math.max(maxX, n.x + n.width);
+    maxY = Math.max(maxY, n.y + n.height);
+  });
+  const vw = viewportEl.clientWidth || 800;
+  const vh = viewportEl.clientHeight || 600;
+  const pad = 72;
+  const treeW = Math.max(1, maxX - minX);
+  const treeH = Math.max(1, maxY - minY);
+  const next = Math.max(MIN_SCALE, Math.min(1.15, (vw - pad * 2) / treeW, (vh - pad * 2) / treeH));
+  const scale = Number(next.toFixed(2));
+  return {
+    scale,
+    panX: (vw - treeW * scale) / 2 - minX * scale,
+    panY: (vh - treeH * scale) / 2 - minY * scale
+  };
 }
 
 function renderTaxonomy() {
@@ -1223,28 +1346,18 @@ function renderTaxonomy() {
   }
 }
 
-function fitViewToTree() {
-  if (!state.layoutNodes || state.layoutNodes.size === 0) return;
-  let minX = Infinity;
-  let minY = Infinity;
-  let maxX = -Infinity;
-  let maxY = -Infinity;
-  state.layoutNodes.forEach((n) => {
-    minX = Math.min(minX, n.x);
-    minY = Math.min(minY, n.y);
-    maxX = Math.max(maxX, n.x + n.width);
-    maxY = Math.max(maxY, n.y + n.height);
-  });
-  const vw = viewportEl.clientWidth || 800;
-  const vh = viewportEl.clientHeight || 600;
-  const pad = 72;
-  const treeW = Math.max(1, maxX - minX);
-  const treeH = Math.max(1, maxY - minY);
-  const next = Math.min(1.15, (vw - pad * 2) / treeW, (vh - pad * 2) / treeH);
-  state.scale = Math.max(0.4, Number(next.toFixed(2)));
-  state.panX = (vw - treeW * state.scale) / 2 - minX * state.scale;
-  state.panY = (vh - treeH * state.scale) / 2 - minY * state.scale;
-  applyTransform();
+function fitViewToTree(options = {}) {
+  const target = targetFitView();
+  if (!target) return;
+  const animate = options.animate !== false && !options.instant;
+  if (animate) animateTo(target.scale, target.panX, target.panY, options.duration);
+  else {
+    cancelZoomAnim();
+    state.scale = target.scale;
+    state.panX = target.panX;
+    state.panY = target.panY;
+    applyTransform();
+  }
 }
 
 function buildMarkdownOutline(node, depth = 0) {
@@ -1449,15 +1562,13 @@ function setupControls() {
   });
 
   document.getElementById("btn-zoom-in").addEventListener("click", () => {
-    state.scale = Math.min(1.8, Number((state.scale + 0.1).toFixed(2)));
-    applyTransform();
+    zoomBy(0.1);
   });
   document.getElementById("btn-zoom-out").addEventListener("click", () => {
-    state.scale = Math.max(0.4, Number((state.scale - 0.1).toFixed(2)));
-    applyTransform();
+    zoomBy(-0.1);
   });
   document.getElementById("btn-reset-view").addEventListener("click", () => {
-    fitViewToTree();
+    fitViewToTree({ animate: true });
     showToast("Reset zoom and pan");
   });
 
@@ -1500,17 +1611,12 @@ function setupControls() {
     "wheel",
     (e) => {
       e.preventDefault();
+      if (state.isPanning) return;
       const delta = e.deltaY < 0 ? 0.08 : -0.08;
-      const nextScale = Math.min(1.8, Math.max(0.4, Number((state.scale + delta).toFixed(2))));
       const rect = viewportEl.getBoundingClientRect();
       const mouseX = e.clientX - rect.left;
       const mouseY = e.clientY - rect.top;
-      const worldX = (mouseX - state.panX) / state.scale;
-      const worldY = (mouseY - state.panY) / state.scale;
-      state.scale = nextScale;
-      state.panX = mouseX - worldX * state.scale;
-      state.panY = mouseY - worldY * state.scale;
-      applyTransform();
+      zoomAround(state.scale + delta, mouseX, mouseY, WHEEL_ZOOM_DURATION);
     },
     { passive: false }
   );
@@ -1518,6 +1624,7 @@ function setupControls() {
   viewportEl.addEventListener("mousedown", (e) => {
     if (e.target.closest(".taxon-card") || e.target.closest(".branch-toggle-btn")) return;
     if (e.button !== 0) return;
+    cancelZoomAnim();
     state.isPanning = true;
     state.panStartX = e.clientX - state.panX;
     state.panStartY = e.clientY - state.panY;
@@ -1575,16 +1682,15 @@ function setupControls() {
     }
     if (typing) return;
     if (e.key === "+" || e.key === "=") {
-      state.scale = Math.min(1.8, Number((state.scale + 0.1).toFixed(2)));
-      applyTransform();
+      zoomBy(0.1);
     } else if (e.key === "-" || e.key === "_") {
-      state.scale = Math.max(0.4, Number((state.scale - 0.1).toFixed(2)));
-      applyTransform();
+      zoomBy(-0.1);
     } else if (e.key === "0") {
-      fitViewToTree();
+      fitViewToTree({ animate: true });
     } else if (e.key === "ArrowRight") {
       e.preventDefault();
       if (e.shiftKey) {
+        cancelZoomAnim();
         state.panX -= 60;
         applyTransform();
       } else {
@@ -1593,6 +1699,7 @@ function setupControls() {
     } else if (e.key === "ArrowLeft") {
       e.preventDefault();
       if (e.shiftKey) {
+        cancelZoomAnim();
         state.panX += 60;
         applyTransform();
       } else {
@@ -1601,6 +1708,7 @@ function setupControls() {
     } else if (e.key === "ArrowDown") {
       e.preventDefault();
       if (e.shiftKey) {
+        cancelZoomAnim();
         state.panY -= 60;
         applyTransform();
       } else {
@@ -1609,6 +1717,7 @@ function setupControls() {
     } else if (e.key === "ArrowUp") {
       e.preventDefault();
       if (e.shiftKey) {
+        cancelZoomAnim();
         state.panY += 60;
         applyTransform();
       } else {
@@ -1622,7 +1731,9 @@ function setupControls() {
     if (resizeTimer) clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => {
       renderTaxonomy();
-      fitViewToTree();
+      const id = requestedNodeId();
+      if (id) focusNode(id, { animate: false, reveal: false });
+      else fitViewToTree({ instant: true });
     }, 160);
   });
 }
@@ -1648,9 +1759,14 @@ async function start() {
   renderTaxonomy();
   renderMobileOutline();
   renderPrintOutline();
-  fitViewToTree();
-  applyLocationHash();
+  const focusId = requestedNodeId();
+  if (focusId) {
+    focusNode(focusId, { animate: !reduceMotion, fromOverview: !reduceMotion });
+  } else {
+    fitViewToTree({ instant: true });
+  }
   window.addEventListener("hashchange", () => applyLocationHash());
+  window.addEventListener("popstate", () => applyLocationHash());
 }
 
 function expandLineage(id) {
@@ -1660,29 +1776,71 @@ function expandLineage(id) {
   });
 }
 
-function panToSelected() {
-  if (!state.layoutNodes || !viewportEl) return;
-  let pos = null;
-  state.layoutNodes.forEach((entry) => {
-    if (entry.node && entry.node.id === state.selectedId) pos = entry;
-  });
-  if (!pos) return;
-  const vw = viewportEl.clientWidth || 800;
-  const vh = viewportEl.clientHeight || 600;
-  state.panX = vw / 2 - (pos.x + pos.width / 2) * state.scale;
-  state.panY = vh / 2 - (pos.y + pos.height / 2) * state.scale;
-  applyTransform();
+function requestedNodeId() {
+  const fromHash = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+  let fromQuery = "";
+  try {
+    fromQuery = new URLSearchParams(location.search).get("node") || "";
+  } catch (err) {
+    fromQuery = "";
+  }
+  const id = fromHash || fromQuery;
+  if (id && findNodeById(TAXONOMY_DATA, id)) return id;
+  return null;
 }
 
-function applyLocationHash() {
-  const id = decodeURIComponent((location.hash || "").replace(/^#/, ""));
-  if (!id || !findNodeById(TAXONOMY_DATA, id)) return;
+function focusNode(id, options = {}) {
+  if (!findNodeById(TAXONOMY_DATA, id)) return;
   expandLineage(id);
   state.selectedId = id;
   renderTaxonomy();
   renderMobileOutline();
-  if (state.scale < 0.8) state.scale = 0.85;
-  panToSelected();
+  const card = nodesLayerEl && nodesLayerEl.querySelector(`.taxon-card[data-node-id="${CSS.escape(id)}"]`);
+  if (card && options.focus !== false) card.focus({ preventScroll: true });
+  const target = targetForNode(id, FOCUS_SCALE);
+  if (!target) return;
+  const animate = options.animate !== false && !reduceMotion;
+  if (animate && options.fromOverview) {
+    const overview = targetFitView();
+    if (overview) {
+      cancelZoomAnim();
+      state.scale = overview.scale;
+      state.panX = overview.panX;
+      state.panY = overview.panY;
+      applyTransform();
+    }
+    requestAnimationFrame(() => {
+      const next = targetForNode(id, FOCUS_SCALE);
+      if (next) animateTo(next.scale, next.panX, next.panY, options.duration || 320);
+    });
+  } else if (animate) {
+    animateTo(target.scale, target.panX, target.panY, options.duration || ZOOM_DURATION);
+  } else {
+    cancelZoomAnim();
+    state.scale = target.scale;
+    state.panX = target.panX;
+    state.panY = target.panY;
+    applyTransform();
+  }
+}
+
+function panToSelected(options = {}) {
+  const target = targetForNode(state.selectedId, state.scale);
+  if (!target) return;
+  if (options.animate !== false && !reduceMotion) {
+    animateTo(target.scale, target.panX, target.panY, options.duration);
+  } else {
+    cancelZoomAnim();
+    state.panX = target.panX;
+    state.panY = target.panY;
+    applyTransform();
+  }
+}
+
+function applyLocationHash() {
+  const id = requestedNodeId();
+  if (!id) return;
+  focusNode(id, { animate: !reduceMotion, fromOverview: false });
 }
 
 if (document.readyState === "loading") {
