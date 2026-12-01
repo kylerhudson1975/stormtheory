@@ -280,6 +280,155 @@
       }
     ]
   },
+  "kingdom-2": {
+    "quotes": [
+      {
+        "text": "The views of space and time which I wish to lay before you have sprung from the soil of experimental physics, and therein lies their strength. They are radical. Henceforth space by itself, and time by itself, are doomed to fade away into mere shadows, and only a kind of union of the two will preserve an independent reality.",
+        "cite": "Hermann Minkowski, “Space and Time,” address of 21 September 1908, trans. W. Perrett and G. B. Jeffery, in The Principle of Relativity (London: Methuen & Co., 1923), p. 73."
+      }
+    ],
+    "footnotes": [
+      "Minkowski’s Cologne address was first published in 1909 (Physikalische Zeitschrift 10, and Jahresbericht der Deutschen Mathematiker-Vereinigung 18). The wording above is that of the 1923 Perrett and Jeffery translation, which opens the paper at p. 73 of The Principle of Relativity. An earlier English version by Meghnad Saha appears in the 1920 Calcutta collection of the same title; its opening is close in sense but not identical in wording, and is not the text quoted here.",
+      "This kingdom’s premise—that past, present, and future events coexist in a four-dimensional causal structure—is the physical reading of Minkowski’s “union” of space and time. A complementary passage on world-lines, from later in the same address, is quoted on the Minkowski Spacetime node. Roger Penrose and Roy Kerr, named among the kingdom’s figures, are not quoted in this batch; their principal papers remain under copyright."
+    ],
+    "sources": [
+      {
+        "label": "The Principle of Relativity, trans. Perrett and Jeffery (1923 translation; reprint) — Internet Archive",
+        "url": "https://archive.org/details/principleofrelat00lore_0"
+      },
+      {
+        "label": "Early Philosophical Interpretations of General Relativity — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/genrel-early/"
+      }
+    ]
+  },
+  "phylum-2a": {
+    "quotes": [
+      {
+        "text": "We will raise this conjecture (the purport of which will hereafter be called the “Principle of Relativity”) to the status of a postulate, and also introduce another postulate, which is only apparently irreconcilable with the former, namely, that light is always propagated in empty space with a definite velocity c which is independent of the state of motion of the emitting body. These two postulates suffice for the attainment of a simple and consistent theory of the electrodynamics of moving bodies based on Maxwell’s theory for stationary bodies.",
+        "cite": "Albert Einstein, “On the Electrodynamics of Moving Bodies,” Annalen der Physik 17 (1905), trans. W. Perrett and G. B. Jeffery, in The Principle of Relativity (London: Methuen & Co., 1923), p. 38."
+      }
+    ],
+    "footnotes": [
+      "The German original is “Zur Elektrodynamik bewegter Körper,” Annalen der Physik 17 (1905): 891–921. In the 1923 Methuen volume the sentence beginning “We will raise this conjecture” opens p. 38, completing a paragraph that begins at the foot of p. 37. The same paper was translated earlier by Meghnad Saha in The Principle of Relativity (Calcutta: University of Calcutta, 1920); that wording differs in several places and is not used here.",
+      "Hendrik Lorentz and Henri Poincaré, also named among this phylum’s figures, are represented in the same 1923 collection by Lorentz’s account of the Michelson experiment, but are not separately quoted in this batch."
+    ],
+    "sources": [
+      {
+        "label": "The Principle of Relativity, trans. Perrett and Jeffery (1923 translation; reprint) — Internet Archive",
+        "url": "https://archive.org/details/principleofrelat00lore_0"
+      },
+      {
+        "label": "Einstein, “On the Electrodynamics of Moving Bodies,” Saha translation (1920) — Wikisource",
+        "url": "https://en.wikisource.org/wiki/On_the_Electrodynamics_of_Moving_Bodies_(1920_edition)"
+      },
+      {
+        "label": "Space and Time: Inertial Frames — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/spacetime-iframes/"
+      }
+    ]
+  },
+  "fw-2a-1": {
+    "quotes": [
+      {
+        "text": "Then we obtain, as an image, so to speak, of the everlasting career of the substantial point, a curve in the world, a world-line, the points of which can be referred unequivocally to the parameter t from −∞ to +∞. The whole universe is seen to resolve itself into similar world-lines, and I would fain anticipate myself by saying that in my opinion physical laws might find their most perfect expression as reciprocal relations between these world-lines.",
+        "cite": "Hermann Minkowski, “Space and Time,” trans. W. Perrett and G. B. Jeffery, in The Principle of Relativity (London: Methuen & Co., 1923), pp. 76–77."
+      }
+    ],
+    "footnotes": [
+      "The sentence beginning “The whole universe is seen to resolve itself” runs from the foot of p. 76 onto p. 77 of the 1923 translation. This is the same Cologne address of 21 September 1908 whose opening paragraph is quoted on the Kingdom 2 page. Minkowski’s “world-line,” extending over all values of t, is the classic statement of the block-universe picture: the history of a point is a completed curve in a four-dimensional world, not a succession that comes into being.",
+      "A public-domain 1920 translation of the same address by Meghnad Saha is included in the Calcutta Principle of Relativity; as with the opening, the wording differs and is not the text quoted here."
+    ],
+    "sources": [
+      {
+        "label": "The Principle of Relativity, trans. Perrett and Jeffery (1923 translation; reprint) — Internet Archive",
+        "url": "https://archive.org/details/principleofrelat00lore_0"
+      }
+    ]
+  },
+  "phylum-2b": {
+    "quotes": [
+      {
+        "text": "The theory which is sketched in the following pages forms the most wide-going generalization conceivable of what is at present known as “the theory of Relativity;” this latter theory I differentiate from the former “Special Relativity theory,” and suppose it to be known. The generalization of the Relativity theory has been made much easier through the form given to the special Relativity theory by Minkowski, which mathematician was the first to recognize clearly the formal equivalence of the space like and time-like co-ordinates, and who made use of it in the building up of the theory.",
+        "cite": "Albert Einstein, “The Foundation of the Generalised Theory of Relativity,” Annalen der Physik 49 (1916), trans. S. N. Bose, in The Principle of Relativity (Calcutta: University of Calcutta, 1920), p. 89."
+      },
+      {
+        "text": "According to the general theory of relativity the metrical character (curvature) of the four-dimensional space-time continuum is defined at every point by the matter at that point and the state of that matter.",
+        "cite": "Albert Einstein, “Cosmological Considerations on the General Theory of Relativity” (1917), trans. W. Perrett and G. B. Jeffery, in The Principle of Relativity (London: Methuen & Co., 1923), p. 183."
+      }
+    ],
+    "footnotes": [
+      "The 1916 Annalen paper’s preamble, including the acknowledgment of Minkowski and (in the next sentence, quoted on the Geodesic Motion node) of Marcel Grossmann, is present in the 1920 Bose translation but was omitted from the 1923 Perrett and Jeffery version, which begins at § 1. The wording “most wide-going generalization,” “space like and time-like,” and the punctuation of “the theory of Relativity;” follow the 1920 Calcutta printing (p. 89). Ricci’s name is spelled “Ricci” in the original; a few typographical defects in the scan are not reproduced.",
+      "The second quotation, from the 1917 cosmological paper in the 1923 translation, is Einstein’s compact statement of the idea that stress-energy determines spacetime curvature—the premise of this phylum. David Hilbert’s concurrent 1915 work on the field equations is not quoted here; a convenient public-domain English text was not used in this batch. Karl Schwarzschild and Alexander Friedmann are taken up on the cosmology and black-hole-metrics node."
+    ],
+    "sources": [
+      {
+        "label": "The Principle of Relativity, trans. Saha and Bose (Calcutta, 1920) — Internet Archive",
+        "url": "https://archive.org/details/theprincipleofre00einsuoft"
+      },
+      {
+        "label": "The Principle of Relativity, trans. Perrett and Jeffery (1923 translation; reprint) — Internet Archive",
+        "url": "https://archive.org/details/principleofrelat00lore_0"
+      },
+      {
+        "label": "Early Philosophical Interpretations of General Relativity — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/genrel-early/"
+      }
+    ]
+  },
+  "fw-2b-1": {
+    "quotes": [
+      {
+        "text": "As the linear element ds is defined independently of the system of co-ordinates, the line drawn between two points P and P' of the four-dimensional continuum in such a way that ∫ ds is stationary—a geodetic line—has a meaning which also is independent of the choice of co-ordinates.",
+        "cite": "Albert Einstein, “The Foundation of the General Theory of Relativity,” Annalen der Physik 49 (1916), trans. W. Perrett and G. B. Jeffery, in The Principle of Relativity (London: Methuen & Co., 1923), § 9, p. 131."
+      },
+      {
+        "text": "Finally in this place I thank my friend Grossmann, by whose help I was not only spared the study of the mathematical literature pertinent to this subject, but who also aided me in the researches on the field equations of gravitation.",
+        "cite": "Einstein, “The Foundation of the Generalised Theory of Relativity,” trans. S. N. Bose, in The Principle of Relativity (Calcutta: University of Calcutta, 1920), p. 89."
+      }
+    ],
+    "footnotes": [
+      "In the 1923 translation Einstein writes “geodetic line,” the older English form of “geodesic.” The sentence quoted from § 9 is the verbal statement of the variational principle whose coordinate form is this node’s equation of geodesic motion. The same paper’s § 13 identifies the Christoffel symbols as “the components of the gravitational field.”",
+      "The Grossmann acknowledgment belongs to the 1916 Annalen preamble. It is translated here from the 1920 Bose text because the 1923 Perrett and Jeffery edition omits that preamble. Tullio Levi-Civita, also named among this node’s figures, is credited in the same preamble (as co-developer, with Ricci, of the absolute differential calculus) but is not separately quoted."
+    ],
+    "sources": [
+      {
+        "label": "The Principle of Relativity, trans. Perrett and Jeffery (1923 translation; reprint) — Internet Archive",
+        "url": "https://archive.org/details/principleofrelat00lore_0"
+      },
+      {
+        "label": "The Principle of Relativity, trans. Saha and Bose (Calcutta, 1920) — Internet Archive",
+        "url": "https://archive.org/details/theprincipleofre00einsuoft"
+      }
+    ]
+  },
+  "fw-2b-2": {
+    "quotes": [
+      {
+        "text": "For on the left-hand side of field equation (13) we may add the fundamental tensor gμν, multiplied by a universal constant, −λ, at present unknown, without destroying the general covariance.",
+        "cite": "Albert Einstein, “Cosmological Considerations on the General Theory of Relativity” (1917), trans. W. Perrett and G. B. Jeffery, in The Principle of Relativity (London: Methuen & Co., 1923), § 4, pp. 186–187."
+      },
+      {
+        "text": "Les deux solutions ont donc leurs avantages. L’une s’accorde avec l’observation des vitesses radiales des nébuleuses, l’autre tient compte de la présence de la matière et donne une relation satisfaisante entre le rayon de l’univers et la masse qu’il contient. Il semble désirable d’obtenir une solution intermédiaire qui pourrait combiner les avantages de chacune d’elles.",
+        "cite": "Georges Lemaître, “Un univers homogène de masse constante et de rayon croissant, rendant compte de la vitesse radiale des nébuleuses extra-galactiques,” Annales de la Société Scientifique de Bruxelles 47 A (1927): 49–59, at pp. 49–50, § 1."
+      }
+    ],
+    "footnotes": [
+      "Einstein’s 1917 paper introduces the cosmological-constant term in order to admit a spatially finite, static universe; the wording and the symbol λ follow the 1923 Perrett and Jeffery translation, § 4, where the sentence begins on p. 186 and the displayed equation (13a) stands on p. 187. This is still a static model. The expanding solutions named in this node’s premise come with Friedmann and Lemaître.",
+      "Lemaître’s “two solutions” are de Sitter’s empty universe, which accounts for the radial velocities of the extra-galactic nebulae, and Einstein’s matter-filled static universe. The wording is that of the 1927 French original. A close English rendering, provided only as a reading aid: “The two solutions have, then, their advantages. One agrees with the observation of the radial velocities of the nebulae; the other takes account of the presence of matter and gives a satisfactory relation between the radius of the universe and the mass it contains. It seems desirable to obtain an intermediate solution which could combine the advantages of each of them.” In § 4 of the same paper Lemaître identifies the apparent Doppler effect with the variation of the universe’s radius. The 1931 English version in Monthly Notices is not quoted here (its U.S. copyright status is not relied on).",
+      "Karl Schwarzschild’s 1916 memoir on the gravitational field of a mass point (Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften, 1916, pp. 189–196) is in the public domain in the original German, but the widely circulated 1999 English translation by Antoci and Loinger is modern and is not quoted. Roy Kerr’s 1963 rotating-black-hole metric is still under copyright and is not quoted. Alexander Friedmann’s 1922 paper “Über die Krümmung des Raumes” is likewise public domain in German; no public-domain English translation was used in this batch."
+    ],
+    "sources": [
+      {
+        "label": "The Principle of Relativity, trans. Perrett and Jeffery (1923 translation; reprint) — Internet Archive",
+        "url": "https://archive.org/details/principleofrelat00lore_0"
+      },
+      {
+        "label": "Lemaître, “Un univers homogène de masse constante et de rayon croissant” (1927) — Internet Archive",
+        "url": "https://archive.org/details/B-001-004-204"
+      }
+    ]
+  },
   "fw-4a-1": {
     "quotes": [
       {
