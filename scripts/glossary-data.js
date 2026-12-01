@@ -184,13 +184,13 @@ const GLOSSARY = [
     senses: [
       {
         label: "Coherence stiffness",
-        definition: "“Coherence stiffness.” In the coherence Lagrangian it is the coefficient of the gradient term, written (κ(σ)/2) |∇C|².",
+        definition: "“Coherence stiffness.” In the coherence Lagrangian it is the coefficient of the gradient term, written (κ(σ)/2) |∇C|². It is how much coherence C resists being stretched—literally a system’s boundary mechanics.",
         source: "Further Derivations, Notation Table, Coherence Lagrangian & Variational Structure.",
         nodeIds: ["kingdom-7","fw-7a-2"]
       },
       {
-        label: "Coherence-sensitivity constant",
-        definition: "The first book defines κ as a “Coherence-sensitivity constant (persistence failure when C_self < κ).” Its additional relations also write persistence failure as C_self < κ |∇C_env|. That is a different formal role from the Lagrangian stiffness κ(σ) used in the taxonomy equations.",
+        label: "Earlier wording (first book)",
+        definition: "The first book’s earlier wording defines κ as a “Coherence-sensitivity constant (persistence failure when C_self < κ).” Its additional relations also write persistence failure as C_self < κ |∇C_env|.",
         source: "Storm Theory, Notation Table, Coherence Components & Subscripts; Additional Relations Used Throughout the Book."
       }
     ]
