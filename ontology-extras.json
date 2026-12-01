@@ -58,15 +58,18 @@
   "domain-indeterminism": {
     "quotes": [
       {
-        "text": "σ denotes the intrinsic indeterminacy of Being. It is not epistemic uncertainty, environmental noise, or randomized approximation. It is the ontic condition of reality. Thus: {{math}} This is not a divergence in value; it is a statement of unbounded possible perturbation amplitude… There is no void. There is no background. There is no substrate that precedes what is. The fundamental condition of reality is Being, and Being is indeterminate.",
-        "tex": "\\sigma \\notin \\mathbb{R}^{+}\\text{(bounded)}\\ \\text{ but }\\ \\sigma \\to \\infty",
+        "text": "{{math}}\nσ denotes the intrinsic indeterminacy of Being. It is not epistemic uncertainty, environmental noise, or randomized approximation. It is the ontic condition of reality. Thus:\n{{math}}\n[Sigma does not belong to any bounded set of positive real numbers, because its possible amplitude grows without limit.]\nThis is not a divergence in value; it is a statement of unbounded possible perturbation amplitude...There is no void. There is no background. There is no substrate that precedes what is. The fundamental condition of reality is Being, and Being is indeterminate.",
+        "tex": [
+          "dX_{t}=\\left(\\alpha X_{t}-\\beta X_{t}^{3}+\\sum_{i=1}^{n}\\gamma_{i}X_{t}^{i}\\right)dt+\\sigma X_{t}\\,dW_{t}",
+          "\\sigma \\notin \\mathbb{R}^{+}\\text{(bounded)}\\ \\text{ but }\\ \\sigma \\rightarrow \\infty"
+        ],
         "display": true,
         "cite": "Kyle R. Hudson, Storm Theory: σ, Coherence, and the End of Singularities (2026), pp. 13, 18."
       }
     ],
     "footnotes": [
-      "The quotation joins two passages from the 2026 edition: § 0.1 Ontological Interpretation, p. 13, and the opening of chapter 1, p. 18. The typographic ellipsis marks the break between those pages. In the book, the first passage begins with a display σ on its own line, followed by “denotes the intrinsic indeterminacy of Being.” On p. 18, the first “Being” and the word “indeterminate” are set in bold. The closing sentence is also quoted on the Kingdom 7 node.",
-      "The displayed formula is typeset as it appears on p. 13: σ ∉ ℝ⁺(bounded) but σ → ∞. As the surrounding sentence says, this is not a divergence in value but a statement of unbounded possible perturbation amplitude."
+      "The quotation joins two passages from the 2026 edition: § 0.1 Ontological Interpretation, p. 13, and the opening of chapter 1, p. 18. The Storm Equation at the head of the quotation is the displayed equation on p. 13, immediately above that first passage. In the book, the first passage begins with a display σ on its own line, followed by “denotes the intrinsic indeterminacy of Being.” The three periods after “amplitude” mark the break between p. 13 and p. 18. On p. 18, the first “Being” and the word “indeterminate” are set in bold. The closing sentence is also quoted on the Kingdom 7 node.",
+      "The second displayed formula is typeset as it appears on p. 13: σ ∉ ℝ⁺(bounded) but σ → ∞. The sentence in square brackets is an interpolation by the author, not present in the printed book, and is marked in Chicago style as an addition inside the quotation. It restates the formula for the general reader: σ does not belong to any bounded set of positive real numbers, because its possible amplitude grows without limit."
     ],
     "sources": [
       {

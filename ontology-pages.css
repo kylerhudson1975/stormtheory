@@ -373,8 +373,10 @@ body.indeterminism .source-quote blockquote { color: #e8dcc8; }
 }
 .source-quote .katex-display {
     margin: 0.85em 0;
+    max-width: 100%;
     overflow-x: auto;
     overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
 }
 .section ol {
     margin: 0.4rem 0 0 1.2rem;

@@ -244,36 +244,51 @@ function loadExtras() {
   }
 }
 
+function renderQuoteTex(tex, display) {
+  try {
+    return katex.renderToString(tex, {
+      throwOnError: false,
+      displayMode: !!display,
+      output: "html",
+      strict: "ignore",
+      trust: false,
+      maxSize: 24,
+      fleqn: false
+    });
+  } catch (err) {
+    return null;
+  }
+}
+
+function quoteParas(s) {
+  return String(s)
+    .split(/\n+/)
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .map((t) => `<p>${esc(t)}</p>`)
+    .join("");
+}
+
 function quoteBodyHtml(q) {
   const raw = q && typeof q === "object" ? q.text || "" : q;
   const tex = q && typeof q === "object" ? q.tex : null;
-  if (tex && String(raw).includes("{{math}}")) {
-    const display = q.display !== false;
-    let math;
-    try {
-      math = katex.renderToString(tex, {
-        throwOnError: false,
-        displayMode: display,
-        output: "html",
-        strict: "ignore",
-        trust: false,
-        maxSize: 24,
-        fleqn: false
-      });
-    } catch (err) {
-      math = null;
-    }
+  const display = !(q && q.display === false);
+  const texList = tex == null ? [] : Array.isArray(tex) ? tex : [tex];
+  if (texList.length && String(raw).includes("{{math}}")) {
     const parts = String(raw).split("{{math}}");
-    if (parts.length === 2 && math) {
-      const before = esc(parts[0]);
-      const after = esc(parts[1]);
-      if (display) {
-        return `<p>${before.trimEnd()}</p>${math}${after.trim() ? `<p>${after.trimStart()}</p>` : ""}`;
+    if (parts.length === texList.length + 1) {
+      const maths = texList.map((t) => renderQuoteTex(t, display));
+      if (maths.every(Boolean)) {
+        let html = "";
+        for (let i = 0; i < parts.length; i++) {
+          html += quoteParas(parts[i]);
+          if (i < maths.length) html += maths[i];
+        }
+        if (html) return html;
       }
-      return `<p>${before}${math}${after}</p>`;
     }
   }
-  return `<p>${esc(raw)}</p>`;
+  return quoteParas(raw) || `<p>${esc(raw)}</p>`;
 }
 
 function extrasHtml(extra) {
