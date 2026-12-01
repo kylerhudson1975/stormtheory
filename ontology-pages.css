@@ -219,6 +219,13 @@ body.counterfeit-line .equation-block { color: #cfc4b0; border-style: dashed; bo
     -webkit-overflow-scrolling: touch;
 }
 .equation-block.is-typeset .katex-html { white-space: nowrap; }
+/* After JS scales an overflowing display equation to the box width, drop the
+   scrollbar so the line stays fully visible. On narrow screens the script
+   may leave overflow-x: auto if shrinking further would make the math unreadably small. */
+.equation-block.is-typeset.is-fitted,
+.equation-block.is-typeset.is-fitted .katex-display {
+    overflow-x: hidden;
+}
 
 .symbol-links, .rel-list, .toc {
     list-style: none;

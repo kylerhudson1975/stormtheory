@@ -86,7 +86,7 @@ function renderTex(tex, display) {
       strict: "ignore",
       trust: false,
       maxSize: 24,
-      fleqn: true
+      fleqn: false
     });
   } catch (err) {
     return null;
@@ -175,6 +175,7 @@ function header(depth, current, treeNodeId) {
 }
 
 function footer(depth, treeNodeId) {
+  const eqFit = esc(assetPrefix(depth) + "ontology-eq-fit.js");
   return `
     <p class="page-footer">
         <a href="${treeHref(depth, treeNodeId)}">Interactive tree</a>
@@ -186,6 +187,7 @@ function footer(depth, treeNodeId) {
         <a href="${homeHref(depth)}">Storm Theory</a>
     </p>
     </main>
+    <script src="${eqFit}" defer></script>
 </body>
 </html>
 `;
