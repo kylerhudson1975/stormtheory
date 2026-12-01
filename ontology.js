@@ -1014,9 +1014,11 @@ function buildCardElement(node, hasChildren, isExpanded, isInteractive = true) {
   }
   body.appendChild(topRow);
 
-  const titleEl = document.createElement("div");
-  titleEl.className = "card-title";
+  const titleEl = document.createElement("a");
+  titleEl.className = "card-title card-title-link";
+  titleEl.href = `ontology/${encodeURIComponent(node.id)}/`;
   titleEl.textContent = node.title;
+  titleEl.title = "Open the node page";
   body.appendChild(titleEl);
 
   if (isCounterfeitKingdom(node)) {
@@ -1047,6 +1049,7 @@ function buildCardElement(node, hasChildren, isExpanded, isInteractive = true) {
   if (isInteractive) {
     card.addEventListener("click", (e) => {
       if (e.target.closest(".branch-toggle-btn")) return;
+      if (e.target.closest("a.card-title-link")) return;
       const selection = window.getSelection ? window.getSelection().toString() : "";
       if (selection && selection.trim().length > 0) return;
       selectNode(node.id);
@@ -1135,6 +1138,11 @@ function renderInspector() {
 
   inspectorRankBadgeEl.textContent = node.rank;
   inspectorTitleEl.textContent = node.title;
+  const pageLink = document.getElementById("inspector-page-link");
+  if (pageLink) {
+    pageLink.href = `ontology/${encodeURIComponent(node.id)}/`;
+    pageLink.textContent = "Open node page";
+  }
   renderEquation(inspectorEquationEl, node, 18);
   inspectorFiguresEl.textContent = node.figures;
   inspectorPremiseEl.textContent = node.premise;
@@ -1641,6 +1649,40 @@ async function start() {
   renderMobileOutline();
   renderPrintOutline();
   fitViewToTree();
+  applyLocationHash();
+  window.addEventListener("hashchange", () => applyLocationHash());
+}
+
+function expandLineage(id) {
+  const lineage = getLineagePath(TAXONOMY_DATA, id) || [];
+  lineage.forEach((n) => {
+    if (n.id !== id) state.expandedIds.add(n.id);
+  });
+}
+
+function panToSelected() {
+  if (!state.layoutNodes || !viewportEl) return;
+  let pos = null;
+  state.layoutNodes.forEach((entry) => {
+    if (entry.node && entry.node.id === state.selectedId) pos = entry;
+  });
+  if (!pos) return;
+  const vw = viewportEl.clientWidth || 800;
+  const vh = viewportEl.clientHeight || 600;
+  state.panX = vw / 2 - (pos.x + pos.width / 2) * state.scale;
+  state.panY = vh / 2 - (pos.y + pos.height / 2) * state.scale;
+  applyTransform();
+}
+
+function applyLocationHash() {
+  const id = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+  if (!id || !findNodeById(TAXONOMY_DATA, id)) return;
+  expandLineage(id);
+  state.selectedId = id;
+  renderTaxonomy();
+  renderMobileOutline();
+  if (state.scale < 0.8) state.scale = 0.85;
+  panToSelected();
 }
 
 if (document.readyState === "loading") {
