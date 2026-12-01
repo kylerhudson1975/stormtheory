@@ -631,7 +631,7 @@ const GLOSSARY = [
   {
     group: "Shared symbols",
     id: "Lagrangian-L",
-    tex: "L,\,\mathcal{L}",
+    tex: "L, \\mathcal{L}",
     heading: "L, ℒ",
     senses: [{
       definition: "L is a Lagrangian (as in L(q, q̇, t)). ℒ denotes a Lagrangian density, as in ℒ_YM (Yang–Mills) and ℒ_coh (coherence).",
