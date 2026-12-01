@@ -198,17 +198,17 @@ body.counterfeit-line .equation-block { color: #cfc4b0; border-style: dashed; bo
     font-size: 1.15rem;
     line-height: 1.5;
 }
-.equation-block.is-typeset,
+.equation-block.is-typeset {
+    font-style: normal;
+    font-synthesis: none;
+    font-size: 1.12rem;
+    text-align: center;
+}
 .equation-block.is-typeset .katex,
-.equation-block.is-typeset .katex * {
+.equation-block.is-typeset .katex-display {
     font-style: normal;
     font-synthesis: none !important;
     color: inherit;
-    font-family: inherit;
-}
-.equation-block.is-typeset {
-    font-size: 1.12rem;
-    text-align: center;
 }
 .equation-block.is-typeset .katex { font-size: 1.5em; line-height: 1.5; }
 .equation-block.is-typeset .katex-display {

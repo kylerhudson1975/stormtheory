@@ -498,7 +498,6 @@ html, body {
 .print-eq.is-typeset {
     font-style: normal;
     font-synthesis: none;
-    font-family: inherit;
 }
 .card-equation.is-typeset .katex,
 #inspector-equation.is-typeset .katex,
