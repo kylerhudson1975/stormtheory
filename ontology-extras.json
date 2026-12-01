@@ -1509,34 +1509,55 @@
   "fw-7b-1": {
     "quotes": [
       {
-        "text": "Starting from the two primitives, the Storm Equation and the Coherence Lagrangian, I constructed the σ-dependent metric, varied the Lagrangian with respect to that metric, and obtained the σ-Einstein Field Equation.",
-        "cite": "Kyle R. Hudson, Storm Theory: Further Derivations (2026), ch. 3, p. 22."
-      },
-      {
-        "text": "I showed that this equation recovers classical General Relativity exactly in the high-coherence limit and replaces singularities with soft cores in the low-coherence limit. Curvature invariants remain finite wherever C > 0 and annihilate to zero as C → 0.",
-        "cite": "Hudson, Further Derivations (2026), ch. 3, p. 22."
-      },
-      {
-        "text": "Physically, this means there are no true singularities in Storm Theory. What GR interprets as an infinite-curvature singularity is, in this framework, a region of coherence collapse: a “soft core” where space loses its geometric character and returns to undifferentiated ontic indeterminacy (σ).",
-        "cite": "Hudson, Further Derivations (2026), ch. 3, p. 21."
-      },
-      {
-        "text": "Storm Theory predicts all collapsed objects have soft cores, not singular ones.",
-        "cite": "Hudson, Storm Theory (2026), Part II, ch. 8, p. 388."
+        "text": "Theorem (The σ-Einstein Field Equation). Under the ontological assumptions of Storm Theory, the Einstein field equations emerge as the high-coherence limit of a deeper relation between emergent geometry and the ontic indeterminacy field {{math}}. The complete effective equation is\n{{math}}\nwhere {{math}} is the σ-dependent metric constructed in Section 3.2.\nThe left-hand side contains the Einstein tensor built from the coherence-weighted metric plus the stochastic source term {{math}}. This stochastic term is the direct gravitational image of the multiplicative noise in the Storm Equation. It is traceless and divergence-free, consistent with the Bianchi identities, and is suppressed by the local coherence {{math}}.\nThe right-hand side recovers the classical matter source {{math}} plus higher-order corrections that vanish when coherence is high.\nIn regions where {{math}}, the stochastic correction is negligible and the equation reduces exactly to the classical Einstein field equations. In all regions where {{math}}, every curvature invariant (Ricci scalar, Kretschmann scalar, Weyl invariants) remains finite. As {{math}}, these invariants annihilate to zero rather than diverge. Geometry itself ceases to be definable precisely when coherence collapses.\nThis is not a modification of General Relativity. It is the natural high-coherence limit of a deeper theory whose fundamental objects are the Storm Equation and the Coherence Lagrangian.",
+        "tex": [
+          {
+            "tex": "\\sigma",
+            "display": false
+          },
+          {
+            "tex": "G_{\\mu\\nu}(g^{(\\sigma)})+\\frac{\\sigma\\, dW_{\\mu\\nu}}{C}=8\\pi T_{\\mu\\nu}+\\mathcal{O}\\!\\left(\\frac{\\sigma^{2}}{C^{2}}\\right)",
+            "display": true
+          },
+          {
+            "tex": "g^{(\\sigma)}_{\\mu\\nu}",
+            "display": false
+          },
+          {
+            "tex": "\\frac{\\sigma\\, dW_{\\mu\\nu}}{C}",
+            "display": false
+          },
+          {
+            "tex": "C",
+            "display": false
+          },
+          {
+            "tex": "8\\pi T_{\\mu\\nu}",
+            "display": false
+          },
+          {
+            "tex": "C \\gg \\sigma",
+            "display": false
+          },
+          {
+            "tex": "C > 0",
+            "display": false
+          },
+          {
+            "tex": "C \\to 0",
+            "display": false
+          }
+        ],
+        "cite": "Kyle R. Hudson, Storm Theory: Further Derivations (2026), ch. 3, pp. 19–20."
       }
     ],
     "footnotes": [
-      "The first two quotations are from Further Derivations, ch. 3, p. 22. Between them the book displays the σ-Einstein Field Equation, G_μν(g^(σ)) + σ dW_μν / C = 8π T_μν + O(σ²/C²), which is the equation written on this node (together with lim_(C→0) K = 0). The typographic quotation marks around “soft core” on p. 21 follow the Further Derivations printing. On p. 388 of the first book, “soft cores” is italic and the surrounding sentence is set in bold.",
-      "A sentence on p. 21 that misspells “General Relativity” is not quoted. The fourth-order status of geometry, and the slogan “Singularities are impossible,” are quoted on the parent Emergent Geometry node."
+      "The quotation is the theorem in § 3.4 of Storm Theory: Further Derivations (2026), pp. 19–20. In the book, the theorem head “Theorem (The σ-Einstein Field Equation).” is set in bold, and the sentence that runs from the end of p. 19 onto p. 20—“these invariants annihilate to zero rather than diverge. Geometry itself ceases to be definable precisely when coherence collapses.”—is also set in bold. The wording here follows the author’s request and does not mark that emphasis. The italic lead-in on p. 19, “We now state the central result of this volume,” is not part of the requested quotation."
     ],
     "sources": [
       {
         "label": "Storm Theory: Further Derivations (PDF, 2026)",
         "url": "https://stormtheory.io/Storm-Theory-Further-Derivations.pdf"
-      },
-      {
-        "label": "Storm Theory: σ, Coherence, and the End of Singularities (PDF, 2026)",
-        "url": "https://stormtheory.io/Storm-Theory.pdf"
       }
     ]
   },

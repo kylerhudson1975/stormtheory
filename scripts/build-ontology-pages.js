@@ -269,20 +269,51 @@ function quoteParas(s) {
     .join("");
 }
 
+function mathItem(item, defaultDisplay) {
+  const tex = item && typeof item === "object" ? item.tex : item;
+  const display = item && typeof item === "object" && Object.prototype.hasOwnProperty.call(item, "display")
+    ? !!item.display
+    : defaultDisplay;
+  const html = renderQuoteTex(tex, display);
+  return html ? { html, display } : null;
+}
+
 function quoteBodyHtml(q) {
   const raw = q && typeof q === "object" ? q.text || "" : q;
   const tex = q && typeof q === "object" ? q.tex : null;
   const display = !(q && q.display === false);
   const texList = tex == null ? [] : Array.isArray(tex) ? tex : [tex];
   if (texList.length && String(raw).includes("{{math}}")) {
-    const parts = String(raw).split("{{math}}");
-    if (parts.length === texList.length + 1) {
-      const maths = texList.map((t) => renderQuoteTex(t, display));
+    const tokenCount = String(raw).split("{{math}}").length - 1;
+    if (tokenCount === texList.length) {
+      const maths = texList.map((t) => mathItem(t, display));
       if (maths.every(Boolean)) {
         let html = "";
-        for (let i = 0; i < parts.length; i++) {
-          html += quoteParas(parts[i]);
-          if (i < maths.length) html += maths[i];
+        let mathIndex = 0;
+        const paragraphs = String(raw).split(/\n+/);
+        for (const para of paragraphs) {
+          const segs = para.split("{{math}}");
+          const onlyMath = segs.length === 2 && !segs[0].trim() && !segs[1].trim();
+          if (onlyMath && mathIndex < maths.length) {
+            html += maths[mathIndex++].html;
+            continue;
+          }
+          if (segs.length === 1 && !para.trim()) continue;
+          let inner = "";
+          for (let i = 0; i < segs.length; i++) {
+            inner += esc(segs[i]);
+            if (i < segs.length - 1 && mathIndex < maths.length) {
+              const m = maths[mathIndex++];
+              if (m.display) {
+                html += inner ? `<p>${inner}</p>` : "";
+                html += m.html;
+                inner = "";
+              } else {
+                inner += m.html;
+              }
+            }
+          }
+          if (inner.trim()) html += `<p>${inner}</p>`;
         }
         if (html) return html;
       }
