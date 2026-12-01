@@ -876,6 +876,127 @@
       }
     ]
   },
+  "kingdom-5": {
+    "quotes": [
+      {
+        "text": "In this paper it will be shown that according to the molecular-kinetic theory of heat, bodies of microscopically-visible size suspended in a liquid will perform movements of such magnitude that they can be easily observed in a microscope, on account of the molecular motions of heat. It is possible that the movements to be discussed here are identical with the so-called “ Brownian molecular motion ”; however, the information available to me regarding the latter is so lacking in precision, that I can form no judgment in the matter.",
+        "cite": "Albert Einstein, “On the Movement of Small Particles Suspended in a Stationary Liquid Demanded by the Molecular-Kinetic Theory of Heat” (1905), trans. A. D. Cowper, in Investigations on the Theory of the Brownian Movement, ed. R. Fürth (London: Methuen & Co., 1926), pp. 1–2."
+      },
+      {
+        "text": "If the movement discussed here can actually be observed (together with the laws relating to it that one would expect to find), then classical thermodynamics can no longer be looked upon as applicable with precision to bodies even of dimensions distinguishable in a microscope: an exact determination of actual atomic dimensions is then possible.",
+        "cite": "Einstein, Investigations on the Theory of the Brownian Movement (1926), p. 2."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of the 1926 Cowper translation of Einstein’s 1905 Annalen der Physik paper (vol. 17, pp. 549–560). That English edition is now in the U.S. public domain; the typographic quotation marks around “Brownian molecular motion” follow the Methuen printing. A parenthetical note marker “(1)” after “matter,” pointing to Einstein’s brief remark on the contemporary literature, is omitted.",
+      "The kingdom’s premise treats this randomness as arising from unresolved molecular degrees of freedom, with the underlying evolution still fixed by the microstate. Einstein’s paper is the opening move of that programme. Paul Langevin’s 1908 stochastic equation is quoted on the Stochastic Calculus node; Ilya Prigogine’s dissipative structures are quoted on the Prigogine node. Norbert Wiener’s 1923 memoir “Differential-Space” and Kiyosi Itô’s 1944 work on the stochastic integral remain, respectively, unquoted here (no listed-archive copy of Wiener was reached this pass) and under copyright."
+    ],
+    "sources": [
+      {
+        "label": "Einstein, Investigations on the Theory of the Brownian Movement, trans. Cowper (1926) — Internet Archive",
+        "url": "https://archive.org/details/investigationont0000albe"
+      },
+      {
+        "label": "Chance versus Randomness — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/chance-randomness/"
+      }
+    ]
+  },
+  "phylum-5a": {
+    "quotes": [
+      {
+        "text": "En réalité, cette valeur n’est qu’une moyenne, et en raison de l’irrégularité des chocs des molécules environnantes, l’action du fluide sur la particule oscille autour de la valeur précédente, de sorte que l’équation du mouvement est, dans la direction x :",
+        "cite": "Paul Langevin, “Sur la théorie du mouvement brownien,” Comptes rendus hebdomadaires des séances de l’Académie des sciences 146 (1908): 530–533, at p. 531."
+      },
+      {
+        "text": "Sur la force complémentaire X nous savons qu’elle est indifféremment positive et négative, et sa grandeur est telle qu’elle maintient l’agitation de la particule que, sans elle, la résistance visqueuse finirait par arrêter.",
+        "cite": "Langevin, “Sur la théorie du mouvement brownien,” p. 531."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of the 1908 French original, as transcribed on Wikisource from the Comptes rendus. A close English reading aid, provided only as a reading aid and not as a quoted translation: “In reality, this value is only an average, and because of the irregularity of the impacts of the surrounding molecules, the action of the fluid on the particle oscillates about the preceding value, so that the equation of motion is, in the direction x: [his Eq. (3)]. Concerning the complementary force X, we know that it is indifferently positive and negative, and that its magnitude is such that it maintains the agitation of the particle, which, without it, the viscous resistance would eventually bring to a stop.” Eq. (3) is the Langevin equation: inertial term, Stokes drag, and a fluctuating complementary force X.",
+      "This is the physical ancestor of the stochastic calculus named on this phylum: a trajectory driven by irregular molecular shocks, later formalized as white noise and the Wiener increment dWₜ. Norbert Wiener’s 1923 paper “Differential-Space” (Journal of Mathematics and Physics 2: 131–174) is in the U.S. public domain, but a copy was not obtained from a listed archive this pass and is not quoted. Kiyosi Itô and Ruslan Stratonovich are taken up, by citation only, on the Itô & Stratonovich node."
+    ],
+    "sources": [
+      {
+        "label": "Langevin, “Sur la théorie du mouvement brownien” (1908) — Wikisource",
+        "url": "https://fr.wikisource.org/wiki/Sur_la_th%C3%A9orie_du_mouvement_brownien"
+      },
+      {
+        "label": "Einstein, Investigations on the Theory of the Brownian Movement, trans. Cowper (1926) — Internet Archive",
+        "url": "https://archive.org/details/investigationont0000albe"
+      }
+    ]
+  },
+  "fw-5a-1": {
+    "quotes": [],
+    "footnotes": [
+      "No legally free, verifiable extract from Kiyosi Itô, Ruslan Stratonovich, or Bernt Øksendal was included in this batch. Itô’s foundational papers — including the 1944 work named on this node and the later memoir “On Stochastic Differential Equations,” Memoirs of the American Mathematical Society 4 (1951) — remain under copyright, as do Stratonovich’s papers on the conversion between stochastic calculi and Øksendal’s textbook.",
+      "The Itô integral and the Stratonovich integral are two ways of giving a precise meaning to the pathwise integral ∫ σ dW that formalizes Langevin’s fluctuating force. Langevin’s 1908 account of that force is quoted on the parent Stochastic Calculus node. The node equation Xₜ = X₀ + ∫ μ ds + ∫ σ dWₛ is the integral form of an Itô (or Stratonovich) stochastic differential equation."
+    ],
+    "sources": [
+      {
+        "label": "Langevin, “Sur la théorie du mouvement brownien” (1908) — Wikisource",
+        "url": "https://fr.wikisource.org/wiki/Sur_la_th%C3%A9orie_du_mouvement_brownien"
+      },
+      {
+        "label": "Chance versus Randomness — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/chance-randomness/"
+      }
+    ]
+  },
+  "fw-5a-2": {
+    "quotes": [
+      {
+        "text": "A process of diffusion, which is to be looked upon as a result of the irregular movement of the particles produced by the thermal molecular movement.",
+        "cite": "Albert Einstein, “On the Movement of Small Particles Suspended in a Stationary Liquid Demanded by the Molecular-Kinetic Theory of Heat” (1905), trans. A. D. Cowper, in Investigations on the Theory of the Brownian Movement, ed. R. Fürth (London: Methuen & Co., 1926), p. 11, § 4 (heading of subsection 2)."
+      },
+      {
+        "text": "The mean displacement is therefore proportional to the square root of the time.",
+        "cite": "Einstein, Investigations on the Theory of the Brownian Movement (1926), p. 17, § 4."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of the 1926 Cowper translation of the 1905 paper, now in the U.S. public domain. In § 4 Einstein identifies diffusion with the irregular motion of the suspended particles; in the same development he obtains λ_x = √(2Dt) for the root-mean-square displacement along one axis, from which the quoted sentence on p. 17 follows. That relation is the bridge this node describes: a single-particle random trajectory (Langevin) implies a deterministic diffusion equation for the probability density (the Fokker–Planck / Smoluchowski equation written here as ∂P/∂t = −∂ₓ(μP) + ∂ₓ²(DP)).",
+      "Paul Langevin’s 1908 equation, which supplies the trajectory side of the correspondence, is quoted on the Stochastic Calculus node. Adriaan Fokker’s 1914 Annalen der Physik paper, Max Planck’s related work, and Marian Smoluchowski’s 1906 memoir are not quoted in this batch; Fokker (1914) and Smoluchowski (1906) are in the U.S. public domain in the original German, but verified extracts were not prepared here."
+    ],
+    "sources": [
+      {
+        "label": "Einstein, Investigations on the Theory of the Brownian Movement, trans. Cowper (1926) — Internet Archive",
+        "url": "https://archive.org/details/investigationont0000albe"
+      },
+      {
+        "label": "Langevin, “Sur la théorie du mouvement brownien” (1908) — Wikisource",
+        "url": "https://fr.wikisource.org/wiki/Sur_la_th%C3%A9orie_du_mouvement_brownien"
+      }
+    ]
+  },
+  "phylum-5b": {
+    "quotes": [
+      {
+        "text": "This result, which allows one to extract equilibrium information (the free energy difference ΔF) from the ensemble of non-equilibrium (finite-time) measurements described above, is independent of both the path γ from A to B, and the rate at which the parameters are switched along the path.",
+        "cite": "C. Jarzynski, “A nonequilibrium equality for free energy differences,” arXiv:cond-mat/9610209v1, 30 October 1996, p. 2."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of the author-posted arXiv preprint (v1, 30 October 1996), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. The quoted sentence immediately follows Jarzynski’s Eq. (2a), printed with an overbar (denoting an ensemble average) over the left-hand side: ‾(exp −βW) = exp −βΔF, where β ≡ 1/k_B T. That is the relation written on this node as ⟨e^(−βW)⟩ = e^(−βΔF). Immediately before the displayed equation he writes: “Eq. 1 is an inequality. By contrast, the new result derived in this paper is the following equality.” The current arXiv PDF carries a typesetter date of 26 November 2024 at the head of the first page; the text quoted is that of v1 (30 October 1996).",
+      "The second half of this node’s equation, dS = dᵢS + dₑS with dᵢS ≥ 0, is the irreversible entropy balance associated with Prigogine. His account of dissipative structures is quoted on the Dissipative Structures node rather than repeated here. Ludwig Boltzmann, also named on this phylum, is not quoted in this batch. Gavin Crooks’s fluctuation theorem is quoted on the Stochastic Thermodynamics node."
+    ],
+    "sources": [
+      {
+        "label": "C. Jarzynski, “A nonequilibrium equality for free energy differences” (arXiv:cond-mat/9610209v1) — abstract page",
+        "url": "https://arxiv.org/abs/cond-mat/9610209"
+      },
+      {
+        "label": "C. Jarzynski, “A nonequilibrium equality for free energy differences” (arXiv:cond-mat/9610209v1) — PDF",
+        "url": "https://arxiv.org/pdf/cond-mat/9610209"
+      },
+      {
+        "label": "Boltzmann’s Work in Statistical Physics — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/statphys-Boltzmann/"
+      }
+    ]
+  },
   "fw-5b-1": {
     "quotes": [
       {
@@ -899,6 +1020,92 @@
       {
         "label": "Ilya Prigogine, Nobel Lecture (1977) — official PDF",
         "url": "https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf"
+      }
+    ]
+  },
+  "fw-5b-2": {
+    "quotes": [
+      {
+        "text": "In this paper we will derive the following, somewhat generalized, version of this theorem for stochastic microscopically reversible dynamics:",
+        "cite": "Gavin E. Crooks, “Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences,” arXiv:cond-mat/9901352v4, 29 July 1999, p. 1."
+      },
+      {
+        "text": "Here ω is the entropy production of the driven system measured over some time interval, P_F(ω) is the probability distribution of this entropy production, and P_R(ω) is the probability distribution of the entropy production when the system is driven in a time-reversed manner.",
+        "cite": "Crooks, arXiv:cond-mat/9901352v4, p. 1, following Eq. (2)."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of the author-posted arXiv preprint (v4, 29 July 1999), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. The first quoted sentence ends with a colon, after which Crooks displays Eq. (2): P_F(+ω) / P_R(−ω) = e^{+ω}, with roman subscripts F and R. ω is the entropy production along a trajectory (already scaled so that the right-hand side is e^{+ω}); that is the relation written on this node as P(+ΔS) / P(−ΔS) = e^(ΔS/k_B). The second quoted sentence immediately follows the displayed equation. The current arXiv PDF carries a typesetter date of 26 November 2024 at the head of the first page; the text quoted is that of v4 (29 July 1999).",
+      "Christopher Jarzynski’s nonequilibrium work equality, which Crooks uses in the same paper, is quoted on the parent Non-Equilibrium Statistical Physics node. Udo Seifert, also named here, is not quoted in this batch; later author-posted arXiv reviews of his on stochastic thermodynamics exist but are left unused."
+    ],
+    "sources": [
+      {
+        "label": "Gavin E. Crooks, “Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences” (arXiv:cond-mat/9901352v4) — abstract page",
+        "url": "https://arxiv.org/abs/cond-mat/9901352"
+      },
+      {
+        "label": "Gavin E. Crooks, “Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences” (arXiv:cond-mat/9901352v4) — PDF",
+        "url": "https://arxiv.org/pdf/cond-mat/9901352"
+      },
+      {
+        "label": "C. Jarzynski, “A nonequilibrium equality for free energy differences” (arXiv:cond-mat/9610209v1) — PDF",
+        "url": "https://arxiv.org/pdf/cond-mat/9610209"
+      }
+    ]
+  },
+  "phylum-5c": {
+    "quotes": [
+      {
+        "text": "A very small cause which escapes our notice determines a considerable effect that we cannot fail to see, and then we say that that effect is due to chance.",
+        "cite": "Henri Poincaré, Science and Method, trans. Francis Maitland (London: Thomas Nelson and Sons, 1914), Book I, ch. IV (“Chance”), pp. 67–68."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of the 1914 Maitland translation, now in the U.S. public domain. The sentence falls at the turn of pp. 67–68 and immediately precedes the longer passage on approximate initial data already quoted on the Poincaré / sensitive-dependence node of Kingdom 1. It is the same doctrine this phylum records: a fully deterministic law can still yield apparently chancy, unpredictable behaviour because trajectories diverge from arbitrarily small differences in the initial conditions (the node’s δx(t) ≈ δx(0) e^(λt) for λ > 0).",
+      "Edward Lorenz’s 1963 Journal of the Atmospheric Sciences paper and Mitchell Feigenbaum’s period-doubling papers remain under copyright and are not quoted; they are cited on the nodes below. Stephen Smale, also named here, is likewise not quoted in this batch."
+    ],
+    "sources": [
+      {
+        "label": "Poincaré, Science and Method (Maitland translation, 1914) — Internet Archive",
+        "url": "https://archive.org/details/sciencemethod00poinuoft"
+      },
+      {
+        "label": "Chaos — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/chaos/"
+      }
+    ]
+  },
+  "fw-5c-1": {
+    "quotes": [],
+    "footnotes": [
+      "No legally free, verifiable extract from Edward Lorenz, David Ruelle, or Floris Takens was included in this batch. Lorenz’s seminal paper, “Deterministic Nonperiodic Flow,” Journal of the Atmospheric Sciences 20 (1963): 130–141, remains under copyright, as do Ruelle and Takens, “On the Nature of Turbulence,” Communications in Mathematical Physics 20 (1971): 167–192.",
+      "The system written on this node, ẋ = σ(y − x), ẏ = x(ρ − z) − y, ż = xy − βz, is the three-variable model Lorenz introduced in that 1963 paper, whose bounded aperiodic trajectories on a fractal attractor are the standard illustration of the butterfly effect. The deterministic sensitive dependence that this framework exemplifies is quoted, from Poincaré, on the parent Deterministic Chaos node."
+    ],
+    "sources": [
+      {
+        "label": "Poincaré, Science and Method (Maitland translation, 1914) — Internet Archive",
+        "url": "https://archive.org/details/sciencemethod00poinuoft"
+      },
+      {
+        "label": "Chaos — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/chaos/"
+      }
+    ]
+  },
+  "fw-5c-2": {
+    "quotes": [],
+    "footnotes": [
+      "No legally free, verifiable extract from Mitchell Feigenbaum or Robert May was included in this batch. Feigenbaum’s papers on the universal period-doubling constant — including “Quantitative Universality for a Class of Nonlinear Transformations,” Journal of Statistical Physics 19 (1978): 25–52, and “The Universal Metric Properties of Nonlinear Transformations,” Journal of Statistical Physics 21 (1979): 669–706 — remain under copyright, as does Robert M. May, “Simple Mathematical Models with Very Complicated Dynamics,” Nature 261 (1976): 459–467.",
+      "The node equation δ ≈ 4.669… is Feigenbaum’s universal constant for the successive ratios of the parameter intervals at which period doublings accumulate, independent of the particular unimodal map (logistic and others). Poincaré’s account of small causes and large effects, quoted on the parent Deterministic Chaos node, is the older deterministic background for this route to chaos."
+    ],
+    "sources": [
+      {
+        "label": "Chaos — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/chaos/"
+      },
+      {
+        "label": "Poincaré, Science and Method (Maitland translation, 1914) — Internet Archive",
+        "url": "https://archive.org/details/sciencemethod00poinuoft"
       }
     ]
   }
