@@ -108,7 +108,7 @@ const TAXONOMY_DATA = {
                   domainGroup: "determinism",
                   title: "Classical Field Theory & Macroscopic Thermodynamics",
                   figures: "James Clerk Maxwell, Michael Faraday, Hendrik Lorentz, Sadi Carnot, Rudolf Clausius",
-                  equation: "∂ᵤFᵘᵛ = μ₀Jᵛ ,  ∂_[α F_βγ] = 0",
+                  equation: "∂_μF^{μν} = μ₀J^ν ,  ∂_[α F_βγ] = 0",
                   premise: "Continuous local fields propagating at finite speed and deterministic macroscopic state-variable relations.",
                   children: [
                     {
@@ -141,7 +141,7 @@ const TAXONOMY_DATA = {
               domainGroup: "determinism",
               title: "Relativistic Spacetime & Block-Universe Geometry",
               figures: "Albert Einstein, Hermann Minkowski, Karl Schwarzschild, Roy Kerr, Roger Penrose",
-              equation: "Gᵤᵥ + Λgᵤᵥ = (8πG / c⁴) Tᵤᵥ",
+              equation: "G_μν + Λg_μν = (8πG / c⁴) T_μν",
               premise: "Reality modeled as a four-dimensional geometric manifold where past, present, and future events coexist in an invariant causal structure.",
               children: [
                 {
@@ -159,7 +159,7 @@ const TAXONOMY_DATA = {
                       domainGroup: "determinism",
                       title: "Minkowski Spacetime & Lorentz Covariance",
                       figures: "Hermann Minkowski, Albert Einstein",
-                      equation: "x′ᵘ = Λᵘ_ᵥ xᵛ ,  ηᵤᵥ Λᵘ_α Λᵛ_β = η_αβ",
+                      equation: "x′^μ = Λ^μ_ν x^ν ,  η_μν Λ^μ_α Λ^ν_β = η_αβ",
                       premise: "Unification of space and time into a pseudo-Euclidean 4-manifold with strict light-cone causality.",
                       children: []
                     }
@@ -171,7 +171,7 @@ const TAXONOMY_DATA = {
                   domainGroup: "determinism",
                   title: "General Relativity & Dynamical Metric Geometry",
                   figures: "Albert Einstein (1915), David Hilbert, Karl Schwarzschild, Alexander Friedmann",
-                  equation: "Rᵤᵥ − ½Rgᵤᵥ + Λgᵤᵥ = (8πG/c⁴)Tᵤᵥ",
+                  equation: "R_μν − ½Rg_μν + Λg_μν = (8πG/c⁴)T_μν",
                   premise: "Gravitation realized as spacetime curvature determined by stress-energy, evolving deterministically via Cauchy initial-value formulations.",
                   children: [
                     {
@@ -180,7 +180,7 @@ const TAXONOMY_DATA = {
                       domainGroup: "determinism",
                       title: "Einstein Field Equations & Geodesic Motion",
                       figures: "Albert Einstein, Tullio Levi-Civita, Marcel Grossmann",
-                      equation: "d²xᵘ/dτ² + Γᵘ_αβ (dxᵅ/dτ)(dxᵝ/dτ) = 0",
+                      equation: "d²x^μ/dτ² + Γ^μ_αβ (dxᵅ/dτ)(dxᵝ/dτ) = 0",
                       premise: "Free-falling matter follows extremal geodesics through curved pseudo-Riemannian spacetime.",
                       children: []
                     },
@@ -274,7 +274,7 @@ const TAXONOMY_DATA = {
                       domainGroup: "determinism",
                       title: "Gauge Field Theories (QED, QCD & Electroweak)",
                       figures: "Chen-Ning Yang, Robert Mills, Richard Feynman, Murray Gell-Mann",
-                      equation: "ℒ_YM = −¼ Fᵘᵛ_a F^a_μν + ψ̄(iγᵘDᵤ − m)ψ",
+                      equation: "ℒ_YM = −¼ F^{μν}_a F^a_μν + ψ̄(iγ^μ D_μ − m)ψ",
                       premise: "Local SU(3) × SU(2) × U(1) gauge symmetries dictating strong, weak, and electromagnetic interactions.",
                       children: []
                     }
@@ -514,7 +514,7 @@ const TAXONOMY_DATA = {
                       domainGroup: "determinism",
                       title: "Thermodynamic & Entropic Gravity",
                       figures: "Ted Jacobson (1995), Erik Verlinde (2011), Thanu Padmanabhan",
-                      equation: "F Δx = T ΔS  ⇒  Gᵤᵥ = (8πG/c⁴)Tᵤᵥ",
+                      equation: "F Δx = T ΔS  ⇒  G_μν = (8πG/c⁴)T_μν",
                       premise: "Interprets Einstein's equations as an emergent equation of state arising from horizon entropy and microscopic statistical degrees of freedom.",
                       children: []
                     }
@@ -623,12 +623,12 @@ const TAXONOMY_DATA = {
 
 const EQUATION_TEX = {
   "fw-1b-2": "|\\delta x(t)| \\approx |\\delta x(0)|\\, e^{\\lambda t} \\quad (\\lambda > 0)",
-  "phylum-1c": "\\partial_u F^{uv} = \\mu_0 J^v,\\quad \\partial_{[\\alpha} F_{\\beta\\gamma]} = 0",
-  "fw-2a-1": "x^{\\prime u} = \\Lambda^u_{\\,v} x^v,\\quad \\eta_{uv}\\Lambda^u_{\\alpha}\\Lambda^v_{\\beta} = \\eta_{\\alpha\\beta}",
-  "fw-2b-1": "d^2 x^u/d\\tau^2 + \\Gamma^u_{\\alpha\\beta}\\,(dx^\\alpha/d\\tau)(dx^\\beta/d\\tau) = 0",
+  "phylum-1c": "\\partial_\\mu F^{\\mu\\nu} = \\mu_0 J^\\nu,\\quad \\partial_{[\\alpha} F_{\\beta\\gamma]} = 0",
+  "fw-2a-1": "x^{\\prime\\mu} = \\Lambda^\\mu_{\\,\\nu} x^\\nu,\\quad \\eta_{\\mu\\nu}\\Lambda^\\mu_{\\alpha}\\Lambda^\\nu_{\\beta} = \\eta_{\\alpha\\beta}",
+  "fw-2b-1": "d^2 x^\\mu/d\\tau^2 + \\Gamma^\\mu_{\\alpha\\beta}\\,(dx^\\alpha/d\\tau)(dx^\\beta/d\\tau) = 0",
   "phylum-3a": "|\\Psi(t)\\rangle = e^{-i\\hat{H}t/\\hbar}\\,|\\Psi(0)\\rangle",
   "fw-3a-1": "\\begin{aligned}&\\hat{U}_{\\mathrm{total}}|\\psi\\rangle_{\\mathrm{sys}}\\otimes|E_0\\rangle_{\\mathrm{env}} \\\\&\\quad = \\sum c_i |\\psi_i\\rangle_{\\mathrm{sys}}\\otimes|E_i\\rangle_{\\mathrm{env}}\\end{aligned}",
-  "fw-3c-1": "\\mathcal{L}_{\\mathrm{YM}} = -\\tfrac{1}{4} F^{uv}_a F^a_{\\mu\\nu} + \\bar{\\psi}(i\\gamma^u D_u - m)\\psi",
+  "fw-3c-1": "\\mathcal{L}_{\\mathrm{YM}} = -\\tfrac{1}{4} F^{\\mu\\nu}_a F^a_{\\mu\\nu} + \\bar{\\psi}(i\\gamma^\\mu D_\\mu - m)\\psi",
   "fw-4b-1": "\\lambda_{\\mathrm{macro}} \\approx N \\cdot \\lambda_{\\mathrm{micro}}",
   "fw-4b-2": "\\tau \\approx \\hbar / E_G",
   "phylum-5b": "\\begin{aligned}\\langle e^{-\\beta W}\\rangle &= e^{-\\beta\\Delta F}, \\\\dS &= d_i S + d_e S \\quad (d_i S \\ge 0)\\end{aligned}",
@@ -652,9 +652,9 @@ const EQUATION_TEX = {
   "fw-1b-1": "\\nabla\\cdot u = 0,\\quad Du/Dt = -(1/\\rho)\\nabla p + \\nu\\nabla^2 u",
   "fw-1c-1": "\\nabla\\times E = -\\partial B/\\partial t,\\quad \\nabla\\times B = \\mu_0 J + \\mu_0\\varepsilon_0\\partial E/\\partial t",
   "fw-1c-2": "dU = T\\,dS - P\\,dV + \\sum \\mu_i\\,dN_i",
-  "kingdom-2": "G_{uv} + \\Lambda g_{uv} = (8\\pi G / c^4)\\, T_{uv}",
+  "kingdom-2": "G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = (8\\pi G / c^4)\\, T_{\\mu\\nu}",
   "phylum-2a": "ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2",
-  "phylum-2b": "R_{uv} - \\tfrac{1}{2} R g_{uv} + \\Lambda g_{uv} = (8\\pi G/c^4)T_{uv}",
+  "phylum-2b": "R_{\\mu\\nu} - \\tfrac{1}{2} R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = (8\\pi G/c^4)T_{\\mu\\nu}",
   "fw-2b-2": "ds^2 = -dt^2 + a(t)^2\\bigl[dr^2/(1-kr^2) + r^2 d\\Omega^2\\bigr]",
   "kingdom-3": "i\\hbar\\,\\partial_t|\\Psi\\rangle = \\hat{H}|\\Psi\\rangle",
   "phylum-3b": "dq_k/dt = (\\hbar/m_k)\\,\\mathrm{Im}(\\nabla_k\\Psi / \\Psi)",
@@ -677,7 +677,7 @@ const EQUATION_TEX = {
   "fw-6a-1": "\\text{Order} + \\text{Number} = \\text{Geometry}",
   "phylum-6b": "\\partial\\phi(x,\\tau)/\\partial\\tau = -\\delta S[\\phi]/\\delta\\phi(x,\\tau) + \\eta(x,\\tau)",
   "fw-6b-1": "dX_t = b(X_t, t)\\,dt + \\sqrt{\\hbar/m}\\,dW_t",
-  "fw-6b-2": "F\\,\\Delta x = T\\,\\Delta S \\quad\\Rightarrow\\quad G_{uv} = (8\\pi G/c^4)T_{uv}",
+  "fw-6b-2": "F\\,\\Delta x = T\\,\\Delta S \\quad\\Rightarrow\\quad G_{\\mu\\nu} = (8\\pi G/c^4)T_{\\mu\\nu}",
 };
 const COUNTERFEIT_KINGDOM_IDS = ["kingdom-4", "kingdom-5", "kingdom-6"];
 

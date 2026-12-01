@@ -420,7 +420,7 @@ const GLOSSARY = [
       { label: "Force", definition: "In Newton’s second law, F is a force.", nodeIds: ["fw-1a-1"] },
       { label: "Effective gravitational 3-force", definition: "On the Storm gravitation node, F is the “Effective gravitational 3-force,” written F = −m ∇Φ_coh + F_stoch.", source: "Further Derivations, Notation Table, Coherence-Gradient Force Law & Post-Newtonian.", nodeIds: ["fw-7b-2"] },
       { label: "Coherent filament (first book)", definition: "The first book defines F as “Coherent filament: fundamental persistent structure in the Storm (growth/decay/reinforcement).” That sense is not the F used on the gravitation node. Filament density in the Lagrangian is written ρ_F, not bare F.", source: "Storm Theory, Notation Table, Part III Symbols (Coherence Lagrangian & Filament Ontology)." },
-      { label: "Field strength", definition: "F^{μν} (or F^{uv}) is the electromagnetic or Yang–Mills field-strength tensor.", nodeIds: ["phylum-1c","fw-3c-1"] },
+      { label: "Field strength", definition: "F^{μν} is the electromagnetic or Yang–Mills field-strength tensor.", nodeIds: ["phylum-1c","fw-3c-1"] },
       { label: "Free energy", definition: "In the fluctuation relation, ΔF is a free-energy difference.", nodeIds: ["phylum-5b"] }
     ]
   },
