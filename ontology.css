@@ -509,25 +509,36 @@ html, body {
     font-synthesis: none !important;
     color: inherit;
 }
-.card-equation.is-typeset .katex,
-#inspector-equation.is-typeset .katex {
-    font-size: 1.05em;
+.card-equation.is-typeset .katex {
+    font-size: 1.35em;
     line-height: 1.45;
+}
+#inspector-equation.is-typeset .katex {
+    font-size: 1.35em;
+    line-height: 1.5;
 }
 .card-equation.is-typeset,
 #inspector-equation.is-typeset,
 .print-eq.is-typeset {
-    overflow: visible;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+.card-equation.is-typeset .katex-display,
+#inspector-equation.is-typeset .katex-display,
+.print-eq.is-typeset .katex-display {
+    margin: 0.2em 0;
+    max-width: 100%;
 }
 .card-equation.is-typeset .katex-html,
 #inspector-equation.is-typeset .katex-html,
 .print-eq.is-typeset .katex-html {
     white-space: nowrap;
-    text-align: left;
     max-width: 100%;
 }
 #inspector-equation.is-typeset {
-    font-size: 18px;
+    font-size: 16px;
+    text-align: center;
 }
 @media print {
     .print-eq.is-typeset,

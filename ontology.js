@@ -635,9 +635,9 @@ const EQUATION_TEX = {
   "fw-5b-2": "P(+\\Delta S)/P(-\\Delta S) = e^{\\Delta S/k_{\\mathrm{B}}}",
   "phylum-5c": "\\delta x(t) \\approx \\delta x(0)\\, e^{\\lambda t} \\quad (\\lambda > 0)",
   "phylum-6a": "P(n) = (\\rho V)^n e^{-\\rho V}/n!",
-  "domain-indeterminism": "\\begin{aligned}dX_t &= (\\alpha\\, X_t - \\beta\\, X_t^3 + \\sum \\gamma_i X_t^{i})\\,dt \\\\&\\quad + \\sigma X_t\\,dW_t\\end{aligned}",
+  "domain-indeterminism": "dX_{t}=\\left(\\alpha X_{t}-\\beta X_{t}^{3}+\\sum_{i=1}^{n}\\gamma_{i}X_{t}^{i}\\right)dt+\\sigma X_{t}\\,dW_{t}",
   "kingdom-7": "\\begin{aligned}\\mathcal{L}_{\\mathrm{coh}} &= \\tfrac{1}{2} \\rho_C(\\sigma,\\Omega)\\,(\\partial_t C)^{2} \\\\&\\quad -\\bigl[(\\kappa(\\sigma)/2)\\,|\\nabla C|^{2} \\\\&\\qquad - (\\alpha(\\sigma,\\Omega)/2)\\,C^{2} \\\\&\\qquad + (\\beta/4)\\,C^{4} + \\mu(\\sigma)\\,C \\\\&\\qquad - \\lambda(\\sigma,\\Omega)\\,\\rho_F C \\\\&\\qquad + \\mathcal{I}[C,\\rho_F]\\bigr]\\end{aligned}",
-  "phylum-7a": "\\begin{aligned}dX_t &= (\\alpha\\, X_t - \\beta\\, X_t^3 + \\sum \\gamma_i X_t^{i})\\,dt \\\\&\\quad + \\sigma X_t\\,dW_t; \\\\\\tau &= C/\\sigma_{\\mathrm{local}}\\end{aligned}",
+  "phylum-7a": "dX_{t}=\\left(\\alpha X_{t}-\\beta X_{t}^{3}+\\sum_{i=1}^{n}\\gamma_{i}X_{t}^{i}\\right)dt+\\sigma X_{t}\\,dW_{t};\\quad \\tau = C/\\sigma_{\\mathrm{local}}",
   "fw-7a-1": "\\begin{aligned}&\\sigma > 0\\text{ everywhere}; \\\\&C(X) > 0 \\iff \\\\&\\quad\\text{local self-maintenance}; \\\\&\\tau(X) = C(X)/\\sigma_{\\mathrm{local}}\\end{aligned}",
   "fw-7a-2": "\\begin{aligned}\\mathcal{L}_{\\mathrm{coh}} &= \\tfrac{1}{2} \\rho_C (\\partial_t C)^{2} \\\\&\\quad -\\bigl[\\kappa(\\sigma)/2\\,|\\nabla C|^{2} + V(C;\\sigma,\\Omega) \\\\&\\qquad - \\lambda \\rho_F C + \\mathcal{J}\\bigr]\\end{aligned}",
   "phylum-7b": "\\begin{aligned}&G_{\\mu\\nu}(g^{(\\sigma)}) + (\\sigma/C)\\,dW_{\\mu\\nu} \\\\&\\quad = 8\\pi T_{\\mu\\nu} + O(\\sigma^2/C^2); \\\\&\\Phi = C_{\\mathrm{env}}/(C_{\\mathrm{env}}+\\sigma)\\end{aligned}",
@@ -704,8 +704,10 @@ const HORIZONTAL_GAP = 94;
 const VERTICAL_GAP = 22;
 const CANVAS_PADDING = 120;
 
-function renderEquation(el, node, fontPx) {
+function renderEquation(el, node, fontPx, opts) {
   const tex = EQUATION_TEX[node.id];
+  const display = !opts || opts.display !== false;
+  const flushLeft = !opts || opts.fleqn !== false;
   el.classList.toggle("is-typeset", !!tex);
   if (!tex || typeof katex === "undefined") {
     el.textContent = node.equation;
@@ -715,12 +717,12 @@ function renderEquation(el, node, fontPx) {
   try {
     katex.render(tex, el, {
       throwOnError: false,
-      displayMode: false,
+      displayMode: display,
       output: "html",
       strict: "ignore",
       trust: false,
       maxSize: 24,
-      fleqn: true
+      fleqn: flushLeft
     });
   } catch (err) {
     el.classList.remove("is-typeset");
@@ -1064,7 +1066,7 @@ function buildCardElement(node, hasChildren, isExpanded, isInteractive = true) {
 
   const eqBox = document.createElement("div");
   eqBox.className = "card-equation font-math";
-  renderEquation(eqBox, node);
+  renderEquation(eqBox, node, null, { display: true, fleqn: true });
   body.appendChild(eqBox);
 
   const figuresEl = document.createElement("div");
@@ -1180,7 +1182,7 @@ function renderInspector() {
     pageLink.href = `ontology/${encodeURIComponent(node.id)}/`;
     pageLink.textContent = "Open node page";
   }
-  renderEquation(inspectorEquationEl, node, 18);
+  renderEquation(inspectorEquationEl, node, 16, { display: true, fleqn: false });
   inspectorFiguresEl.textContent = node.figures;
   inspectorPremiseEl.textContent = node.premise;
 

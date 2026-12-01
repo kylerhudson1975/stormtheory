@@ -206,8 +206,19 @@ body.counterfeit-line .equation-block { color: #cfc4b0; border-style: dashed; bo
     color: inherit;
     font-family: inherit;
 }
-.equation-block.is-typeset .katex { font-size: 1.15em; line-height: 1.5; }
-.equation-block.is-typeset .katex-html { white-space: nowrap; text-align: left; }
+.equation-block.is-typeset {
+    font-size: 1.12rem;
+    text-align: center;
+}
+.equation-block.is-typeset .katex { font-size: 1.5em; line-height: 1.5; }
+.equation-block.is-typeset .katex-display {
+    margin: 0.25em 0;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+.equation-block.is-typeset .katex-html { white-space: nowrap; }
 
 .symbol-links, .rel-list, .toc {
     list-style: none;

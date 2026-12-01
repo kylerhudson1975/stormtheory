@@ -378,7 +378,7 @@ function writeNodePage(node, texMap, seeAlso, extras) {
   let eqInner;
   let eqClass = "equation-block font-math";
   if (tex) {
-    const html = renderTex(tex, false);
+    const html = renderTex(tex, true);
     if (html) {
       eqInner = html;
       eqClass += " is-typeset";
