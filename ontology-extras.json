@@ -1108,5 +1108,193 @@
         "url": "https://archive.org/details/sciencemethod00poinuoft"
       }
     ]
+  },
+  "kingdom-6": {
+    "quotes": [
+      {
+        "text": "The causal set idea is, in essence, nothing more than an attempt to combine the twin ideas of discreteness and order to produce a structure on which a theory of quantum gravity can be based.",
+        "cite": "Rafael D. Sorkin, “Causal Sets: Discrete Gravity (Notes for the Valdivia Summer School),” arXiv:gr-qc/0309009v1, 1 September 2003, p. 5."
+      },
+      {
+        "text": "The insight underlying these proposals is that, in passing from the continuous to the discrete, one actually gains certain information, because “volume” can now be assessed (as Riemann said) by counting; and with both order and volume information present, we have enough to recover geometry.",
+        "cite": "Sorkin, arXiv:gr-qc/0309009v1, p. 5."
+      },
+      {
+        "text": "Gravity is explained as an entropic force caused by changes in the information associated with the positions of material bodies. A relativistic generalization of the presented arguments directly leads to the Einstein equations.",
+        "cite": "Erik Verlinde, “On the Origin of Gravity and the Laws of Newton,” arXiv:1001.0785v1, 6 January 2010, abstract."
+      }
+    ],
+    "footnotes": [
+      "The first two quotations are from Sorkin’s author-posted Valdivia lecture notes (v1, 1 September 2003), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. In the second sentence the words “gains,” “by counting,” and the “and” before “volume information” are italic in the preprint. The typographic quotation marks around “volume” follow the preprint. The current arXiv PDF carries a typesetter date of 26 November 2024 on the first page; the text quoted is that of v1 (1 September 2003).",
+      "The third quotation is from Verlinde’s author-posted preprint (v1, 6 January 2010), used here under the arXiv nonexclusive distribution license 1.0. A short passage is quoted from a work that remains under copyright. It is taken from the abstract; the preceding abstract sentence states that Newton’s law of gravitation arises “naturally and unavoidably in a theory in which space is emergent through a holographic scenario.”",
+      "Ted Jacobson’s derivation of the Einstein equation from δQ = TdS is quoted on the Thermodynamic & Entropic Gravity node. Edward Nelson’s 1966 Physical Review paper on stochastic mechanics and Wojciech Zurek’s work on decoherence and einselection, both named on this kingdom, remain under copyright and are not quoted in this batch. Nelson is taken up, by citation only, on the Nelson & Parisi–Wu node."
+    ],
+    "sources": [
+      {
+        "label": "Rafael D. Sorkin, “Causal Sets: Discrete Gravity” (arXiv:gr-qc/0309009v1) — abstract page",
+        "url": "https://arxiv.org/abs/gr-qc/0309009"
+      },
+      {
+        "label": "Rafael D. Sorkin, “Causal Sets: Discrete Gravity” (arXiv:gr-qc/0309009v1) — PDF",
+        "url": "https://arxiv.org/pdf/gr-qc/0309009"
+      },
+      {
+        "label": "Erik Verlinde, “On the Origin of Gravity and the Laws of Newton” (arXiv:1001.0785v1) — abstract page",
+        "url": "https://arxiv.org/abs/1001.0785"
+      },
+      {
+        "label": "Erik Verlinde, “On the Origin of Gravity and the Laws of Newton” (arXiv:1001.0785v1) — PDF",
+        "url": "https://arxiv.org/pdf/1001.0785"
+      },
+      {
+        "label": "Quantum Gravity — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/quantum-gravity/"
+      }
+    ]
+  },
+  "phylum-6a": {
+    "quotes": [
+      {
+        "text": "It is performed via a process of “sprinkling” which is the Poisson process of choosing countable subsets of the spacetime for which the expected number of points chosen from any given region of spacetime is equal to its volume in fundamental units.",
+        "cite": "Fay Dowker, “Causal sets and the deep structure of spacetime,” arXiv:gr-qc/0508109v1, 26 August 2005, pp. 5–6."
+      },
+      {
+        "text": "That this process is exactly Lorentz invariant in Minkowski spacetime is a consequence of the fact that the Minkowskian volume element is equal to the Euclidean volume element on ℝⁿ and the fact that the Poisson process in ℝⁿ is invariant under any volume preserving map.",
+        "cite": "Dowker, arXiv:gr-qc/0508109v1, p. 6."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of Dowker’s author-posted preprint (v1, 26 August 2005), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. The first sentence begins on p. 5 and finishes on p. 6. The typographic quotation marks around “sprinkling” follow the preprint; ℝⁿ is blackboard bold in the original. A parenthetical citation, “(see e.g. reference [11]),” that immediately follows the second quoted sentence is omitted. The current arXiv PDF carries a typesetter date of 26 November 2024 on the first page; the text quoted is that of v1 (26 August 2005).",
+      "This Poisson sprinkling, with expected number equal to volume in fundamental units, is the relation written on this phylum as P(n) = (ρV)ⁿ e^(−ρV) / n! and, in the mean, as the kingdom’s ⟨N⟩ = ρV. Luca Bombelli, also named here, is a co-author of the 1987 Physical Review Letters paper “Space-time as a causal set” (with Lee, Meyer, and Sorkin); that paper remains under copyright and is not quoted. Sorkin’s slogan “Order + Number = Geometry,” and the classical sequential growth dynamics, are quoted on the Causal Set Theory node."
+    ],
+    "sources": [
+      {
+        "label": "Fay Dowker, “Causal sets and the deep structure of spacetime” (arXiv:gr-qc/0508109v1) — abstract page",
+        "url": "https://arxiv.org/abs/gr-qc/0508109"
+      },
+      {
+        "label": "Fay Dowker, “Causal sets and the deep structure of spacetime” (arXiv:gr-qc/0508109v1) — PDF",
+        "url": "https://arxiv.org/pdf/gr-qc/0508109"
+      },
+      {
+        "label": "Rafael D. Sorkin, “Causal Sets: Discrete Gravity” (arXiv:gr-qc/0309009v1) — PDF",
+        "url": "https://arxiv.org/pdf/gr-qc/0309009"
+      },
+      {
+        "label": "Quantum Gravity — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/quantum-gravity/"
+      }
+    ]
+  },
+  "fw-6a-1": {
+    "quotes": [
+      {
+        "text": "The kinematic meaning of the causet hypothesis, then, is that macroscopic spacetime M is an effective description of (an approximation to) a causal set C. Mathematically C is a partial order or “poset”. Its defining order relation ≺ gives rise to the light-cone structure of spacetime, while its innate volume measure gives rise to the continuum volume element √−g d⁴x. In brief “Number = Volume”, and thus, “Order + Number = Geometry”.",
+        "cite": "Rafael D. Sorkin, “Light, Links and Causal Sets,” arXiv:0910.0673v1, 5 October 2009, p. 5."
+      },
+      {
+        "text": "In other words, we want to construct the most general (classically stochastic) “sequential growth dynamics” for causal sets.",
+        "cite": "D. P. Rideout and R. D. Sorkin, “A Classical Sequential Growth Dynamics for Causal Sets,” arXiv:gr-qc/9904062v3, 26 June 2004, p. 9."
+      },
+      {
+        "text": "By this imposing sounding phrase, we mean simply that each element is born either to the future of, or unrelated to, all existing elements; that is, no element can arise to the past of an existing element.",
+        "cite": "Rideout and Sorkin, arXiv:gr-qc/9904062v3, p. 9, “The condition of internal temporality.”"
+      }
+    ],
+    "footnotes": [
+      "The first quotation is from Sorkin’s author-posted preprint (v1, 5 October 2009), used here under the arXiv nonexclusive distribution license 1.0. A short passage is quoted from a work that remains under copyright. The typographic quotation marks around “poset,” “Number = Volume,” and “Order + Number = Geometry” follow the preprint. In the original, the continuum volume element is set as √−g d⁴x, with the radical over −g. That slogan is the relation written on this node as Order + Number = Geometry.",
+      "The second and third quotations are from Rideout and Sorkin’s author-posted preprint (v3, 26 June 2004), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. A footnote marker after “causal sets” in the second sentence is omitted. The third sentence defines their condition of internal temporality, which is the discrete causal order preserved by the stochastic birth process named in this node’s premise. The current arXiv PDF of this paper carries a typesetter date of 26 November 2024 on the first page; the text quoted is that of v3 (26 June 2004)."
+    ],
+    "sources": [
+      {
+        "label": "Rafael D. Sorkin, “Light, Links and Causal Sets” (arXiv:0910.0673v1) — abstract page",
+        "url": "https://arxiv.org/abs/0910.0673"
+      },
+      {
+        "label": "Rafael D. Sorkin, “Light, Links and Causal Sets” (arXiv:0910.0673v1) — PDF",
+        "url": "https://arxiv.org/pdf/0910.0673"
+      },
+      {
+        "label": "D. P. Rideout and R. D. Sorkin, “A Classical Sequential Growth Dynamics for Causal Sets” (arXiv:gr-qc/9904062v3) — abstract page",
+        "url": "https://arxiv.org/abs/gr-qc/9904062"
+      },
+      {
+        "label": "D. P. Rideout and R. D. Sorkin, “A Classical Sequential Growth Dynamics for Causal Sets” (arXiv:gr-qc/9904062v3) — PDF",
+        "url": "https://arxiv.org/pdf/gr-qc/9904062"
+      }
+    ]
+  },
+  "phylum-6b": {
+    "quotes": [
+      {
+        "text": "The fundamental principle at play in our analysis is this: The equilibrium thermodynamic relation δQ = TdS, as interpreted here in terms of energy flux and area of local Rindler horizons, can only be satisfied if gravitational lensing by matter energy distorts the causal structure of spacetime in just such a way that the Einstein equation holds.",
+        "cite": "Ted Jacobson, “Thermodynamics of Spacetime: The Einstein Equation of State,” arXiv:gr-qc/9504004v2, 6 June 1995, p. 4."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of Jacobson’s author-posted preprint (v2, 6 June 1995), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. It states the thermodynamic side of this phylum: gravitational field equations as an equilibrium relation. Jacobson’s abstract, which identifies that relation as an equation of state, is quoted on the Thermodynamic & Entropic Gravity node.",
+      "No legally free, verifiable extract from Edward Nelson or from Giorgio Parisi and Yongshi Wu was included in this batch. Nelson’s “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150 (1966): 1079–1085, remains under copyright, as does Parisi and Wu, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24 (1981): 483–496. The node equation ∂ϕ(x, τ)/∂τ = −δS[ϕ]/δϕ(x, τ) + η(x, τ) is the Langevin equation of Parisi–Wu stochastic quantization in a fictitious time τ. Nelson’s configuration-space diffusion is taken up, by citation only, on the node below. Parisi’s 2021 Nobel lecture does not discuss stochastic quantization (he lists it among topics omitted from the lecture) and is not quoted here."
+    ],
+    "sources": [
+      {
+        "label": "Ted Jacobson, “Thermodynamics of Spacetime: The Einstein Equation of State” (arXiv:gr-qc/9504004v2) — abstract page",
+        "url": "https://arxiv.org/abs/gr-qc/9504004"
+      },
+      {
+        "label": "Ted Jacobson, “Thermodynamics of Spacetime: The Einstein Equation of State” (arXiv:gr-qc/9504004v2) — PDF",
+        "url": "https://arxiv.org/pdf/gr-qc/9504004"
+      },
+      {
+        "label": "Quantum Gravity — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/quantum-gravity/"
+      }
+    ]
+  },
+  "fw-6b-1": {
+    "quotes": [],
+    "footnotes": [
+      "No legally free, verifiable extract from Edward Nelson, Giorgio Parisi, or Yongshi Wu was included in this batch. Nelson’s foundational paper, “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150 (1966): 1079–1085, remains under copyright, as do his later books Dynamical Theories of Brownian Motion (Princeton University Press, 1967) and Quantum Fluctuations (Princeton University Press, 1985). No author-posted arXiv copy of these works was found. Parisi and Wu, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24 (1981): 483–496, which introduces stochastic quantization, likewise remains under copyright, and no author-posted arXiv copy was found.",
+      "The node equation dXₜ = b(Xₜ, t) dt + √(ℏ/m) dWₜ is the Itô form of Nelson’s conservative Markovian diffusion in configuration space, from which, under his dynamical assumptions, the Schrödinger equation is recovered. The Parisi–Wu Langevin equation in a fictitious time, which is this phylum’s displayed equation, is a related but distinct stochastic-quantization scheme for Euclidean field theory."
+    ],
+    "sources": [
+      {
+        "label": "Quantum Gravity — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/quantum-gravity/"
+      }
+    ]
+  },
+  "fw-6b-2": {
+    "quotes": [
+      {
+        "text": "The Einstein equation is derived from the proportionality of entropy and horizon area together with the fundamental relation δQ = TdS connecting heat, entropy, and temperature. The key idea is to demand that this relation hold for all the local Rindler causal horizons through each spacetime point, with δQ and T interpreted as the energy flux and Unruh temperature seen by an accelerated observer just inside the horizon. This requires that gravitational lensing by matter energy distorts the causal structure of spacetime in just such a way that the Einstein equation holds. Viewed in this way, the Einstein equation is an equation of state.",
+        "cite": "Ted Jacobson, “Thermodynamics of Spacetime: The Einstein Equation of State,” arXiv:gr-qc/9504004v2, 6 June 1995, abstract."
+      },
+      {
+        "text": "This perspective suggests that it may be no more appropriate to canonically quantize the Einstein equation than it would be to quantize the wave equation for sound in air.",
+        "cite": "Jacobson, arXiv:gr-qc/9504004v2, abstract."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of Jacobson’s author-posted preprint (v2, 6 June 1995), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. Both passages are from the abstract. The relation δQ = TdS is the thermodynamic identity written on this node as F Δx = T ΔS, from which Jacobson obtains the Einstein equation as an equation of state. A closely related statement of the same principle, from p. 4 of the preprint, is quoted on the parent Stochastic Quantization & Emergent Gravity node.",
+      "Erik Verlinde’s account of gravity as an entropic force, including the claim that a relativistic generalization leads to the Einstein equations, is quoted on the Kingdom 6 node. Thanu Padmanabhan, also named here, is not quoted in this batch; his author-posted review “Thermodynamical Aspects of Gravity: New insights,” arXiv:0911.5004v2, 19 January 2010, is linked among the sources."
+    ],
+    "sources": [
+      {
+        "label": "Ted Jacobson, “Thermodynamics of Spacetime: The Einstein Equation of State” (arXiv:gr-qc/9504004v2) — abstract page",
+        "url": "https://arxiv.org/abs/gr-qc/9504004"
+      },
+      {
+        "label": "Ted Jacobson, “Thermodynamics of Spacetime: The Einstein Equation of State” (arXiv:gr-qc/9504004v2) — PDF",
+        "url": "https://arxiv.org/pdf/gr-qc/9504004"
+      },
+      {
+        "label": "Erik Verlinde, “On the Origin of Gravity and the Laws of Newton” (arXiv:1001.0785v1) — PDF",
+        "url": "https://arxiv.org/pdf/1001.0785"
+      },
+      {
+        "label": "T. Padmanabhan, “Thermodynamical Aspects of Gravity: New insights” (arXiv:0911.5004v2) — abstract page",
+        "url": "https://arxiv.org/abs/0911.5004"
+      }
+    ]
   }
 }
