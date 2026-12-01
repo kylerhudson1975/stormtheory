@@ -658,6 +658,64 @@
       }
     ]
   },
+  "kingdom-4": {
+    "quotes": [
+      {
+        "text": "each observation must entail a discontinuous change in the formalism describing the atomic process and therefore also a discontinuous change in the physical phenomenon itself. Whereas in the classical theory the kind of observation has no bearing on the event, in the quantum theory the disturbance associated with each observation of the atomic phenomenon has a decisive role.",
+        "cite": "Werner Heisenberg, “The development of quantum mechanics,” Nobel Lecture, 11 December 1933, in Nobel Lectures, Physics 1932, p. 297."
+      }
+    ],
+    "footnotes": [
+      "Page numbers follow the official Nobel Foundation reprint of the lecture (delivered 11 December 1933 for the reserved 1932 prize). A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation. At a line break the official reprint reads “proces sand” for “process and”; the wording quoted here is the intended “process and.”",
+      "Heisenberg is describing the orthodox picture in which a definite outcome is obtained only at an observation, and that observation changes the state discontinuously. That is the localization of indeterminism at measurement which this kingdom’s premise distinguishes from an ontic stochastic ground.",
+      "Max Born’s statistical interpretation is quoted on the Copenhagen & Von Neumann Projection Postulate node. Niels Bohr’s 1928 Nature paper “The Quantum Postulate and the Recent Development of Atomic Theory” (Nature 121: 580–590) is now in the U.S. public domain, but a stable archival text was not reached for this pass (Project Gutenberg ebook no. 72800 was returning HTTP 503) and is not quoted. John von Neumann’s 1932 Mathematische Grundlagen der Quantenmechanik remains under copyright and is not quoted. Ghirardi, Rimini and Weber are taken up on the objective-collapse nodes below."
+    ],
+    "sources": [
+      {
+        "label": "Werner Heisenberg, Nobel Lecture (1933) — Nobel Foundation (HTML)",
+        "url": "https://www.nobelprize.org/prizes/physics/1932/heisenberg/lecture/"
+      },
+      {
+        "label": "Werner Heisenberg, Nobel Lecture (1933) — official PDF",
+        "url": "https://www.nobelprize.org/uploads/2018/06/heisenberg-lecture.pdf"
+      },
+      {
+        "label": "The Copenhagen Interpretation of Quantum Mechanics — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/qm-copenhagen/"
+      }
+    ]
+  },
+  "phylum-4a": {
+    "quotes": [
+      {
+        "text": "The fact that the only definite known result to be ascertained after the fullest possible experimental investigation of the system is the probability for a certain outcome of a second experiment shows, however, that each observation must entail a discontinuous change in the formalism describing the atomic process and therefore also a discontinuous change in the physical phenomenon itself.",
+        "cite": "Werner Heisenberg, “The development of quantum mechanics,” Nobel Lecture, 11 December 1933, in Nobel Lectures, Physics 1932, p. 297."
+      },
+      {
+        "text": "Since, furthermore, the result of an observation as a rule leads only to assertions about the probability of certain results of subsequent observations, the fundamentally unverifiable part of each perturbation must, as shown by Bohr, be decisive for the non-contradictory operation of quantum mechanics.",
+        "cite": "Heisenberg, Nobel Lecture (1933), p. 297."
+      }
+    ],
+    "footnotes": [
+      "The first sentence is the one that, in the official Nobel Foundation reprint, divides “process” at the line break so that the page reads “proces sand.” The wording quoted here is the intended “process and.” A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation.",
+      "These sentences state the operational core of this phylum: after a complete investigation one is left with probabilities for later outcomes, which actualize at the next observation. Max Born’s explicit identification of |ψ|² with probability density is quoted on the Copenhagen & Von Neumann Projection Postulate node, rather than repeated here.",
+      "Niels Bohr, named on this node, is invoked by Heisenberg in the second passage but is not quoted in his own words in this batch (see the footnote on the kingdom node). John von Neumann’s 1932 treatise, which formalizes the projection postulate as Process 1, remains under copyright and is not quoted."
+    ],
+    "sources": [
+      {
+        "label": "Werner Heisenberg, Nobel Lecture (1933) — official PDF",
+        "url": "https://www.nobelprize.org/uploads/2018/06/heisenberg-lecture.pdf"
+      },
+      {
+        "label": "Werner Heisenberg, Nobel Lecture (1933) — Nobel Foundation (HTML)",
+        "url": "https://www.nobelprize.org/prizes/physics/1932/heisenberg/lecture/"
+      },
+      {
+        "label": "The Copenhagen Interpretation of Quantum Mechanics — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/qm-copenhagen/"
+      }
+    ]
+  },
   "fw-4a-1": {
     "quotes": [
       {
@@ -689,6 +747,132 @@
       {
         "label": "The Copenhagen Interpretation of Quantum Mechanics — Stanford Encyclopedia of Philosophy",
         "url": "https://plato.stanford.edu/entries/qm-copenhagen/"
+      }
+    ]
+  },
+  "fw-4a-2": {
+    "quotes": [
+      {
+        "text": "In QBism (or Quantum Bayesianism) a quantum state does not represent an element of physical reality but an agent’s personal probability assignments, reflecting his subjective degrees of belief about the future content of his experience.",
+        "cite": "Christopher A. Fuchs and Rüdiger Schack, “QBism and the Greeks: why a quantum state does not represent an element of physical reality,” arXiv:1412.4211v2, 11 May 2015, abstract."
+      },
+      {
+        "text": "I suggest that this incorrect notion that generates the unease with quantum mechanics is the notion of observer-independent state of a system, or observer-independent values of physical quantities. I consider a reformulation of quantum mechanics in terms of information theory. All systems are assumed to be equivalent, there is no observer-observed distinction, and the theory describes only the information that systems have about each other; nevertheless, the theory is complete.",
+        "cite": "Carlo Rovelli, “Relational Quantum Mechanics,” arXiv:quant-ph/9609002v2, 24 February 1997, abstract (p. 1)."
+      },
+      {
+        "text": "In quantum mechanics different observers may give different accounts of the same sequence of events.",
+        "cite": "Rovelli, “Relational Quantum Mechanics,” arXiv:quant-ph/9609002v2, p. 4, “Main observation.”"
+      }
+    ],
+    "footnotes": [
+      "The Fuchs and Schack wording is that of the author-posted arXiv preprint (v2, 11 May 2015), used here under that preprint’s arXiv.org non-exclusive distribution license. A short passage is quoted from a work that remains under copyright.",
+      "Rovelli’s wording is that of the author-posted arXiv preprint (v2, 24 February 1997), used here under the assumed 1991–2003 arXiv distribution license. In the first Rovelli quotation, one intervening abstract sentence on deriving the formalism from physical postulates is omitted between “physical quantities.” and “I consider a reformulation.” The “Main observation” stands on p. 4 of the arXiv PDF. The node equation P(Eⱼ) = ∑ P(Hᵢ) P(Eⱼ | Hᵢ) is the classical law of total probability; in QBism the Born rule is treated as a closely related, empirically motivated addition to that law, not as a rule that reads probabilities off an objective wave.",
+      "The current arXiv PDF of Rovelli’s paper carries a typesetter date of 26 November 2024 at the head of the first page; the text quoted is that of v2 (24 February 1997), which is the version cited."
+    ],
+    "sources": [
+      {
+        "label": "Fuchs and Schack, “QBism and the Greeks” (arXiv:1412.4211v2) — abstract page",
+        "url": "https://arxiv.org/abs/1412.4211"
+      },
+      {
+        "label": "Fuchs and Schack, “QBism and the Greeks” (arXiv:1412.4211v2) — PDF",
+        "url": "https://arxiv.org/pdf/1412.4211"
+      },
+      {
+        "label": "Carlo Rovelli, “Relational Quantum Mechanics” (arXiv:quant-ph/9609002v2) — PDF",
+        "url": "https://arxiv.org/pdf/quant-ph/9609002"
+      },
+      {
+        "label": "Relational Quantum Mechanics — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/qm-relational/"
+      },
+      {
+        "label": "Quantum-Bayesian and Pragmatist Views of Quantum Theory — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/quantum-bayesian/"
+      }
+    ]
+  },
+  "phylum-4b": {
+    "quotes": [
+      {
+        "text": "The report presents an exhaustive review of the recent attempt to overcome the difficulties that standard quantum mechanics meets in accounting for the measurement (or macro–objectification) problem, an attempt based on the consideration of nonlinear and stochastic modifications of the Schrödinger equation. The proposed new dynamics is characterized by the feature of not contradicting any known fact about microsystems and of accounting, on the basis of a unique, universal dynamical principle, for wavepacket reduction and for the classical behavior of macroscopic systems.",
+        "cite": "Angelo Bassi and GianCarlo Ghirardi, “Dynamical Reduction Models,” arXiv:quant-ph/0302164v2, 8 April 2003, abstract."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of the author-posted arXiv preprint (v2, 8 April 2003), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. Ghirardi is a co-author of the original GRW model; Bassi was his student and later collaborator. The typographic en-dash in “macro–objectification” and the spelling “wavepacket” follow the preprint.",
+      "The stochastic differential equation written on this node is the continuous (CSL-type) form of that modified dynamics, with a Wiener increment dWₜ. The discrete GRW hitting process and the gravitational Penrose–Diósi proposal are taken up on the nodes below. The original GRW paper (Physical Review D 34, 470 (1986)) remains under copyright and is not quoted; nor are Penrose’s 1996 lecture-paper on gravitational state reduction or Diósi’s 1989 Physics Letters A paper."
+    ],
+    "sources": [
+      {
+        "label": "Bassi and Ghirardi, “Dynamical Reduction Models” (arXiv:quant-ph/0302164v2) — abstract page",
+        "url": "https://arxiv.org/abs/quant-ph/0302164"
+      },
+      {
+        "label": "Bassi and Ghirardi, “Dynamical Reduction Models” (arXiv:quant-ph/0302164v2) — PDF",
+        "url": "https://arxiv.org/pdf/quant-ph/0302164"
+      },
+      {
+        "label": "Collapse Theories — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/qm-collapse/"
+      }
+    ]
+  },
+  "fw-4b-1": {
+    "quotes": [
+      {
+        "text": "The key assumption is that each elementary constituent of any system is subjected, at random times according to a Poisson distribution with mean frequency λ = 10⁻¹⁶ sec⁻¹, to random and spontaneous localization processes around appropriate positions. One assumes that the probability distribution of these processes is such that hittings, i.e. spontaneous localizations around specific points in space, occur with a higher probability at those places where, in the standard quantum description, there is a higher probability of finding the particle.",
+        "cite": "Angelo Bassi and GianCarlo Ghirardi, “Dynamical Reduction Models,” arXiv:quant-ph/0302164v2, 8 April 2003, p. 40."
+      },
+      {
+        "text": "It is extremely easy also to convince oneself that the model embodies the so–called trigger mechanism, i.e. that the spontaneous reductions become more and more frequent with increasing the number of particles of the system under consideration.",
+        "cite": "Bassi and Ghirardi, “Dynamical Reduction Models,” arXiv:quant-ph/0302164v2, p. 40."
+      }
+    ],
+    "footnotes": [
+      "Both passages are taken from the author-posted arXiv preprint (v2, 8 April 2003), p. 40, used here under the assumed 1991–2003 arXiv distribution license. Short passages are quoted from a work that remains under copyright. The typographic en-dash in “so–called” follows the preprint. In the original, “trigger mechanism” is set in bold; that emphasis is not reproduced here.",
+      "The trigger mechanism is the amplification written on this node as λ_macro ≈ N · λ_micro: a macroscopic object of N particles is localized far more often than a single microscopic constituent. The original GRW paper, “Unified dynamics for microscopic and macroscopic systems,” Physical Review D 34, 470–491 (1986), remains under copyright and is not quoted.",
+      "On the same page the authors record that, in 1989–90, Ghirardi, Rimini and Weber on one side and Philip Pearle on the other developed CSL, “based on a modified Schrödinger equation containing new stochastic and nonlinear terms besides the standard hamiltonian.” Pearle, named on this node, is not quoted in his own words in this batch; later author-posted arXiv papers of his on CSL exist but are left unused here."
+    ],
+    "sources": [
+      {
+        "label": "Bassi and Ghirardi, “Dynamical Reduction Models” (arXiv:quant-ph/0302164v2) — PDF",
+        "url": "https://arxiv.org/pdf/quant-ph/0302164"
+      },
+      {
+        "label": "Bassi and Ghirardi, “Dynamical Reduction Models” (arXiv:quant-ph/0302164v2) — abstract page",
+        "url": "https://arxiv.org/abs/quant-ph/0302164"
+      },
+      {
+        "label": "Collapse Theories — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/qm-collapse/"
+      }
+    ]
+  },
+  "fw-4b-2": {
+    "quotes": [
+      {
+        "text": "Roger Penrose and the author share the proposal that the spatial superposition |x₁⟩ + |x₂⟩ of a massive object collapses into its localized components |x₁⟩ or |x₂⟩ with the characteristic time ħ/E_Δ where E_Δ is the gravitational self-energy excess of the superposition versus the localized states.",
+        "cite": "Lajos Diósi, “On the conjectured gravity-related collapse rate E_Δ/ħ of massive quantum superpositions,” arXiv:2111.04604v2, 16 February 2022, abstract."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of the author-posted arXiv preprint (v2, 16 February 2022), used here under that preprint’s arXiv.org non-exclusive distribution license. A short passage is quoted from a work that remains under copyright. Dirac kets and the subscript Δ follow the typography of the abstract. The characteristic time ħ/E_Δ is the relation written on this node as τ ≈ ℏ / E_G.",
+      "Roger Penrose, named with Diósi on this node, is not quoted in his own words. His principal statement of the idea, “On Gravity’s Role in Quantum State Reduction,” General Relativity and Gravitation 28 (1996): 581–600, remains under copyright, as do later discussions in his books. Diósi’s earlier 1987 and 1989 papers are likewise not quoted here."
+    ],
+    "sources": [
+      {
+        "label": "Lajos Diósi, “On the conjectured gravity-related collapse rate E_Δ/ħ of massive quantum superpositions” (arXiv:2111.04604v2) — abstract page",
+        "url": "https://arxiv.org/abs/2111.04604"
+      },
+      {
+        "label": "Lajos Diósi, “On the conjectured gravity-related collapse rate E_Δ/ħ of massive quantum superpositions” (arXiv:2111.04604v2) — PDF",
+        "url": "https://arxiv.org/pdf/2111.04604"
+      },
+      {
+        "label": "Collapse Theories — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/qm-collapse/"
       }
     ]
   },
