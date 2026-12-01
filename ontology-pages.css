@@ -225,6 +225,15 @@ body.indeterminism .rel-list a { color: #e8dcc8; }
     color: #fff;
     border-color: #fff;
 }
+.symbol-links a .is-typeset,
+.symbol-links a .is-typeset .katex,
+.symbol-links a .is-typeset .katex * {
+    font-style: normal;
+    font-synthesis: none !important;
+    color: inherit;
+}
+.symbol-links a .katex { font-size: 1.05em; }
+
 .rel-list .rank {
     font-size: 10px;
     letter-spacing: 0.1em;
@@ -310,6 +319,13 @@ body.indeterminism .rel-list a { color: #e8dcc8; }
 }
 .used-on { font-size: 13px; color: var(--muted); margin-top: 0.5rem; }
 .used-on a { color: var(--soft); }
+.sense .source {
+    font-size: 12px;
+    color: var(--muted);
+    font-style: italic;
+    margin-top: 0.35rem;
+    line-height: 1.45;
+}
 
 .group-title {
     font-family: "Playfair Display", Georgia, serif;
@@ -329,7 +345,7 @@ body.indeterminism .rel-list a { color: #e8dcc8; }
     html, body { background: #fff; color: #000; }
     .site-chrome { border-color: #ccc; }
     .wordmark, .title-block h1, .page-title, .group-title, .glossary-entry h3 { color: #000; }
-    .section p, .section li, .lead, .crumbs, .page-footer { color: #111; }
+    .section p, .section li, .lead, .crumbs, .page-footer, .sense .source, .used-on { color: #111; }
     .equation-block, body.indeterminism .equation-block, body.counterfeit .equation-block {
         color: #000; border-color: #ccc; border-style: solid;
     }

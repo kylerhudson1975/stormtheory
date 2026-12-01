@@ -7,8 +7,12 @@ node scripts/build-ontology-pages.js
 ```
 
 Node titles, premises, equations, and figures are copied verbatim from
-`TAXONOMY_DATA`. Glossary definitions live in `scripts/glossary-data.js`
-and are editorial reading aids, not Kyle’s node text.
+`TAXONOMY_DATA`. Glossary definitions live in `scripts/glossary-data.js`.
+Storm Theory symbols are taken from the Notation Tables at the beginning
+of *Storm Theory* and *Further Derivations* (quoted or faithfully
+condensed, with a source citation). Shared physics symbols that the
+tables do not cover keep standard meanings. Glossary text is a reading
+aid, not Kyle’s node prose.
 
 To add quotes, footnotes, or free-source links later, create
 `ontology-extras.json` at the repo root, keyed by node id:

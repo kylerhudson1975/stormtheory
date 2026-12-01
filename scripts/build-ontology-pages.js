@@ -218,6 +218,17 @@ function relatedByEquation(nodes) {
   return map;
 }
 
+
+function glyphLabel(entry) {
+  const glyph = entry.tex ? renderTex(entry.tex, false) : null;
+  const qualifier = (entry.heading || "").match(/\s+(\([^)]*\))$/);
+  const rest = qualifier ? qualifier[1] : "";
+  if (glyph) {
+    return `<span class="is-typeset">${glyph}</span>${rest ? " " + esc(rest) : ""}`;
+  }
+  return esc(entry.heading);
+}
+
 function entriesForNode(nodeId) {
   return GLOSSARY.filter((e) => e.senses.some((s) => (s.nodeIds || []).includes(nodeId)));
 }
@@ -301,7 +312,7 @@ function writeNodePage(node, texMap, seeAlso, extras) {
         <h2>Symbols in this equation</h2>
         <ul class="symbol-links">
           ${symbols
-            .map((s) => `<li><a href="${glossaryHref(depth, s.id)}">${esc(s.heading)}</a></li>`)
+            .map((s) => `<li><a href="${glossaryHref(depth, s.id)}">${glyphLabel(s)}</a></li>`)
             .join("\n")}
         </ul>
       </section>`
@@ -421,7 +432,8 @@ function writeGlossary(nodes) {
           const senses = e.senses
             .map((s) => {
               const label = s.label ? `<p class="sense-label">${esc(s.label)}</p>` : "";
-              return `<div class="sense">${label}<p>${esc(s.definition)}</p>${usedLinks(s.nodeIds)}</div>`;
+              const source = s.source ? `<p class="source">${esc(s.source)}</p>` : "";
+              return `<div class="sense">${label}<p>${esc(s.definition)}</p>${source}${usedLinks(s.nodeIds)}</div>`;
             })
             .join("\n");
           return `<article class="glossary-entry" id="${esc(e.id)}">
@@ -439,7 +451,7 @@ ${header(depth, "glossary")}
     <main id="main" class="page">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="${treeHref(depth)}">Interactive tree</a><span class="sep">/</span><span>Symbol glossary</span></nav>
         <h1 class="page-title">Symbol glossary</h1>
-        <p class="lead">Plain-English meanings of the symbols that appear in the taxonomy’s equations. Storm Theory uses some letters in its own sense; those are listed first. Where the same sign is used differently in Domain I, both senses are given. These definitions are a reading aid and can be corrected if any of them miss the intended meaning.</p>
+        <p class="lead">Meanings of the symbols that appear in the taxonomy’s equations. Storm Theory definitions are taken from the Notation Tables at the beginning of <em>Storm Theory</em> and <em>Further Derivations</em>, quoted or faithfully condensed, with the source given under each entry. Where the two books differ, both wordings are shown. Shared physics symbols that the tables do not cover keep standard meanings. Where the same sign is used differently in Domain I, both senses are listed.</p>
         ${body}
 ${footer(depth)}`;
 
