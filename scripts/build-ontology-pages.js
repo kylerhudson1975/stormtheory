@@ -249,11 +249,13 @@ function extrasHtml(extra) {
   let html = "";
   // Hooks for later: quotes, footnotes, free-source links.
   if (Array.isArray(extra.quotes) && extra.quotes.length) {
-    html += `<section class="section"><h2>From the primary sources</h2><ul class="rel-list">`;
+    html += `<section class="section source-quotes"><h2>From the primary sources</h2>`;
     extra.quotes.forEach((q) => {
-      html += `<li>${esc(q.text || q)}${q.cite ? ` <span class="rank">${esc(q.cite)}</span>` : ""}</li>`;
+      html += `<figure class="source-quote"><blockquote><p>${esc(q.text || q)}</p></blockquote>`;
+      if (q.cite) html += `<figcaption>${esc(q.cite)}</figcaption>`;
+      html += `</figure>`;
     });
-    html += `</ul></section>`;
+    html += `</section>`;
   }
   if (Array.isArray(extra.footnotes) && extra.footnotes.length) {
     html += `<section class="section"><h2>Notes</h2><ol>`;

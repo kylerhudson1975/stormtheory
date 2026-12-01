@@ -29,3 +29,8 @@ To add quotes, footnotes, or free-source links later, create
 
 Empty groups are omitted from the page. Then rerun the generator and
 commit the updated HTML.
+
+A first sample of quotes, footnotes, and free-source links lives in
+`ontology-extras.json` (Kingdom 7, Newtonian mechanics, Laplace,
+Copenhagen / Born, and Prigogine). Quotes are copied from verified
+primary texts and must not be paraphrased inside quotation marks.
