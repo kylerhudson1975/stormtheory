@@ -429,6 +429,235 @@
       }
     ]
   },
+  "kingdom-3": {
+    "quotes": [
+      {
+        "text": "The question is only whether from now on we shall have to refrain from tying description to a clear hypothesis about the real nature of the world. There are many who wish to pronounce such abdication even today. But I believe that this means making things a little too easy for oneself.",
+        "cite": "Erwin Schrödinger, “The fundamental idea of wave mechanics,” Nobel Lecture, 12 December 1933, in Nobel Lectures, Physics 1933, p. 316."
+      }
+    ],
+    "footnotes": [
+      "Page numbers follow the official Nobel Foundation reprint of the 12 December 1933 lecture (the lecture opens on p. 305 of that volume). A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation.",
+      "Schrödinger is arguing, at the close of the lecture, against giving up a hypothesis about the real nature of the world in favour of a purely observational description. That refusal to treat the wavefunction as a mere instrument is the common starting-point of the deterministic formulations gathered in this kingdom.",
+      "Hugh Everett III, David Bohm and Gerard ’t Hooft, named among the kingdom’s figures, are treated on the nodes below. Everett’s 1957 paper and theses remain under copyright and are not quoted; Bohm’s 1952 Physical Review papers likewise remain under copyright."
+    ],
+    "sources": [
+      {
+        "label": "Erwin Schrödinger, Nobel Lecture (1933) — Nobel Foundation (HTML)",
+        "url": "https://www.nobelprize.org/prizes/physics/1933/schrodinger/lecture/"
+      },
+      {
+        "label": "Erwin Schrödinger, Nobel Lecture (1933) — official PDF",
+        "url": "https://www.nobelprize.org/uploads/2017/07/schrodinger-lecture.pdf"
+      }
+    ]
+  },
+  "phylum-3a": {
+    "quotes": [
+      {
+        "text": "I defend the extremist position that the fundamental ontology of the world consists of a vector in Hilbert space evolving according to the Schrödinger equation. The laws of physics are determined solely by the energy eigenspectrum of the Hamiltonian. The structure of our observed world, including space and fields living within it, should arise as a higher-level emergent description.",
+        "cite": "Sean M. Carroll, “Reality as a Vector in Hilbert Space,” arXiv:2103.09780v1, 17 March 2021, abstract."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of the author-posted arXiv preprint (v1, 17 March 2021). A short passage is quoted from a work that remains under copyright; it is used here under the preprint’s arXiv.org non-exclusive distribution license.",
+      "Hugh Everett III’s 1957 Reviews of Modern Physics paper and his short and long theses remain under copyright (the Calisphere deposits are marked copyrighted, with permissions directed to Jeffrey A. Barrett). They are not quoted. Bryce DeWitt, David Deutsch and David Wallace, also named on this node, are not quoted in this batch for the same reason.",
+      "Carroll’s sentence is a contemporary statement of the pure-unitary position listed here: the universal state vector, evolving by the Schrödinger equation alone, is taken as a complete ontology, and apparent randomness is to be recovered as a higher-level, emergent feature."
+    ],
+    "sources": [
+      {
+        "label": "Sean Carroll, “Reality as a Vector in Hilbert Space” (arXiv:2103.09780v1) — abstract page",
+        "url": "https://arxiv.org/abs/2103.09780"
+      },
+      {
+        "label": "Sean Carroll, “Reality as a Vector in Hilbert Space” (arXiv:2103.09780v1) — PDF",
+        "url": "https://arxiv.org/pdf/2103.09780"
+      },
+      {
+        "label": "Everettian Interpretations of Quantum Mechanics — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/qm-everett/"
+      }
+    ]
+  },
+  "fw-3a-1": {
+    "quotes": [
+      {
+        "text": "For Everettians, it gives us the complete theory; a unitarily-evolving quantum state describes the entire ontology at a fundamental level. Other approaches require additional dynamical rules, physical structures, or some combination thereof.",
+        "cite": "Sean M. Carroll, “Reality as a Vector in Hilbert Space,” arXiv:2103.09780v1, 17 March 2021, p. 3."
+      }
+    ],
+    "footnotes": [
+      "Page 3 is that of the author-posted arXiv PDF (v1, 17 March 2021). A short passage is quoted from a work that remains under copyright; it is used here under the preprint’s arXiv.org non-exclusive distribution license. The sentence follows Carroll’s display of the Schrödinger equation and contrasts the Everettian reading with approaches that add a collapse rule or further beables.",
+      "Everett’s own 1957 paper and theses remain under copyright and are not quoted (see the footnote on the Pure Unitary Wavefunction Realism node). DeWitt and Wallace, also named on this node, are likewise not quoted in this batch.",
+      "The branching structure written in this node’s equation — decoherence splitting a system-plus-environment state into non-interfering records — is the standard later account of how distinct worlds appear; it is not claimed as a quotation from Everett himself."
+    ],
+    "sources": [
+      {
+        "label": "Sean Carroll, “Reality as a Vector in Hilbert Space” (arXiv:2103.09780v1) — PDF",
+        "url": "https://arxiv.org/pdf/2103.09780"
+      },
+      {
+        "label": "Everettian Interpretations of Quantum Mechanics — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/qm-everett/"
+      }
+    ]
+  },
+  "phylum-3b": {
+    "quotes": [
+      {
+        "text": "for both matter and radiations, light in particular, it is necessary to introduce the corpuscle concept and the wave concept at the same time. In other words the existence of corpuscles accompanied by waves has to be assumed in all cases. However, since corpuscles and waves cannot be independent because, according to Bohr’s expression, they constitute two complementary forces of reality, it must be possible to establish a certain parallelism between the motion of a corpuscle and the propagation of the associated wave.",
+        "cite": "Louis de Broglie, “The wave nature of the electron,” Nobel Lecture, 12 December 1929, in Nobel Lectures, Physics 1929, p. 247."
+      }
+    ],
+    "footnotes": [
+      "Page numbers follow the official Nobel Foundation reprint of the 12 December 1929 lecture (the lecture opens on p. 244 of that volume). A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation. The wording “two complementary forces of reality” is that of the official English text.",
+      "De Broglie’s 1929 statement of corpuscles accompanied by an associated wave is the ancestor of the hidden-variable theories collected in this phylum. David Bohm’s 1952 Physical Review papers, John Bell’s later essays, and Gerard ’t Hooft’s more recent work are taken up on the nodes below; Bohm and Bell remain under copyright and are not quoted."
+    ],
+    "sources": [
+      {
+        "label": "Louis de Broglie, Nobel Lecture (1929) — Nobel Foundation (HTML)",
+        "url": "https://www.nobelprize.org/prizes/physics/1929/broglie/lecture/"
+      },
+      {
+        "label": "Louis de Broglie, Nobel Lecture (1929) — official PDF",
+        "url": "https://www.nobelprize.org/uploads/2016/04/broglie-lecture.pdf"
+      },
+      {
+        "label": "Bohmian Mechanics — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/qm-bohm/"
+      }
+    ]
+  },
+  "fw-3b-1": {
+    "quotes": [
+      {
+        "text": "A new mechanics must be developed which is to classical mechanics what wave optics is to geometrical optics. This new mechanics has since been developed, thanks mainly to the fine work done by Schrödinger. It is based on wave propagation equations and strictly defines the evolution in time of the wave associated with a corpuscle.",
+        "cite": "Louis de Broglie, “The wave nature of the electron,” Nobel Lecture, 12 December 1929, in Nobel Lectures, Physics 1929, pp. 251–252."
+      },
+      {
+        "text": "Is it even still possible to assume that at each moment the corpuscle occupies a well-defined position in the wave and that the wave in its propagation carries the corpuscle along in the same way as a wave would carry along a cork?",
+        "cite": "de Broglie, Nobel Lecture (1929), p. 252."
+      }
+    ],
+    "footnotes": [
+      "The first passage begins near the foot of p. 251 and continues onto p. 252 of the official Nobel Foundation reprint. In the lecture de Broglie is quoting a claim he had made at the outset of his studies, then crediting Schrödinger with the wave equation that “strictly defines” the associated wave’s evolution. A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation.",
+      "The second passage, still on p. 252, is the pilot-wave picture in so many words. De Broglie immediately treats the definite-position question as still open in 1929, and notes that “nowadays the tendency in general is to assume that it is not constantly possible to assign to the corpuscle a well-defined position in the wave.” David Bohm’s 1952 papers answered the question in the affirmative and wrote the continuity and guidance equations shown on this node; those papers remain under copyright and are not quoted. Detlef Dürr and Sheldon Goldstein, also named here, are not quoted in this batch for the same reason."
+    ],
+    "sources": [
+      {
+        "label": "Louis de Broglie, Nobel Lecture (1929) — official PDF",
+        "url": "https://www.nobelprize.org/uploads/2016/04/broglie-lecture.pdf"
+      },
+      {
+        "label": "Louis de Broglie, Nobel Lecture (1929) — Nobel Foundation (HTML)",
+        "url": "https://www.nobelprize.org/prizes/physics/1929/broglie/lecture/"
+      },
+      {
+        "label": "Bohmian Mechanics — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/qm-bohm/"
+      }
+    ]
+  },
+  "fw-3b-2": {
+    "quotes": [
+      {
+        "text": "A superdeterministic theory is one which violates the assumption of Statistical Independence (that distributions of hidden variables are independent of measurement settings).",
+        "cite": "S. Hossenfelder and T. N. Palmer, “Rethinking Superdeterminism,” arXiv:1912.06462v2, 20 December 2019, abstract (p. 1)."
+      },
+      {
+        "text": "Quantum mechanics is looked upon as a tool, not as a theory. Examples are displayed of models that are classical in essence, but can be analysed by the use of quantum techniques, and we argue that even the Standard Model, together with gravitational interactions, might be viewed as a quantum mechanical approach to analyse a system that could be classical at its core. We explain how such thoughts can conceivably be reconciled with Bell’s theorem, and how the usual objections voiced against the notion of ‘superdeterminism’ can be overcome, at least in principle. Our proposal would eradicate the collapse problem and the measurement problem.",
+        "cite": "Gerard ’t Hooft, The Cellular Automaton Interpretation of Quantum Mechanics, arXiv:1405.1548v3, 21 December 2015, p. 1."
+      }
+    ],
+    "footnotes": [
+      "Both passages are taken from author-posted arXiv preprints. Short passages are quoted from works that remain under copyright; they are used here under the preprints’ arXiv.org non-exclusive distribution licenses.",
+      "On p. 5 of “Rethinking Superdeterminism,” Hossenfelder and Palmer write the same claim as their Eq. (3), ρ(λ|a, b) ≠ ρ(λ), with a and b the detector settings in a Bell experiment. That is the relation written on this node as P(λ | a, b) ≠ P(λ). The typographic boldface used for a and b in the paper is not reproduced in the abstract quotation above.",
+      "’t Hooft’s wording is that of the December 2015 preface to the arXiv monograph (v3). British spelling (“analyse”) and the single quotation marks around ‘superdeterminism’ follow the preprint."
+    ],
+    "sources": [
+      {
+        "label": "Hossenfelder and Palmer, “Rethinking Superdeterminism” (arXiv:1912.06462v2) — abstract page",
+        "url": "https://arxiv.org/abs/1912.06462"
+      },
+      {
+        "label": "Hossenfelder and Palmer, “Rethinking Superdeterminism” (arXiv:1912.06462v2) — PDF",
+        "url": "https://arxiv.org/pdf/1912.06462"
+      },
+      {
+        "label": "Gerard ’t Hooft, The Cellular Automaton Interpretation of Quantum Mechanics (arXiv:1405.1548v3) — PDF",
+        "url": "https://arxiv.org/pdf/1405.1548"
+      },
+      {
+        "label": "Bell’s Theorem — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/bell-theorem/"
+      }
+    ]
+  },
+  "phylum-3c": {
+    "quotes": [
+      {
+        "text": "This led later on to the idea of the amplitude for a path; that for each possible way that the particle can go from one point to another in space-time, there’s an amplitude. That amplitude is e to the i/ħ times the action for the path. Amplitudes from various paths superpose by addition. This then is another, a third way, of describing quantum mechanics, which looks quite different than that of Schrödinger or Heisenberg, but which is equivalent to them.",
+        "cite": "Richard P. Feynman, “The Development of the Space-Time View of Quantum Electrodynamics,” Nobel Lecture, 11 December 1965."
+      },
+      {
+        "text": "There exists no relativistic quantum mechanics (that is, one valid for large velocities) which can be applied to particles with arbitrary properties. Thus when one subjects quantum mechanics to relativistic requirements, one imposes restrictions on the properties of the particle.",
+        "cite": "Paul A. M. Dirac, “Theory of electrons and positrons,” Nobel Lecture, 12 December 1933, in Nobel Lectures, Physics 1933, p. 321."
+      }
+    ],
+    "footnotes": [
+      "Feynman’s wording is that of the official Nobel Foundation lecture page. On that page the factor i/ħ is printed as a small inline figure between “e to the” and “times the action for the path.” A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation. The path-integral generating functional written on this node, Z = ∫ 𝒟ϕ exp((i/ℏ) S[ϕ]), is the field-theoretic form of the same idea: amplitudes as a superposition over paths, weighted by the action.",
+      "Dirac’s page number follows the official Nobel Foundation reprint of the 12 December 1933 lecture. The passage states the constraint that leads him, later in the same lecture, to a relativistic wave equation and to the positron. Julian Schwinger and Sin-Itiro Tomonaga, also named on this node, are not quoted in this batch; their 1965 Nobel lectures are offered free by the Nobel Foundation and are linked from Feynman’s lecture page. Steven Weinberg is quoted on the Gauge Field Theories node."
+    ],
+    "sources": [
+      {
+        "label": "Richard P. Feynman, Nobel Lecture (1965) — Nobel Foundation (HTML)",
+        "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/"
+      },
+      {
+        "label": "Paul A. M. Dirac, Nobel Lecture (1933) — official PDF",
+        "url": "https://www.nobelprize.org/uploads/2018/06/dirac-lecture.pdf"
+      },
+      {
+        "label": "Paul A. M. Dirac, Nobel Lecture (1933) — Nobel Foundation (HTML)",
+        "url": "https://www.nobelprize.org/prizes/physics/1933/dirac/lecture/"
+      },
+      {
+        "label": "Quantum Field Theory — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/quantum-field-theory/"
+      }
+    ]
+  },
+  "fw-3c-1": {
+    "quotes": [
+      {
+        "text": "It had been recognized in the 1920’s that quantum electrodynamics has another symmetry of a far more powerful kind, a “local” symmetry under transformations in which the electron field suffers a phase change that can vary freely from point to point in space-time, and the electromagnetic vector potential undergoes a corresponding gauge transformation. Today this would be called a U(1) gauge symmetry, because a simple phase change can be thought of as multiplication by a 1 x 1 unitary matrix. The extension to more complicated groups was made by Yang and Mills in 1954 in a seminal paper in which they showed how to construct an SU(2) gauge theory of strong interactions.",
+        "cite": "Steven Weinberg, “Conceptual Foundations of the Unified Theory of Weak and Electromagnetic Interactions,” Nobel Lecture, 8 December 1979, in Nobel Lectures, Physics 1979, p. 544."
+      },
+      {
+        "text": "the weak and electromagnetic interactions are governed by some group of exact local gauge symmetries; this group is spontaneously broken to U(1), giving mass to all the vector bosons except the photon; and the theory is renormalizable.",
+        "cite": "Weinberg, Nobel Lecture (1979), p. 550."
+      }
+    ],
+    "footnotes": [
+      "Page numbers follow the official Nobel Foundation reprint of the 8 December 1979 lecture (the lecture opens on p. 543 of that volume). A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation. In the first passage, two footnote call-outs in the original ([5] after “recognized” and [6] after “Yang and Mills”) are omitted for readability; they cite the 1920s literature on gauge invariance and the 1954 Yang–Mills paper respectively.",
+      "The typographic 1 in “U(1)” on p. 550 is a lining figure in the official reprint. The sentence is Weinberg’s summary of the Salam–Weinberg electroweak theory: exact local gauge symmetry, spontaneously broken to electromagnetic U(1).",
+      "Chen Ning Yang and Robert Mills’s 1954 Physical Review paper remains under copyright and is not quoted. The node’s SU(3)×SU(2)×U(1) gauge group includes the later colour group of QCD; Weinberg’s lecture is concerned with the electroweak SU(2)×U(1) factor, and with Yang and Mills’s original SU(2) construction. Murray Gell-Mann, also named on this node, is not quoted in this batch."
+    ],
+    "sources": [
+      {
+        "label": "Steven Weinberg, Nobel Lecture (1979) — official PDF",
+        "url": "https://www.nobelprize.org/uploads/2018/06/weinberg-lecture.pdf"
+      },
+      {
+        "label": "Steven Weinberg, Nobel Lecture (1979) — Nobel Foundation (HTML)",
+        "url": "https://www.nobelprize.org/prizes/physics/1979/weinberg/lecture/"
+      },
+      {
+        "label": "Quantum Field Theory — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/quantum-field-theory/"
+      }
+    ]
+  },
   "fw-4a-1": {
     "quotes": [
       {
