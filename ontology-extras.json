@@ -1,4 +1,90 @@
 {
+  "root": {
+    "quotes": [
+      {
+        "text": "When we write G_μν = 8πT_μν, the equals sign implies: given initial conditions, one unique future follows. No branching. No fluctuation. No uncertainty beyond measurement error.",
+        "cite": "Kyle R. Hudson, Storm Theory: σ, Coherence, and the End of Singularities (2026), Preface, p. 1."
+      },
+      {
+        "text": "This assumption-that evolution is a function, not a process-permeates every derivation. It is not a result; it is an axiom inherited from Laplace, who imagined a demon computing all futures from present state. Storm Theory asks: what if that demon never existed?",
+        "cite": "Hudson, Storm Theory (2026), Preface, p. 1."
+      }
+    ],
+    "footnotes": [
+      "Page numbers refer to the 2026 edition of Storm Theory: σ, Coherence, and the End of Singularities. The first quotation follows the sentence “Determinism in physics is rarely stated explicitly—it hides in notation,” in which the dash is an em dash. In the second quotation the hyphens in “assumption-that evolution is a function, not a process-permeates” are unspaced in the printing and are followed exactly. The field-equation typography is that of the preface, G_μν = 8πT_μν.",
+      "These sentences pose the primary ontological dichotomy named on this page: whether the present state uniquely fixes a single future trajectory, or whether that Laplacian axiom does not hold. Laplace’s own statement of the deterministic ideal, and his account of probability as ignorance, are quoted on the Determinism domain page and on the Laplace node. Storm Theory’s own answer is taken up on the Indeterminism domain page and in Kingdom 7."
+    ],
+    "sources": [
+      {
+        "label": "Storm Theory: σ, Coherence, and the End of Singularities (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory.pdf"
+      },
+      {
+        "label": "Laplace, A Philosophical Essay on Probabilities, trans. Truscott and Emory (1902) — Internet Archive",
+        "url": "https://archive.org/details/philosophicaless00lapliala"
+      },
+      {
+        "label": "Causal Determinism — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/determinism-causal/"
+      }
+    ]
+  },
+  "domain-determinism": {
+    "quotes": [
+      {
+        "text": "All events, even those which on account of their insignificance do not seem to follow the great laws of nature, are a result of it just as necessarily as the revolutions of the sun. In ignorance of the ties which unite such events to the entire system of the universe, they have been made to depend upon final causes or upon hazard, according as they occur and are repeated with regularity, or appear without regard to order; but these imaginary causes have gradually receded with the widening bounds of knowledge and disappear entirely before sound philosophy, which sees in them only the expression of our ignorance of the true causes.",
+        "cite": "Pierre-Simon Laplace, A Philosophical Essay on Probabilities, trans. Frederick Wilson Truscott and Frederick Lincoln Emory from the sixth French edition (New York: John Wiley & Sons, 1902), ch. II, p. 3."
+      },
+      {
+        "text": "The curve described by a simple molecule of air or vapor is regulated in a manner just as certain as the planetary orbits; the only difference between them is that which comes from our ignorance. Probability is relative, in part to this ignorance, in part to our knowledge.",
+        "cite": "Laplace, A Philosophical Essay on Probabilities, trans. Truscott and Emory (1902), ch. II, p. 6."
+      }
+    ],
+    "footnotes": [
+      "The wording is that of the 1902 Truscott and Emory translation of Laplace’s Essai philosophique sur les probabilités (first published in 1814), now in the U.S. public domain. In the 1902 printing the first word of the opening sentence is set in small capitals. That opening states the domain’s thesis: every event is as necessary as the revolutions of the sun, and what looks like chance is only “the expression of our ignorance of the true causes.” The second quotation, from p. 6, makes the same point for a molecule of air and then defines probability as relative to ignorance and knowledge—the epistemic, not ontic, status of apparent randomness named in this domain’s premise.",
+      "Laplace’s famous “intelligence” paragraph, in which the present state of the universe is the cause of the one which is to follow, and in which for a sufficiently vast intelligence “the future, as the past, would be present to its eyes,” is already quoted in full on the Laplace / celestial-mechanics node (fw-1a-3) and is not repeated here. It falls on p. 4 of the same chapter, between these two quotations."
+    ],
+    "sources": [
+      {
+        "label": "Laplace, A Philosophical Essay on Probabilities, trans. Truscott and Emory (1902) — Internet Archive",
+        "url": "https://archive.org/details/philosophicaless00lapliala"
+      },
+      {
+        "label": "Causal Determinism — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/determinism-causal/"
+      }
+    ]
+  },
+  "domain-indeterminism": {
+    "quotes": [
+      {
+        "text": "Persistence is not given; it is work against unbounded σ.",
+        "cite": "Kyle R. Hudson, Storm Theory: σ, Coherence, and the End of Singularities (2026), Preface, p. 2."
+      },
+      {
+        "text": "Reality is the hurricane, not the calm droplet. Being precedes geometry, and existence is an ongoing act of resistance.",
+        "cite": "Hudson, Storm Theory (2026), Preface, p. 3."
+      },
+      {
+        "text": "Storm Theory studies the hurricane. And the first thing Storm Theory reveals is this: The tardigrade was never in calm water. It was always in the hurricane.",
+        "cite": "Hudson, Storm Theory (2026), Introduction, p. 11."
+      }
+    ],
+    "footnotes": [
+      "Page numbers refer to the 2026 edition. The first two quotations are from the Preface; they state this domain’s premise that particular existence is contingent work of coherence against unbounded indeterminacy, not a passive given. The third quotation is from the Introduction, p. 11, the turn of the tardigrade-in-a-droplet image that occupies pp. 10–11. In the original, “Storm Theory studies the hurricane.” is its own paragraph, followed by “And the first thing Storm Theory reveals is this:” and then the two tardigrade sentences, each set as its own paragraph.",
+      "The opening axioms “Being is ontically stochastic” and “σ > 0 everywhere, always,” and the chapter-1 statements “The fundamental condition of reality is Being, and Being is indeterminate” and “σ > 0 everywhere Being is,” are already quoted on the Seven Axioms and Kingdom 7 nodes and are not repeated here. The Storm Equation as the domain’s displayed dynamical form is quoted on the Core Ontic Indeterminacy node."
+    ],
+    "sources": [
+      {
+        "label": "Storm Theory: σ, Coherence, and the End of Singularities (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory.pdf"
+      },
+      {
+        "label": "Storm Theory: Further Derivations (PDF, 2026)",
+        "url": "https://stormtheory.io/Storm-Theory-Further-Derivations.pdf"
+      }
+    ]
+  },
   "kingdom-7": {
     "quotes": [
       {
