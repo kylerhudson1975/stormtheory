@@ -81,30 +81,20 @@
   "kingdom-7": {
     "quotes": [
       {
-        "text": "The fundamental condition of reality is Being, and Being is indeterminate.",
-        "cite": "Kyle R. Hudson, Storm Theory: σ, Coherence, and the End of Singularities (2026), ch. 1, p. 18."
-      },
-      {
-        "text": "σ > 0 everywhere Being is.",
-        "cite": "Hudson, Storm Theory (2026), ch. 1, p. 18."
-      },
-      {
-        "text": "σ is not a probability field, nor noise, nor epistemic uncertainty. σ is ontologically real: the fundamental substrate of Being itself, existing independently of observers, interpretations, or measurement.",
-        "cite": "Hudson, Storm Theory (2026), ch. 1, footnote 1, p. 22."
+        "text": "The Coherence Lagrangian\n{{math}}\ndescribes the actual self-repairing architecture of reality. Geometry is what that architecture looks like when the Storm is locally screened. The equation above is what the mathematics looked like before the 1915 trace correction forced a closed deterministic ledger. GR is the special case that emerges when the tardigrade’s droplet is thick enough that the hurricane becomes unobservable.\nThe tardigrade was never in calm water.\nThe hurricane was always the default.",
+        "tex": "\\begin{aligned}\\mathcal{L}_{\\mathrm{coh}}&=\\frac{1}{2}\\rho_C(\\sigma,\\Omega)\\,(\\partial_t C)^2\\\\&\\quad-\\left[\\frac{\\kappa(\\sigma)}{2}\\lvert\\nabla C\\rvert^2-\\frac{\\alpha(\\sigma,\\Omega)}{2}C^2+\\frac{\\beta}{4}C^4+\\mu(\\sigma)C\\right]\\\\&\\quad-\\lambda(\\sigma,\\Omega)\\rho_F C+\\mathcal{J}[C,\\rho_F]\\end{aligned}",
+        "display": true,
+        "cite": "Kyle R. Hudson, Storm Theory: σ, Coherence, and the End of Singularities (2026), p. 762."
       }
     ],
     "footnotes": [
-      "Page numbers refer to the 2026 edition of Storm Theory: σ, Coherence, and the End of Singularities. The same statements appear in the book’s opening Notation Table, which defines σ as the ontic indeterminacy of Being.",
-      "Further Derivations (2026) carries the same primitive forward: “Ontic indeterminacy of Being; unbounded, non-differentiable generative-dissolutive activity.”"
+      "The prose is from § 5.8 Physical Interpretation (Non-Formal), p. 762 of the 2026 edition. The displayed Coherence Lagrangian is the equation of § 5.1, p. 759, typeset in three lines as it appears there. In the book, p. 762 begins as running text, “The Coherence Lagrangian ℒ_coh describes…,” with the word “before” in italics. The wording here follows the author’s requested arrangement: the title and the formula first, then the p. 762 sentences from “describes…” onward.",
+      "Page numbers refer to Storm Theory: σ, Coherence, and the End of Singularities (2026). The same Lagrangian is discussed on the Filament Dynamics node."
     ],
     "sources": [
       {
         "label": "Storm Theory: σ, Coherence, and the End of Singularities (PDF, 2026)",
         "url": "https://stormtheory.io/Storm-Theory.pdf"
-      },
-      {
-        "label": "Storm Theory: Further Derivations (PDF, 2026)",
-        "url": "https://stormtheory.io/Storm-Theory-Further-Derivations.pdf"
       }
     ]
   },

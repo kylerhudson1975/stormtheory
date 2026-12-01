@@ -357,6 +357,7 @@ body.indeterminism .rel-list a { color: #e8dcc8; }
     font-style: italic;
 }
 .source-quote blockquote p { margin: 0; }
+.source-quote blockquote p + p { margin-top: 0.85em; }
 .source-quote figcaption {
     margin-top: 0.45rem;
     font-family: Inter, system-ui, sans-serif;
