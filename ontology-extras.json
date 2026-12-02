@@ -1365,11 +1365,15 @@
           }
         ],
         "cite": "Mitchell J. Feigenbaum, “Quantitative Universality for a Class of Nonlinear Transformations,” Journal of Statistical Physics 19, no. 1 (July 1978): 25–52, at p. 25 (abstract)."
+      },
+      {
+        "text": "Recent studies have, however, shown that the very simplest nonlinear difference equations can possess an extraordinarily rich spectrum of dynamical behaviour, from stable points, through cascades of stable cycles, to a regime in which the behaviour (although fully deterministic) is in many respects “chaotic”, or indistinguishable from the sample function of a random process.",
+        "cite": "Robert M. May, “Simple mathematical models with very complicated dynamics,” Nature 261 (10 June 1976): 459–467, at p. 459."
       }
     ],
     "footnotes": [
-      "The quotation is from the abstract of Feigenbaum, “Quantitative Universality for a Class of Nonlinear Transformations,” Journal of Statistical Physics 19, no. 1 (July 1978): 25–52, at p. 25. Only the opening sentence and the sentence that states the universal constant δ are quoted, not the full abstract; an ellipsis marks the omitted intervening sentences. Wording was checked against the page images of the Journal of Statistical Physics printing (printed page 25). A short passage is quoted from a work that remains under copyright. The node equation δ ≈ 4.669… is that constant, for the successive ratios of the parameter intervals at which period doublings accumulate.",
-      "Robert M. May, also named on this node, is not quoted in this batch; “Simple mathematical models with very complicated dynamics,” Nature 261 (10 June 1976): 459–467, remains under copyright. Poincaré’s account of small causes and large effects, quoted on the parent Deterministic Chaos node, is the older deterministic background for this route to chaos."
+      "The first quotation is from the abstract of Feigenbaum, “Quantitative Universality for a Class of Nonlinear Transformations,” Journal of Statistical Physics 19, no. 1 (July 1978): 25–52, at p. 25. Only the opening sentence and the sentence that states the universal constant δ are quoted, not the full abstract; an ellipsis marks the omitted intervening sentences. Wording was checked against the page images of the Journal of Statistical Physics printing (printed page 25). A short passage is quoted from a work that remains under copyright. The node equation δ ≈ 4.669… is that constant, for the successive ratios of the parameter intervals at which period doublings accumulate.",
+      "The second quotation is from p. 459 of Robert M. May, “Simple mathematical models with very complicated dynamics,” Nature 261 (10 June 1976): 459–467, in the journal’s wording (British behaviour; typographic quotation marks around “chaotic”, with the comma outside the closing quote). Wording was checked against the page images of the Nature printing (printed page 459). The passage is the opening body paragraph, not the italic abstract, and is quoted in full as one consecutive paragraph. A short passage is quoted from a work that remains under copyright. Poincaré’s account of small causes and large effects, quoted on the parent Deterministic Chaos node, is the older deterministic background for this route to chaos."
     ],
     "sources": [
       {
