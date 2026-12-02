@@ -579,7 +579,7 @@ const TAXONOMY_DATA = {
                   domainGroup: "indeterminism",
                   title: "Emergent Geometry, Soft Cores & the End of Singularities",
                   figures: "Kyle R. Hudson",
-                  equation: "G_μν(g^(σ)) + (σ / C) dW_μν = 8π T_μν + O(σ²/C²) ; Φ = C_env / (C_env + σ)",
+                  equation: "G_μν(g^(σ)) + (σ / C) dW_μν = 8π T_μν + 𝒪(σ²/C²) ; Φ = C_env / (C_env + σ)",
                   premise: "Geometry is a fourth-order emergent category. The σ-dependent metric is weighted by the suppression factor Φ. High-coherence limit recovers classical GR exactly. Low-coherence limit: curvature invariants annihilate to zero (soft cores) rather than diverge. Singularities are impossible.",
                   children: [
                     {
@@ -588,7 +588,7 @@ const TAXONOMY_DATA = {
                       domainGroup: "indeterminism",
                       title: "σ-Einstein Field Equation & Metric Regularity",
                       figures: "Kyle R. Hudson",
-                      equation: "G_μν(g^(σ)) + σ dW_μν / C = 8π T_μν + O(σ²/C²) ; lim_{C→0} K = 0",
+                      equation: "G_μν(g^(σ)) + σ dW_μν / C = 8π T_μν + 𝒪(σ²/C²) ; lim_{C→0} K = 0",
                       premise: "Direct variational projection of the Storm Equation and Coherence Lagrangian onto the gravitational sector. All curvature invariants remain finite for C > 0 and annihilate as C → 0. Replaces GR singularities with soft-core dissolution regions.",
                       children: []
                     },
@@ -640,8 +640,8 @@ const EQUATION_TEX = {
   "phylum-7a": "dX_{t}=\\left(\\alpha X_{t}-\\beta X_{t}^{3}+\\sum_{i=1}^{n}\\gamma_{i}X_{t}^{i}\\right)dt+\\sigma X_{t}\\,dW_{t};\\quad \\tau = C/\\sigma_{\\mathrm{local}}",
   "fw-7a-1": "\\begin{aligned}&\\sigma > 0\\text{ everywhere}; \\\\&C(X) > 0 \\iff \\\\&\\quad\\text{local self-maintenance}; \\\\&\\tau(X) = C(X)/\\sigma_{\\mathrm{local}}\\end{aligned}",
   "fw-7a-2": "\\begin{aligned}\\mathcal{L}_{\\mathrm{coh}} &= \\tfrac{1}{2} \\rho_C (\\partial_t C)^{2} \\\\&\\quad -\\bigl[\\kappa(\\sigma)/2\\,|\\nabla C|^{2} + V(C;\\sigma,\\Omega) \\\\&\\qquad - \\lambda \\rho_F C + \\mathcal{J}\\bigr]\\end{aligned}",
-  "phylum-7b": "\\begin{aligned}&G_{\\mu\\nu}(g^{(\\sigma)}) + (\\sigma/C)\\,dW_{\\mu\\nu} \\\\&\\quad = 8\\pi T_{\\mu\\nu} + O(\\sigma^2/C^2); \\\\&\\Phi = C_{\\mathrm{env}}/(C_{\\mathrm{env}}+\\sigma)\\end{aligned}",
-  "fw-7b-1": "\\begin{aligned}&G_{\\mu\\nu}(g^{(\\sigma)}) + \\sigma\\,dW_{\\mu\\nu}/C \\\\&\\quad = 8\\pi T_{\\mu\\nu} + O(\\sigma^2/C^2); \\\\&\\lim_{C\\to 0} K = 0\\end{aligned}",
+  "phylum-7b": "\\begin{aligned}&G_{\\mu\\nu}(g^{(\\sigma)}) + (\\sigma/C)\\,dW_{\\mu\\nu} \\\\&\\quad = 8\\pi T_{\\mu\\nu} + \\mathcal{O}(\\sigma^2/C^2); \\\\&\\Phi = C_{\\mathrm{env}}/(C_{\\mathrm{env}}+\\sigma)\\end{aligned}",
+  "fw-7b-1": "\\begin{aligned}&G_{\\mu\\nu}(g^{(\\sigma)}) + \\sigma\\,dW_{\\mu\\nu}/C \\\\&\\quad = 8\\pi T_{\\mu\\nu} + \\mathcal{O}(\\sigma^2/C^2); \\\\&\\lim_{C\\to 0} K = 0\\end{aligned}",
   "fw-7b-2": "\\begin{aligned}F &= -m\\nabla\\Phi_{\\mathrm{coh}} + F_{\\mathrm{stoch}}; \\\\\\Phi_{\\mathrm{coh}} &= \\Phi_{\\mathrm{N}}\\cdot\\Phi(C_{\\mathrm{env}},\\sigma)\\end{aligned}",
   "domain-determinism": "\\Phi_t : S_0 \\to S_t \\quad (\\text{Unique Bijective Evolution})",
   "kingdom-1": "\\delta S = \\delta\\int L(q, \\dot{q}, t)\\,dt = 0",

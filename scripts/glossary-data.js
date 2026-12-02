@@ -287,7 +287,7 @@ const GLOSSARY = [
     group: "Storm Theory",
     id: "O-corrections",
     tex: "\\mathcal{O}(\\sigma^2/C^2)",
-    heading: "O(σ²/C²)",
+    heading: "𝒪(σ²/C²)",
     senses: [{
       definition: "“Higher-order corrections.” They “Vanish when C ≫ σ.”",
       source: "Further Derivations, Notation Table, σ-Einstein Field Equation & Dynamics.",
