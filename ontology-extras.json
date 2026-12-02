@@ -572,7 +572,7 @@
     "footnotes": [
       "Page numbers follow the official Nobel Foundation reprint of the 12 December 1933 lecture (the lecture opens on p. 305 of that volume). A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation.",
       "Schrödinger is arguing, at the close of the lecture, against giving up a hypothesis about the real nature of the world in favour of a purely observational description. That refusal to treat the wavefunction as a mere instrument is the common starting-point of the deterministic formulations gathered in this kingdom.",
-      "Hugh Everett III, David Bohm and Gerard ’t Hooft, named among the kingdom’s figures, are treated on the nodes below. Three short passages from Everett, as reprinted in The Many-Worlds Interpretation of Quantum Mechanics, ed. DeWitt and Graham (Princeton, 1973), are now quoted below, from pp. 146, 143 and 117 (the first two also appear on pp. 459 and 456 of the original 1957 Reviews of Modern Physics printing). Bohm’s 1952 Physical Review papers remain under copyright and are not quoted.",
+      "Hugh Everett III, David Bohm and Gerard ’t Hooft, named among the kingdom’s figures, are treated on the nodes below. Three short passages from Everett, as reprinted in The Many-Worlds Interpretation of Quantum Mechanics, ed. DeWitt and Graham (Princeton, 1973), are now quoted below, from pp. 146, 143 and 117 (the first two also appear on pp. 459 and 456 of the original 1957 Reviews of Modern Physics printing). Bohm’s 1952 Physical Review papers are now quoted on the de Broglie–Bohm Pilot-Wave Mechanics node.",
       "The first two passages are from Everett’s 1957 Reviews of Modern Physics paper as reprinted in this volume (pp. 141–149): the branching description is on p. 146, and the relativity-of-states definition is on p. 143 (the closing sentences of the italic “Summarizing” paragraph in §4). The third passage is from the longer “The Theory of the Universal Wave Function,” p. 117 (Chapter VI, “Discussion”). Wording was checked against the page images in Kyle’s PDF, a February 2024 Acrobat ClearScan of the 1973 Princeton edition (hardcover ISBN 0-691-08126-3; the copyright page in this file reads 0-691-88131-X for the paperback, while standard bibliographies list 0-691-08131-X). Printed page numbers appear in the running heads (printed page = PDF page − 7). In the p. 146 extract, state and superposition are in italics, “branches” is in quotation marks, and corresponding is in italics. The p. 143 definition is italic in the book; it reads “remainder of the subsystem” (not “system”), and that wording is quoted as printed. The same two 1957 passages were also checked against the original Reviews of Modern Physics printing, at pp. 459 and 456, and the wording matches the 1973 reprint. A short passage is quoted from a work that remains under copyright."
     ],
     "sources": [
@@ -753,12 +753,17 @@
       {
         "text": "Surely, after 62 years, we should have an exact formulation of some serious part of quantum mechanics?",
         "cite": "J. S. Bell, “Against ‘measurement’,” in Speakable and Unspeakable in Quantum Mechanics, 2nd edition (Cambridge: Cambridge University Press, 2004), p. 213. First published in 62 Years of Uncertainty: Erice, 5–14 August 1989 (Plenum)."
+      },
+      {
+        "text": "Finally, we show that von Neumann’s proof that quantum theory is not consistent with hidden variables does not apply to our interpretation, because the hidden variables contemplated here depend both on the state of the measuring apparatus and the observed system and therefore go beyond certain of von Neumann’s assumptions.",
+        "cite": "David Bohm, “A Suggested Interpretation of the Quantum Theory in Terms of ‘Hidden’ Variables. II,” Physical Review 85, no. 2 (15 January 1952): 180–193, at p. 180."
       }
     ],
     "footnotes": [
       "Page numbers follow the official Nobel Foundation reprint of the 12 December 1929 lecture (the lecture opens on p. 244 of that volume). A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation. The wording “two complementary forces of reality” is that of the official English text.",
-      "De Broglie’s 1929 statement of corpuscles accompanied by an associated wave is the ancestor of the hidden-variable theories collected in this phylum. David Bohm’s 1952 Physical Review papers and Gerard ’t Hooft’s more recent work are taken up on the nodes below; those remain under copyright and are not quoted here. Two short passages from J. S. Bell, Speakable and Unspeakable in Quantum Mechanics (2004), are now quoted below, from p. 20 and p. 213.",
-      "The second quotation is the conclusion of Bell, “On the Einstein–Podolsky–Rosen paradox,” Physics 1 (1964): 195–200, as reprinted in Speakable and Unspeakable in Quantum Mechanics: Collected Papers on Quantum Philosophy, 2nd edition (Cambridge: Cambridge University Press, 2004), p. 20 (the paper occupies pp. 14–21). The third quotation is the opening sentence of “Against ‘measurement’,” p. 213 (the paper occupies pp. 213–231). Wording was checked against the page images in Kyle’s PDF, which is a Calibre conversion of the 2004 revised edition, third printing 2010, paperback ISBN 978-0-521-52338-7; that file has no running page numbers, so the page citations are those of the 2004 Cambridge edition (the same pagination as the 1987 first edition for this 1964 paper). In the book the paper title uses en-dashes (Einstein–Podolsky–Rosen). A short passage is quoted from a work that remains under copyright."
+      "De Broglie’s 1929 statement of corpuscles accompanied by an associated wave is the ancestor of the hidden-variable theories collected in this phylum. David Bohm’s 1952 Physical Review papers are now quoted on the de Broglie–Bohm Pilot-Wave Mechanics node; a short passage from paper II, on von Neumann’s impossibility proof, is also quoted below. Gerard ’t Hooft’s more recent work is taken up on the Superdeterminism & Cellular Automaton Models node. Two short passages from J. S. Bell, Speakable and Unspeakable in Quantum Mechanics (2004), are quoted below, from p. 20 and p. 213.",
+      "The second quotation is the conclusion of Bell, “On the Einstein–Podolsky–Rosen paradox,” Physics 1 (1964): 195–200, as reprinted in Speakable and Unspeakable in Quantum Mechanics: Collected Papers on Quantum Philosophy, 2nd edition (Cambridge: Cambridge University Press, 2004), p. 20 (the paper occupies pp. 14–21). The third quotation is the opening sentence of “Against ‘measurement’,” p. 213 (the paper occupies pp. 213–231). Wording was checked against the page images in Kyle’s PDF, which is a Calibre conversion of the 2004 revised edition, third printing 2010, paperback ISBN 978-0-521-52338-7; that file has no running page numbers, so the page citations are those of the 2004 Cambridge edition (the same pagination as the 1987 first edition for this 1964 paper). In the book the paper title uses en-dashes (Einstein–Podolsky–Rosen). A short passage is quoted from a work that remains under copyright.",
+      "The fourth quotation is from David Bohm, “A Suggested Interpretation of the Quantum Theory in Terms of ‘Hidden’ Variables. II,” Physical Review 85, no. 2 (15 January 1952): 180–193, at p. 180 (the abstract). The same passage is quoted on the de Broglie–Bohm Pilot-Wave Mechanics node. Wording was checked against the page images in that printing. A short passage is quoted from a work that remains under copyright."
     ],
     "sources": [
       {
@@ -784,11 +789,74 @@
       {
         "text": "Is it even still possible to assume that at each moment the corpuscle occupies a well-defined position in the wave and that the wave in its propagation carries the corpuscle along in the same way as a wave would carry along a cork?",
         "cite": "de Broglie, Nobel Lecture (1929), p. 252."
+      },
+      {
+        "text": "In contrast to the usual interpretation, this alternative interpretation permits us to conceive of each individual system as being in a precisely definable state, whose changes with time are determined by definite laws, analogous to (but not identical with) the classical equations of motion. Quantum-mechanical probabilities are regarded (like their counterparts in classical statistical mechanics) as only a practical necessity and not as a manifestation of an inherent lack of complete determination in the properties of matter at the quantum level.",
+        "cite": "David Bohm, “A Suggested Interpretation of the Quantum Theory in Terms of ‘Hidden’ Variables. I,” Physical Review 85, no. 2 (15 January 1952): 166–179, at p. 166."
+      },
+      {
+        "text": "In any case, the mere possibility of such an interpretation proves that it is not necessary for us to give up a precise, rational, and objective description of individual systems at a quantum level of accuracy.",
+        "cite": "David Bohm, “A Suggested Interpretation of the Quantum Theory in Terms of ‘Hidden’ Variables. I,” Physical Review 85, no. 2 (15 January 1952): 166–179, at p. 166."
+      },
+      {
+        "text": "Let us now see to what extent this interpretation can be given a meaning even when {{math}}. To do this, let us assume that each particle is acted on, not only by a “classical” potential, {{math}} but also by a “quantum-mechanical” potential,\n{{math}}\nThen Eq. (6) can still be regarded as the Hamilton-Jacobi equation for our ensemble of particles, {{math}} can still be regarded as the particle velocity, and Eq. (5) can still be regarded as describing conservation of probability in our ensemble. Thus, it would seem that we have here the nucleus of an alternative interpretation for Schroedinger’s equation.",
+        "cite": "David Bohm, “A Suggested Interpretation of the Quantum Theory in Terms of ‘Hidden’ Variables. I,” Physical Review 85, no. 2 (15 January 1952): 166–179, at p. 170.",
+        "tex": [
+          {
+            "tex": "\\hbar\\neq 0",
+            "display": false
+          },
+          {
+            "tex": "V(\\mathbf{x})",
+            "display": false
+          },
+          {
+            "tex": "U(\\mathbf{x})=\\dfrac{-\\hbar^{2}}{4m}\\left[\\dfrac{\\nabla^{2}P}{P}-\\dfrac{1}{2}\\dfrac{(\\nabla P)^{2}}{P^{2}}\\right]=\\dfrac{-\\hbar^{2}}{2m}\\dfrac{\\nabla^{2}R}{R}",
+            "display": true
+          },
+          {
+            "tex": "\\nabla S(\\mathbf{x})/m",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "We find that in principle, these “hidden” variables determine the precise results of each individual measurement process. In practice, however, in measurements that we now know how to carry out, the observing apparatus disturbs the observed system in an unpredictable and uncontrollable way, so that the uncertainty principle is obtained as a practical limitation on the possible precision of measurements. This limitation is not, however, inherent in the conceptual structure of our interpretation.",
+        "cite": "David Bohm, “A Suggested Interpretation of the Quantum Theory in Terms of ‘Hidden’ Variables. II,” Physical Review 85, no. 2 (15 January 1952): 180–193, at p. 180."
+      },
+      {
+        "text": "We give a simple explanation of the origin of quantum-mechanical correlations of distant objects in the hypothetical experiment of Einstein, Podolsky, and Rosen, which was suggested by these authors as a criticism of the usual interpretation.",
+        "cite": "David Bohm, “A Suggested Interpretation of the Quantum Theory in Terms of ‘Hidden’ Variables. II,” Physical Review 85, no. 2 (15 January 1952): 180–193, at p. 180."
+      },
+      {
+        "text": "Finally, we show that von Neumann’s proof that quantum theory is not consistent with hidden variables does not apply to our interpretation, because the hidden variables contemplated here depend both on the state of the measuring apparatus and the observed system and therefore go beyond certain of von Neumann’s assumptions.",
+        "cite": "David Bohm, “A Suggested Interpretation of the Quantum Theory in Terms of ‘Hidden’ Variables. II,” Physical Review 85, no. 2 (15 January 1952): 180–193, at p. 180."
+      },
+      {
+        "text": "The quantum formalism is a “measurement” formalism—a phenomenological formalism describing certain macroscopic regularities. We argue that it can be regarded, and best be understood, as arising from Bohmian mechanics, which is what emerges from Schrödinger’s equation for a system of particles when we merely insist that “particles” means particles. While distinctly non-Newtonian, Bohmian mechanics is a fully deterministic theory of particles in motion, a motion choreographed by the wave function. We find that a Bohmian universe, though deterministic, evolves in such a manner that an {{em}}appearance{{/em}} of randomness emerges, precisely as described by the quantum formalism and given, for example, by “{{math}}.”",
+        "cite": "Detlef Dürr, Sheldon Goldstein, and Nino Zanghì, “Quantum Equilibrium and the Origin of Absolute Uncertainty,” Journal of Statistical Physics 67, nos. 5/6 (1992): 843–907, at p. 843.",
+        "tex": [
+          {
+            "tex": "\\rho{=}|\\psi|^{2}",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "When the quantum formalism is regarded as arising in this way, the paradoxes and perplexities so often associated with (nonrelativistic) quantum theory simply evaporate.",
+        "cite": "Detlef Dürr, Sheldon Goldstein, and Nino Zanghì, “Quantum Equilibrium and the Origin of Absolute Uncertainty,” Journal of Statistical Physics 67, nos. 5/6 (1992): 843–907, at p. 843."
+      },
+      {
+        "text": "From a general perspective, perhaps the most noteworthy consequence of our analysis concerns {{em}}absolute uncertainty{{/em}} (Section 11). In a universe governed by Bohmian mechanics there are sharp, precise, and irreducible limitations on the possibility of obtaining knowledge, limitations which can in no way be diminished through technological progress leading to better means of measurement. This absolute uncertainty is in precise agreement with Heisenberg’s uncertainty principle. But while Heisenberg used uncertainty to argue for the meaninglessness of particle trajectories, we find that, with Bohmian mechanics, absolute uncertainty arises as a necessity, emerging as a remarkably clean and simple consequence of the existence of trajectories. Thus, quantum uncertainty, regarded as an experimental fact, is {{em}}explained{{/em}} by Bohmian mechanics, rather than {{em}}explained away{{/em}} as it is in orthodox quantum theory.",
+        "cite": "Detlef Dürr, Sheldon Goldstein, and Nino Zanghì, “Quantum Equilibrium and the Origin of Absolute Uncertainty,” Journal of Statistical Physics 67, nos. 5/6 (1992): 843–907, at p. 846."
       }
     ],
     "footnotes": [
       "The first passage begins near the foot of p. 251 and continues onto p. 252 of the official Nobel Foundation reprint. In the lecture de Broglie is quoting a claim he had made at the outset of his studies, then crediting Schrödinger with the wave equation that “strictly defines” the associated wave’s evolution. A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation.",
-      "The second passage, still on p. 252, is the pilot-wave picture in so many words. De Broglie immediately treats the definite-position question as still open in 1929, and notes that “nowadays the tendency in general is to assume that it is not constantly possible to assign to the corpuscle a well-defined position in the wave.” David Bohm’s 1952 papers answered the question in the affirmative and wrote the continuity and guidance equations shown on this node; those papers remain under copyright and are not quoted. Detlef Dürr and Sheldon Goldstein, also named here, are not quoted in this batch for the same reason. A short passage from J. S. Bell, “On the Einstein–Podolsky–Rosen paradox,” in Speakable and Unspeakable in Quantum Mechanics (2004), p. 20, and the opening sentence of “Against ‘measurement’,” p. 213, are quoted on the parent Deterministic Hidden-Variable Theories node."
+      "The second passage, still on p. 252, is the pilot-wave picture in so many words. De Broglie immediately treats the definite-position question as still open in 1929, and notes that “nowadays the tendency in general is to assume that it is not constantly possible to assign to the corpuscle a well-defined position in the wave.” David Bohm’s 1952 Physical Review papers answered the question in the affirmative and wrote the continuity and guidance equations shown on this node; three short passages from paper I and three from paper II are now quoted below. Three short passages from Detlef Dürr, Sheldon Goldstein, and Nino Zanghì, “Quantum Equilibrium and the Origin of Absolute Uncertainty,” Journal of Statistical Physics 67 (1992), are now also quoted, from pp. 843 and 846. A short passage from J. S. Bell, “On the Einstein–Podolsky–Rosen paradox,” in Speakable and Unspeakable in Quantum Mechanics (2004), p. 20, and the opening sentence of “Against ‘measurement’,” p. 213, are quoted on the parent Deterministic Hidden-Variable Theories node.",
+      "The first Bohm I passage is from the introduction on p. 166, on a precisely definable state whose changes are determined by definite laws. The second, optional, is the closing sentence of the abstract on the same page. The third, optional, is from p. 170: the “quantum-mechanical” potential “U(x)” of Eq. (8), with “x” bold as printed, and the identification of “nabla S(x)/m” as the particle velocity. He writes “Schroedinger”, not “Schrödinger”; there is no comma after “V(x)”; and “hbar unequal to 0” is printed without spaces. Wording was checked against the page images in the 15 January 1952 Physical Review printing (Vol. 85, no. 2, pp. 166–179). A short passage is quoted from a work that remains under copyright.",
+      "All three Bohm II passages are from the abstract on p. 180, quoted as separate extracts because a sentence on short-distance modifications sits between the primary passage and the Einstein–Podolsky–Rosen sentence. The third, optional, passage, on von Neumann’s impossibility proof, is also quoted on the parent Deterministic Hidden-Variable Theories node. “Hidden” is in quotation marks in the paper title and in the first extract. Wording was checked against the page images in the 15 January 1952 Physical Review printing (Vol. 85, no. 2, pp. 180–193). A short passage is quoted from a work that remains under copyright.",
+      "The first Dürr, Goldstein and Zanghì passage joins, without a break, the opening of the p. 843 abstract to the sentences on a motion choreographed by the wave function and the appearance of randomness given by “rho = |psi|^2.” The period sits inside the closing quotation marks, as printed; appearance is in italics; measurement and particles are in quotation marks; and an em dash follows the first “formalism.” The second, optional, passage is the abstract’s closing sentence, quoted separately because one sentence on the effective wave function of a subsystem sits between it and the primary extract. The third, optional, passage is from p. 846, on absolute uncertainty (the first occurrence of that phrase is in italics, as are explained and explained away). Wording was checked against the page images in the 1992 Journal of Statistical Physics printing (Vol. 67, nos. 5/6, pp. 843–907). A short passage is quoted from a work that remains under copyright."
     ],
     "sources": [
       {
@@ -883,12 +951,63 @@
       {
         "text": "the weak and electromagnetic interactions are governed by some group of exact local gauge symmetries; this group is spontaneously broken to U(1), giving mass to all the vector bosons except the photon; and the theory is renormalizable.",
         "cite": "Weinberg, Nobel Lecture (1979), p. 550."
+      },
+      {
+        "text": "It is pointed out that the usual principle of invariance under isotopic spin rotation is not consistant with the concept of localized fields. The possibility is explored of having invariance under local isotopic spin rotations. This leads to formulating a principle of isotopic gauge invariance and the existence of a {{math}} field which has the same relation to the isotopic spin that the electromagnetic field has to the electric charge. The {{math}} field satisfies nonlinear differential equations. The quanta of the {{math}} field are particles with spin unity, isotopic spin unity, and electric charge {{math}} or zero.",
+        "cite": "C. N. Yang and R. L. Mills, “Conservation of Isotopic Spin and Isotopic Gauge Invariance,” Physical Review 96, no. 1 (1 October 1954): 191–195, at p. 191.",
+        "tex": [
+          {
+            "tex": "\\mathbf{b}",
+            "display": false
+          },
+          {
+            "tex": "\\mathbf{b}",
+            "display": false
+          },
+          {
+            "tex": "\\mathbf{b}",
+            "display": false
+          },
+          {
+            "tex": "\\pm e",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "It seems that this is not consistent with the localized field concept that underlies the usual physical theories. In the present paper we wish to explore the possibility of requiring all interactions to be invariant under {{em}}independent{{/em}} rotations of the isotopic spin at all space-time points, so that the relative orientation of the isotopic spin at two space-time points becomes a physically meaningless quantity (the electromagnetic field being neglected).",
+        "cite": "C. N. Yang and R. L. Mills, “Conservation of Isotopic Spin and Isotopic Gauge Invariance,” Physical Review 96, no. 1 (1 October 1954): 191–195, at p. 192."
+      },
+      {
+        "text": "In an entirely similar manner we introduce a {{em}}B{{/em}} field in the case of the isotopic gauge transformation to counteract the dependence of {{em}}S{{/em}} on {{em}}x{{/em}}, {{em}}y{{/em}}, {{em}}z{{/em}}, and {{em}}t{{/em}}. It will be seen that this natural generalization allows for very little arbitrariness. The field equations satisfied by the twelve independent components of the {{em}}B{{/em}} field, which we shall call the {{math}} field, and their interaction with any field having an isotopic spin are essentially fixed, in much the same way that the free electromagnetic field and its interaction with charged fields are essentially determined by the requirement of gauge invariance.",
+        "cite": "C. N. Yang and R. L. Mills, “Conservation of Isotopic Spin and Isotopic Gauge Invariance,” Physical Review 96, no. 1 (1 October 1954): 191–195, at p. 192.",
+        "tex": [
+          {
+            "tex": "\\mathbf{b}",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "In electrodynamics, by the requirement of electric charge conservation, it is argued that the mass of the photon vanishes. Corresponding arguments in the {{math}} field case do not exist even though the conservation of isotopic spin still holds. We have therefore not been able to conclude anything about the mass of the {{math}} quantum.",
+        "cite": "C. N. Yang and R. L. Mills, “Conservation of Isotopic Spin and Isotopic Gauge Invariance,” Physical Review 96, no. 1 (1 October 1954): 191–195, at p. 195.",
+        "tex": [
+          {
+            "tex": "\\mathbf{b}",
+            "display": false
+          },
+          {
+            "tex": "\\mathbf{b}",
+            "display": false
+          }
+        ]
       }
     ],
     "footnotes": [
       "Page numbers follow the official Nobel Foundation reprint of the 8 December 1979 lecture (the lecture opens on p. 543 of that volume). A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation. In the first passage, two footnote call-outs in the original ([5] after “recognized” and [6] after “Yang and Mills”) are omitted for readability; they cite the 1920s literature on gauge invariance and the 1954 Yang–Mills paper respectively.",
       "The typographic 1 in “U(1)” on p. 550 is a lining figure in the official reprint. The sentence is Weinberg’s summary of the Salam–Weinberg electroweak theory: exact local gauge symmetry, spontaneously broken to electromagnetic U(1).",
-      "Chen Ning Yang and Robert Mills’s 1954 Physical Review paper remains under copyright and is not quoted. The node’s SU(3)×SU(2)×U(1) gauge group includes the later colour group of QCD; Weinberg’s lecture is concerned with the electroweak SU(2)×U(1) factor, and with Yang and Mills’s original SU(2) construction. Murray Gell-Mann, also named on this node, is not quoted in this batch."
+      "Four short passages from C. N. Yang and R. L. Mills, “Conservation of Isotopic Spin and Isotopic Gauge Invariance,” Physical Review 96, no. 1 (1 October 1954): 191–195, are now quoted below, from the abstract on p. 191, two passages on p. 192, and the closer on p. 195. The node’s SU(3)×SU(2)×U(1) gauge group includes the later colour group of QCD; Weinberg’s lecture is concerned with the electroweak SU(2)×U(1) factor, and with Yang and Mills’s original SU(2) construction. Murray Gell-Mann, also named on this node, is not quoted in this batch.",
+      "The first Yang and Mills passage is the full abstract on p. 191. The printed “consistant” (for “consistent”) is their typo and is quoted as printed; the body text on p. 192 spells the word correctly. The bold “b” with which they name the isotopic gauge field is set here as mathematics. The second, optional, passage is the local-invariance argument on p. 192 (independent is in italics). The third, optional, passage, still on p. 192, introduces an italic B field, “which we shall call the b field.” The fourth, optional, passage is from p. 195: they have not been able to conclude anything about the mass of the b quantum (two footnote markers in the original are omitted). Wording was checked against the page images in the 1 October 1954 Physical Review printing (Vol. 96, no. 1, pp. 191–195). A short passage is quoted from a work that remains under copyright."
     ],
     "sources": [
       {
