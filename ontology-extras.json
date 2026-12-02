@@ -1624,7 +1624,7 @@
     ],
     "footnotes": [
       "The wording is that of the 1926 Cowper translation of Einstein’s 1905 Annalen der Physik paper (vol. 17, pp. 549–560). That English edition is now in the U.S. public domain; the typographic quotation marks around “Brownian molecular motion” follow the Methuen printing. A parenthetical note marker “(1)” after “matter,” pointing to Einstein’s brief remark on the contemporary literature, is omitted.",
-      "The kingdom’s premise treats this randomness as arising from unresolved molecular degrees of freedom, with the underlying evolution still fixed by the microstate. Einstein’s paper is the opening move of that programme. Paul Langevin’s 1908 stochastic equation is quoted on the Stochastic Calculus node; Ilya Prigogine’s dissipative structures are quoted on the Prigogine node. Norbert Wiener’s 1923 memoir “Differential-Space” remains unquoted here (no listed-archive copy of Wiener was reached). Kiyosi Itô’s 1951 memoir is quoted on the Itô & Stratonovich Stochastic Differential Equations node; the 1944 Japanese paper named on that node was not reached in a verifiable copy."
+      "The kingdom’s premise treats this randomness as arising from unresolved molecular degrees of freedom, with the underlying evolution still fixed by the microstate. Einstein’s paper is the opening move of that programme. Paul Langevin’s 1908 stochastic equation is quoted on the Stochastic Calculus node; Ilya Prigogine’s dissipative structures are quoted on the Prigogine node. Norbert Wiener’s 1923 memoir “Differential-Space” is now quoted on the Stochastic Calculus node. Kiyosi Itô’s 1951 memoir and 1944 paper “Stochastic Integral” (in English, despite earlier footnotes on this site) are quoted on the Itô & Stratonovich Stochastic Differential Equations node."
     ],
     "sources": [
       {
@@ -1646,11 +1646,64 @@
       {
         "text": "Sur la force complémentaire X nous savons qu’elle est indifféremment positive et négative, et sa grandeur est telle qu’elle maintient l’agitation de la particule que, sans elle, la résistance visqueuse finirait par arrêter.",
         "cite": "Langevin, “Sur la théorie du mouvement brownien,” p. 531."
+      },
+      {
+        "text": "§2 The Brownian Movement. When a suspension of small particles in a liquid is viewed under a microscope, the particles seem animated with a peculiar haphazard motion — the Brownian movement  This motion is of such an irregular nature that Perrin says of it “ One realizes from such examples how near the mathematicians are to the truth in refusing, by a logical instinct, to admit the pretended geometrical demonstrations, which are regarded as experimental evidence for the existence of a tangent at each point of a curve ” It hence becomes a matter of interest to the mathematician to discover what are the defining conditions and properties of these particle-paths",
+        "cite": "Norbert Wiener, “Differential-Space,” Journal of Mathematics and Physics 2 (1923): 131–174, at p. 133."
+      },
+      {
+        "text": "The physical explanation of the Brownian movement is that it is due to the haphazard impulses given to the particles by the collisions of the molecules of the fluid in which the particles are suspended  Of course, by the laws of mechanics, to know the motion of a particle, one must know not only the impulses which it receives over a given time, but the initial velocity with which it is imbued  According, however, to the theory of Einstein, this initial velocity over any ordinary interval of time, is of negligible importance in comparison with the impulses received during the time in question  Accordingly, the displacement of a particle during a given time may be regarded as independent of its entire previous history",
+        "cite": "Wiener, “Differential-Space,” at p. 133."
+      },
+      {
+        "text": "§3. Differential-Space. In the Brownian movement, it is not the position of a particle at one time that is independent of the position of a particle at another; it is the displacement of a particle over one interval that is independent of the displacement of the particle over another interval\n…\nWe shall call the space of which the constituent points are the functions {{math}}, and in which the measure of a region is determined as the limit of a measure in {{math}} in the way in which formula (7) is obtained from (6), by the name {{em}}differential-space{{/em}} The appropriateness of this name comes from the fact that it is not the values of {{math}}, but the small differences, that are uniformly distributed, and act as dimensions",
+        "cite": "Wiener, “Differential-Space,” at pp. 135 and 137.",
+        "tex": [
+          {
+            "tex": "f(t)",
+            "display": false
+          },
+          {
+            "tex": "u\\text{-space}",
+            "display": false
+          },
+          {
+            "tex": "f(t)",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "§1 Introduction. The notion of a function or a curve as an element in a space of an infinitude of dimensions is familiar to all mathematicians, and has been since the early work of Volterra on functions of lines  It is worthy of note, however, that the physicist is equally concerned with systems the dimensionality of which, if not infinite, is so large that it invites the use of limit-processes in which it is treated as infinite  These systems are the systems of statistical mechanics, and the fact that we treat their dimensionality as infinite is witnessed by our continual employment of such asymptotic formulae as that of Stirling or the Gaussian probability-distribution",
+        "cite": "Wiener, “Differential-Space,” at p. 131."
+      },
+      {
+        "text": "One final remark  By methods which exactly duplicate §4, it can be shown that the set of functions {{math}} for which it is not true that\n{{math}}\nis of zero measure, whatever {{math}} This suggests interesting questions relating to the connection between the coefficient of non-differentiability of a function and {{math}}.",
+        "cite": "Wiener, “Differential-Space,” at p. 174.",
+        "tex": [
+          {
+            "tex": "f",
+            "display": false
+          },
+          {
+            "tex": "\\left\\lvert\\dfrac{r^{2}}{\\pi^{2}}-\\lim_{n\\to\\infty}\\sum_{1}^{n}\\dfrac{k^{2}a_{k}^{2}}{n}\\right\\rvert<\\epsilon\\tag{94}",
+            "display": true
+          },
+          {
+            "tex": "\\epsilon",
+            "display": false
+          },
+          {
+            "tex": "\\lim_{n\\to\\infty}\\sum^{n}\\dfrac{k^{2}a_{k}^{2}}{n}",
+            "display": false
+          }
+        ]
       }
     ],
     "footnotes": [
       "The wording is that of the 1908 French original, as transcribed on Wikisource from the Comptes rendus. A close English reading aid, provided only as a reading aid and not as a quoted translation: “In reality, this value is only an average, and because of the irregularity of the impacts of the surrounding molecules, the action of the fluid on the particle oscillates about the preceding value, so that the equation of motion is, in the direction x: [his Eq. (3)]. Concerning the complementary force X, we know that it is indifferently positive and negative, and that its magnitude is such that it maintains the agitation of the particle, which, without it, the viscous resistance would eventually bring to a stop.” Eq. (3) is the Langevin equation: inertial term, Stokes drag, and a fluctuating complementary force X.",
-      "This is the physical ancestor of the stochastic calculus named on this phylum: a trajectory driven by irregular molecular shocks, later formalized as white noise and the Wiener increment dWₜ. Norbert Wiener’s 1923 paper “Differential-Space” (Journal of Mathematics and Physics 2: 131–174) is in the U.S. public domain, but a copy was not obtained from a listed archive this pass and is not quoted. Kiyosi Itô’s 1951 memoir and Ruslan Stratonovich’s 1966 paper are now quoted on the Itô & Stratonovich node."
+      "This is the physical ancestor of the stochastic calculus named on this phylum: a trajectory driven by irregular molecular shocks, later formalized as white noise and the Wiener increment dWₜ. Norbert Wiener’s 1923 paper “Differential-Space” (Journal of Mathematics and Physics 2: 131–174) is in the U.S. public domain and is now quoted below. Kiyosi Itô’s 1951 memoir, his 1944 paper “Stochastic Integral,” and Ruslan Stratonovich’s 1966 paper are now quoted on the Itô & Stratonovich node.",
+      "The five Wiener passages are from “Differential-Space,” Journal of Mathematics and Physics 2 (1923): 131–174. The paper is in the U.S. public domain. The scanned leaves confirm the title DIFFERENTIAL-SPACE, the author NORBERT WIENER, and the running heads and page numbers; they do not themselves print the journal’s full title or volume. Many sentence-final periods are invisible in this scan; the extracts follow the visible page and do not supply missing periods. Visible periods after the section headings “The Brownian Movement.”, “Introduction.”, and “Differential-Space.” are kept. The first passage is the opening of §2 on p. 133, including the Perrin remark that these paths have no tangent; the superscript after Perrin is omitted, the em-dash has spaces, and the typographic quotation marks have spaces inside the quotes, as printed. The second, later on that page, is the collision explanation concluding that the displacement during a given time is independent of the particle’s entire previous history; the superscript after Einstein is omitted. The third is the opening of §3 on p. 135, on independent displacements rather than positions, together with the p. 137 naming of italic differential-space; the intervening calculation is omitted (ellipsis), and no period is visible after “differential-space” or after “dimensions.” The fourth is the opening of §1 on p. 131; “limit-processes” and “probability-distribution” are hyphenated. The fifth is the “One final remark” closer on p. 174; no period is visible after “remark” or after “whatever ε.” Wording was checked against the page images of Kyle’s scan of the 1923 journal pages."
     ],
     "sources": [
       {
@@ -1668,6 +1721,142 @@
       {
         "text": "Using the results of the above paper, we shall here construct the solution of the above stochastic differential equation in such a way that we may be able to discuss the regularity of the solution. For this purpose we transform the stochastic differential equation into a stochastic integral equation.",
         "cite": "Kiyosi Itô, “On Stochastic Differential Equations,” Memoirs of the American Mathematical Society, no. 4 (1951), pp. 1–51, at p. 2."
+      },
+      {
+        "text": "4. {{em}}Example.{{/em}} Let {{math}} be a function of {{math}} such that {{math}} may be continuous. By Theorem 3.3 we see {{math}} The author has proved the equality:\n{{math}}\nIn the last term we may see a characteristic property by which we distinguish “ stochastic integral ” from “ ordinary integral.”",
+        "cite": "Kiyosi Itô, “Stochastic Integral,” Proceedings of the Imperial Academy (Tokyo) 20, no. 8 (1944): 519–524, at pp. 523–524.",
+        "tex": [
+          {
+            "tex": "F(x)",
+            "display": false
+          },
+          {
+            "tex": "x",
+            "display": false
+          },
+          {
+            "tex": "F''(x)",
+            "display": false
+          },
+          {
+            "tex": "F'(g(t,\\omega))\\in\\mathbf{S}^{*}",
+            "display": false
+          },
+          {
+            "tex": "\\begin{aligned}\\int_{0}^{t}F'(g(\\tau,\\omega))\\,d_{\\tau}g(\\tau,\\omega)&=F(g(t,\\omega))-F(g(0,\\omega))\\\\&\\quad-\\frac{1}{2}\\int_{0}^{t}F''(g(\\tau,\\omega))\\,d\\tau.\\end{aligned}",
+            "display": true
+          }
+        ]
+      },
+      {
+        "text": "1. {{em}}Introduction.{{/em}} Let {{math}} be any probability field, and {{math}}, {{math}}, {{math}}, be any {{em}}brownian motion{{/em}} on {{math}} i. e. a (real) stochastic differential process with no moving discontinuity such that {{math}} and {{math}}. In this note we shall investigate an integral {{math}} for any element {{math}} in a functional class {{math}} which will be defined in § 2; the particular case in which {{math}} does not depend upon {{math}} has already been treated by Paley and Wiener.",
+        "cite": "Itô, “Stochastic Integral,” at p. 519.",
+        "tex": [
+          {
+            "tex": "(\\Omega,P)",
+            "display": false
+          },
+          {
+            "tex": "g(t,\\omega)",
+            "display": false
+          },
+          {
+            "tex": "0\\leqq t\\leqq 1",
+            "display": false
+          },
+          {
+            "tex": "\\omega\\in\\Omega",
+            "display": false
+          },
+          {
+            "tex": "(\\Omega,P)",
+            "display": false
+          },
+          {
+            "tex": "\\mathscr{E}\\bigl(g(s,\\omega)-g(t,\\omega)\\bigr)=0",
+            "display": false
+          },
+          {
+            "tex": "\\mathscr{E}\\bigl(g(s,\\omega)-g(t,\\omega)\\bigr)^{2}=\\lvert s-t\\rvert",
+            "display": false
+          },
+          {
+            "tex": "\\int_{0}^{t}f(\\tau,\\omega)\\,d_{\\tau}g(\\tau,\\omega)",
+            "display": false
+          },
+          {
+            "tex": "f(t,\\omega)",
+            "display": false
+          },
+          {
+            "tex": "\\mathbf{S}^{*}",
+            "display": false
+          },
+          {
+            "tex": "f(t,\\omega)",
+            "display": false
+          },
+          {
+            "tex": "\\omega",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "At first for {{math}} we define the stochastic integral {{math}} (for brevity denote it by {{math}}) as follows:\n{{math}}\nfor {{math}}, if {{math}}; this definition is independent of the special choice of {{math}}.",
+        "cite": "Itô, “Stochastic Integral,” at pp. 519–520.",
+        "tex": [
+          {
+            "tex": "f(t,\\omega)\\in\\mathbf{S}",
+            "display": false
+          },
+          {
+            "tex": "\\int_{0}^{t}f(\\tau,\\omega)\\,d_{\\tau}g(\\tau,\\omega)",
+            "display": false
+          },
+          {
+            "tex": "I(t,\\omega\\mathbin{;}f)",
+            "display": false
+          },
+          {
+            "tex": "\\begin{aligned}I(t,\\omega\\mathbin{;}f)&=\\sum_{i=1}^{k}f(t_{i-1},\\omega)\\bigl(g(t_{i},\\omega)-g(t_{i-1},\\omega)\\bigr)\\\\&\\quad+f(t_{k},\\omega)\\bigl(g(t,\\omega)-g(t_{k},\\omega)\\bigr)\\tag{2.1}\\end{aligned}",
+            "display": true
+          },
+          {
+            "tex": "t_{k}\\leqq t\\leqq t_{k+1}",
+            "display": false
+          },
+          {
+            "tex": "f(t,\\omega)\\in\\mathbf{S}(t_{0},t_{1},\\ldots,t_{n})",
+            "display": false
+          },
+          {
+            "tex": "\\mathbf{S}(t_{0},t_{1},\\ldots,t_{n})",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "{{em}}Definition.{{/em}} {{em}}The function {{/em}}{{math}}{{em}} determined up to P-measure 0 in the above theorem is called the (stochastic) integral of {{/em}}{{math}}{{em}} with respect to {{/em}}{{math}}{{em}} and is denoted by {{/em}}{{math}}.",
+        "cite": "Itô, “Stochastic Integral,” at p. 521.",
+        "tex": [
+          {
+            "tex": "I(t,\\omega\\mathbin{;}f)",
+            "display": false
+          },
+          {
+            "tex": "f",
+            "display": false
+          },
+          {
+            "tex": "g(t,\\omega)",
+            "display": false
+          },
+          {
+            "tex": "\\int_{0}^{t}f(\\tau,\\omega)\\,dg(\\tau,\\omega)",
+            "display": false
+          }
+        ]
       },
       {
         "text": "In this article we propose another method of representing stochastic integral and differential equations and stochastic integrals. To a significant extent this method is equivalent to Ito’s method, but it has a number of advantages in computational techniques. Using this new representation we can work with stochastic integrals in the same way as with the ordinary integrals of smooth functions, for example, we can integrate by parts, etc. In stochastic equations, integral or differential, we can make a change of variables by the usual rules which are suitable in the case of differentiable functions.",
@@ -1728,12 +1917,130 @@
             "display": true
           }
         ]
+      },
+      {
+        "text": "Let us now return to our original question in this chapter: We have argued that the mathematical interpretation of the white noise equation\n{{math}}\nis that {{math}} is a solution of the integral equation\n{{math}}\nfor some suitable interpretation of the last integral in (3.3.3). However, as indicated earlier, the Ito interpretation of an integral of the form\n{{math}}\nis just one of several reasonable choices. For example, the Stratonovich integral is another possibility, leading (in general) to a different result. So the question still remains: {{em}}Which interpretation of (*) makes (3.3.3) the “right” mathematical model for the equation (3.3.2)?{{/em}}",
+        "cite": "Bernt Øksendal, Stochastic Differential Equations: An Introduction with Applications, 5th ed. (Berlin: Springer, 1998), Universitext, at pp. 35–36.",
+        "tex": [
+          {
+            "tex": "\\dfrac{dX}{dt}=b(t,X_{t})+\\sigma(t,X_{t})\\cdot W_{t}\\tag{3.3.2}",
+            "display": true
+          },
+          {
+            "tex": "X_{t}",
+            "display": false
+          },
+          {
+            "tex": "X_{t}=X_{0}+\\int_{0}^{t}b(s,X_{s})\\,ds+\\text{“}\\int_{0}^{t}\\sigma(s,X_{s})\\,dB_{s}\\text{”},\\tag{3.3.3}",
+            "display": true
+          },
+          {
+            "tex": "\\text{“}\\int_{0}^{t}f(s,\\omega)\\,dB_{s}(\\omega)\\text{”}\\tag{*}",
+            "display": true
+          }
+        ]
+      },
+      {
+        "text": "Therefore, from this point of view it seems reasonable to use (3.3.6) (i.e. the Stratonovich interpretation) – and not the Ito interpretation\n{{math}}\nas the model for the original white noise equation (3.3.2).\nOn the other hand, the specific feature of the Ito model of “not looking into the future” (as explained after Example 3.1.1) seems to be a reason for choosing the Ito interpretation in many cases, for example in biology (see the discussion in Turelli (1977)). The difference between the two interpretations is illustrated in Example 5.1.1.",
+        "cite": "Øksendal, Stochastic Differential Equations, 5th ed., at p. 37.",
+        "tex": [
+          {
+            "tex": "X_{t}=X_{0}+\\int_{0}^{t}b(s,X_{s})\\,ds+\\int_{0}^{t}\\sigma(s,X_{s})\\,dB_{s}\\tag{3.3.7}",
+            "display": true
+          }
+        ]
+      },
+      {
+        "text": "In general one can say that the Stratonovich integral has the advantage of leading to ordinary chain rule formulas under a transformation (change of variable), i.e. there are no second order terms in the Stratonovich analogue of the Ito transformation formula (see Theorems 4.1.2 and 4.2.1). This property makes the Stratonovich integral natural to use for example in connection with stochastic differential equations on manifolds (see Elworthy (1982) or Ikeda and Watanabe (1989)).\nHowever, Stratonovich integrals are not martingales, as we have seen that Ito integrals are. This gives the Ito integral an important computational advantage, even though it does not behave so nicely under transformations (as Example 3.1.9 shows). For our purposes the Ito integral will be most convenient, so we will base our discussion on that from now on.",
+        "cite": "Øksendal, Stochastic Differential Equations, 5th ed., at p. 37."
+      },
+      {
+        "text": "If we allow for some randomness in some of the coefficients of a differential equation we often obtain a more realistic mathematical model of the situation.\nProblem 1. Consider the simple population growth model\n{{math}}\nwhere {{math}} is the size of the population at time {{math}}, and {{math}} is the relative rate of growth at time {{math}}. It might happen that {{math}} is not completely known, but subject to some random environmental effects, so that we have\n{{math}}\nwhere we do not know the exact behaviour of the noise term, only its probability distribution. The function {{math}} is assumed to be nonrandom. How do we solve (1.1.1) in this case?",
+        "cite": "Øksendal, Stochastic Differential Equations, 5th ed., at p. 1.",
+        "tex": [
+          {
+            "tex": "\\dfrac{dN}{dt}=a(t)N(t),\\quad N(0)=N_{0}\\text{ (constant)}\\tag{1.1.1}",
+            "display": true
+          },
+          {
+            "tex": "N(t)",
+            "display": false
+          },
+          {
+            "tex": "t",
+            "display": false
+          },
+          {
+            "tex": "a(t)",
+            "display": false
+          },
+          {
+            "tex": "t",
+            "display": false
+          },
+          {
+            "tex": "a(t)",
+            "display": false
+          },
+          {
+            "tex": "a(t)=r(t)+\\text{“noise”},",
+            "display": true
+          },
+          {
+            "tex": "r(t)",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "The following two choices have turned out to be the most useful ones:\n1) {{math}} (the left end point), which leads to the {{em}}Ito integral{{/em}}, from now on denoted by\n{{math}}\nand\n2) {{math}} (the mid point), which leads to the {{em}}Stratonovich integral{{/em}}, denoted by\n{{math}}\n(See Protter (1990, Th. V. 5.30)).\n…\nWe will here present Ito’s choice {{math}}. The approximation procedure indicated above will work out successfully provided that {{math}} has the property that each of the functions {{math}} {{em}}only depends on the behaviour of {{/em}}{{math}}{{em}} up to time {{/em}}{{math}}.",
+        "cite": "Øksendal, Stochastic Differential Equations, 5th ed., at p. 24.",
+        "tex": [
+          {
+            "tex": "t_{j}^{*}=t_{j}",
+            "display": false
+          },
+          {
+            "tex": "\\int_{S}^{T}f(t,\\omega)\\,dB_{t}(\\omega)\\,,",
+            "display": true
+          },
+          {
+            "tex": "t_{j}^{*}=(t_{j}+t_{j+1})/2",
+            "display": false
+          },
+          {
+            "tex": "\\int_{S}^{T}f(t,\\omega)\\circ dB_{t}(\\omega)\\,.",
+            "display": true
+          },
+          {
+            "tex": "t_{j}^{*}=t_{j}",
+            "display": false
+          },
+          {
+            "tex": "f",
+            "display": false
+          },
+          {
+            "tex": "\\omega\\to f(t_{j},\\omega)",
+            "display": false
+          },
+          {
+            "tex": "B_{s}(\\omega)",
+            "display": false
+          },
+          {
+            "tex": "t_{j}",
+            "display": false
+          }
+        ]
       }
     ],
     "footnotes": [
-      "The quotation is from p. 2 of Kiyosi Itô, “On Stochastic Differential Equations,” Memoirs of the American Mathematical Society, no. 4 (1951), pp. 1–51, in the wording of the 1951 typewritten memoir (the author’s name appears there as KIYOSI ITO). Wording was checked against the page images of that printing (printed page 2). A short passage is quoted from a work that remains under copyright. Itô’s 1944 Japanese paper, named on this node, was not reached in a verifiable copy. Ruslan Stratonovich is now quoted below, from “A New Representation for Stochastic Integrals and Equations,” SIAM Journal on Control 4, no. 2 (1966): 362–371. No extract from Bernt Øksendal is included.",
+      "The quotation is from p. 2 of Kiyosi Itô, “On Stochastic Differential Equations,” Memoirs of the American Mathematical Society, no. 4 (1951), pp. 1–51, in the wording of the 1951 typewritten memoir (the author’s name appears there as KIYOSI ITO). Wording was checked against the page images of that printing (printed page 2). A short passage is quoted from a work that remains under copyright. Itô’s 1944 paper “Stochastic Integral,” Proceedings of the Imperial Academy (Tokyo) 20, no. 8 (1944): 519–524, is now quoted below; despite earlier footnotes on this site, that paper is in English. Ruslan Stratonovich is quoted below, from “A New Representation for Stochastic Integrals and Equations,” SIAM Journal on Control 4, no. 2 (1966): 362–371. Bernt Øksendal is now quoted below, from Stochastic Differential Equations: An Introduction with Applications, 5th ed. (Berlin: Springer, 1998).",
       "The Itô integral and the Stratonovich integral are two ways of giving a precise meaning to the pathwise integral ∫ σ dW that formalizes Langevin’s fluctuating force. Langevin’s 1908 account of that force is quoted on the parent Stochastic Calculus node. The node equation Xₜ = X₀ + ∫ μ ds + ∫ σ dWₛ is the integral form of an Itô (or Stratonovich) stochastic differential equation.",
-      "The four Stratonovich passages are from the 1966 SIAM English translation, by N. H. Choksy, of a paper originally published in Vestnik Moskov. Univ. Ser. I Mat. Meh. 1 (1964): 3–12, and submitted on 15 January 1963. This translation writes “Ito” without a circumflex, unlike the 1951 memoir already quoted on this node; the spelling is kept as printed. The first passage is the p. 362 paragraph that proposes the new representation. The second, later on that page, states that earlier articles used the new sense of the integral and notes that the Ito integral is a martingale. The third is the p. 363 definition of the symmetrized integral, together with the contrast (4) that marks the Ito integral with an asterisk; “DEFINITION” is in small capitals, “limit-in-the-mean” is hyphenated, and l.i.m. is the paper’s abbreviation in the displays. The two sentences after display (3), about an equivalent midpoint in t and the existence of the limit, are omitted (ellipsis). The fourth passage is the brownian-motion example on p. 365; “Example.” is italic, and “brownian” is lowercase as printed. Wording was checked against the page images of Kyle’s scan of the 1966 SIAM Journal on Control printing."
+      "The four Stratonovich passages are from the 1966 SIAM English translation, by N. H. Choksy, of a paper originally published in Vestnik Moskov. Univ. Ser. I Mat. Meh. 1 (1964): 3–12, and submitted on 15 January 1963. This translation writes “Ito” without a circumflex, unlike the 1951 memoir already quoted on this node; the spelling is kept as printed. The first passage is the p. 362 paragraph that proposes the new representation. The second, later on that page, states that earlier articles used the new sense of the integral and notes that the Ito integral is a martingale. The third is the p. 363 definition of the symmetrized integral, together with the contrast (4) that marks the Ito integral with an asterisk; “DEFINITION” is in small capitals, “limit-in-the-mean” is hyphenated, and l.i.m. is the paper’s abbreviation in the displays. The two sentences after display (3), about an equivalent midpoint in t and the existence of the limit, are omitted (ellipsis). The fourth passage is the brownian-motion example on p. 365; “Example.” is italic, and “brownian” is lowercase as printed. Wording was checked against the page images of Kyle’s scan of the 1966 SIAM Journal on Control printing.",
+      "The four Itô 1944 passages are from the English paper in Proceedings of the Imperial Academy (Tokyo) 20, no. 8 (1944): 519–524, communicated by S. Kakeya, M.I.A., 12 October 1944. The author line is “By Kiyosi ITÔ.”, with the given name in ordinary italic and the surname in italic capitals with a circumflex, matching the 1951 spelling Kiyosi. The first passage is the §4 example on pp. 523–524, with the correction-term formula and the closer that distinguishes “stochastic integral” from “ordinary integral.” “Example.” is italic, including the period. There is no period after bold S* before “The author”; that is kept as printed. The typographic quotation marks have spaces inside the quotes, as printed, and the period sits inside the second pair. The superscript 4 after “equality” is omitted. The second passage is the opening of §1 on p. 519; “Introduction.” is italic, “brownian motion” is italic and lowercase, “i. e.” is spaced and has no comma before it, S* is bold, and there is a space in “§ 2.” The script E is the paper’s expectation symbol (its own footnote: “ℰ denotes the mathematical expectation”). The superscripts 1), 2), and 3) are omitted. The third passage is the left-endpoint definition that begins on p. 519 and display (2.1) on p. 520. The fourth is the formal definition on p. 521; “Definition.” is italic, including the period, the body of the definition is italic, “P-measure” is hyphenated, and this display writes dg without the subscript τ used in the introduction. A separate Japanese article is only cited in this paper’s own footnote 4. Wording was checked against the page images of Kyle’s scan of the 1944 Proceedings pages.",
+      "The five Øksendal passages are from Stochastic Differential Equations: An Introduction with Applications, 5th ed. (Berlin: Springer, 1998), Universitext. The filename of Kyle’s scan says 1985, but the title page reads “Fifth Edition” and the copyright page is © Springer-Verlag Berlin Heidelberg 1998, with CIP “5. ed.” and ISBN 978-3-540-63720-2. This translation, like the 1966 SIAM Stratonovich paper already quoted on this node, writes “Ito” without a circumflex; the spelling is kept as printed. The first passage is the pp. 35–36 comparison that ends with the italic question; “right” is in typographic quotation marks inside that italic sentence, and typographic quotation marks also enclose the last integral in (3.3.3) and the integral (*). The second, on p. 37, keeps the spaced en-dash before “and not the Ito interpretation,” and the typographic quotes around “not looking into the future.” The third, later on that page, notes that Stratonovich integrals are not martingales; “analogue” is the British spelling, and “second order” is not hyphenated. The fourth is Problem 1 on p. 1; “Problem 1.” is bold in the book (including the period), “behaviour” is British, “nonrandom” is one word, and “noise” is in typographic quotes. The fifth is the p. 24 left-end-point versus mid-point choice; “Ito integral” and “Stratonovich integral” are italic, “left end point” and “mid point” are written as separate words, and the clause “only depends on the behaviour of B_s(ω) up to time t_j” is italic. The two sentences between the Protter citation and “We will here present Ito’s choice” are omitted (ellipsis). Wording was checked against the page images of Kyle’s scan of the 1998 fifth edition."
     ],
     "sources": [
       {
@@ -2065,7 +2372,7 @@
     "footnotes": [
       "The first two quotations are from Sorkin’s author-posted Valdivia lecture notes (v1, 1 September 2003), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. In the second sentence the words “gains,” “by counting,” and the “and” before “volume information” are italic in the preprint. The typographic quotation marks around “volume” follow the preprint. The current arXiv PDF carries a typesetter date of 26 November 2024 on the first page; the text quoted is that of v1 (1 September 2003).",
       "The third quotation is from Verlinde’s author-posted preprint (v1, 6 January 2010), used here under the arXiv nonexclusive distribution license 1.0. A short passage is quoted from a work that remains under copyright. It is taken from the abstract; the preceding abstract sentence states that Newton’s law of gravitation arises “naturally and unavoidably in a theory in which space is emergent through a holographic scenario.”",
-      "Ted Jacobson’s derivation of the Einstein equation from δQ = TdS is quoted on the Thermodynamic & Entropic Gravity node. Edward Nelson’s 1966 Physical Review paper on stochastic mechanics and Wojciech Zurek’s work on decoherence and einselection, both named on this kingdom, remain under copyright and are not quoted in this batch. Nelson is taken up, by citation only, on the Nelson & Parisi–Wu node."
+      "Ted Jacobson’s derivation of the Einstein equation from δQ = TdS is quoted on the Thermodynamic & Entropic Gravity node. Edward Nelson’s 1966 Physical Review paper on stochastic mechanics is now quoted on the Nelson & Parisi–Wu node. Wojciech Zurek’s work on decoherence and einselection, named on this kingdom, remains under copyright and is not quoted in this batch."
     ],
     "sources": [
       {
@@ -2171,7 +2478,7 @@
     ],
     "footnotes": [
       "The wording is that of Jacobson’s author-posted preprint (v2, 6 June 1995), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. It states the thermodynamic side of this phylum: gravitational field equations as an equilibrium relation. Jacobson’s abstract, which identifies that relation as an equation of state, is quoted on the Thermodynamic & Entropic Gravity node.",
-      "No legally free, verifiable extract from Edward Nelson or from Giorgio Parisi and Yongshi Wu was included in this batch. Nelson’s “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150 (1966): 1079–1085, remains under copyright, as does Parisi and Wu, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24 (1981): 483–496. The node equation ∂ϕ(x, τ)/∂τ = −δS[ϕ]/δϕ(x, τ) + η(x, τ) is the Langevin equation of Parisi–Wu stochastic quantization in a fictitious time τ. Nelson’s configuration-space diffusion is taken up, by citation only, on the node below. Parisi’s 2021 Nobel lecture does not discuss stochastic quantization (he lists it among topics omitted from the lecture) and is not quoted here."
+      "Edward Nelson’s “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150 (1966): 1079–1085, is now quoted on the Nelson & Parisi–Wu node. No legally free, verifiable extract from Giorgio Parisi or Yongshi Wu was included. Parisi and Wu, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24 (1981): 483–496, remains under copyright, and no author-posted arXiv copy was found. The node equation ∂ϕ(x, τ)/∂τ = −δS[ϕ]/δϕ(x, τ) + η(x, τ) is the Langevin equation of Parisi–Wu stochastic quantization in a fictitious time τ. Parisi’s 2021 Nobel lecture does not discuss stochastic quantization (he lists it among topics omitted from the lecture) and is not quoted here."
     ],
     "sources": [
       {
@@ -2189,10 +2496,72 @@
     ]
   },
   "fw-6b-1": {
-    "quotes": [],
+    "quotes": [
+      {
+        "text": "We shall attempt to show in this paper that the radical departure from classical physics produced by the introduction of quantum mechanics forty years ago was unnecessary. An entirely classical derivation and interpretation of the Schrödinger equation will be given, following a line of thought which is a natural development of reasoning used in statistical mechanics and in the theory of Brownian motion.",
+        "cite": "Edward Nelson, “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150, no. 4 (1966): 1079–1085, at p. 1079."
+      },
+      {
+        "text": "We examine the hypothesis that every particle of mass {{math}} is subject to a Brownian motion with diffusion coefficient {{math}} and no friction. The influence of an external field is expressed by means of Newton’s law {{math}}, as in the Ornstein-Uhlenbeck theory of macroscopic Brownian motion with friction. The hypothesis leads in a natural way to the Schrödinger equation, but the physical interpretation is entirely classical. Particles have continuous trajectories and the wave function is not a complete description of the state. Despite this opposition to quantum mechanics, an examination of the measurement process suggests that, within a limited framework, the two theories are equivalent.",
+        "cite": "Nelson, “Derivation of the Schrödinger Equation from Newtonian Mechanics,” at p. 1079.",
+        "tex": [
+          {
+            "tex": "m",
+            "display": false
+          },
+          {
+            "tex": "\\hbar/2m",
+            "display": false
+          },
+          {
+            "tex": "\\mathbf{F}=m\\mathbf{a}",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "Our basic assumption is that any particle of mass {{math}} constantly undergoes a Brownian motion with diffusion coefficient inversely proportional to {{math}}. We write the diffusion coefficient as {{math}} and later identify {{math}} with Planck’s constant divided by {{math}}. As in the theory of macroscopic Brownian motion, the influence of the external force is expressed by means of Newton’s law {{math}}, where {{math}} is the mean acceleration of the particle. The chief difference is that in the study of macroscopic Brownian motion in a fluid, friction plays an important role. For the electron we must assume that there is no friction in order to preserve Galilean covariance.",
+        "cite": "Nelson, “Derivation of the Schrödinger Equation from Newtonian Mechanics,” at p. 1079.",
+        "tex": [
+          {
+            "tex": "m",
+            "display": false
+          },
+          {
+            "tex": "m",
+            "display": false
+          },
+          {
+            "tex": "\\hbar/2m",
+            "display": false
+          },
+          {
+            "tex": "\\hbar",
+            "display": false
+          },
+          {
+            "tex": "2\\pi",
+            "display": false
+          },
+          {
+            "tex": "\\mathbf{F}=m\\mathbf{a}",
+            "display": false
+          },
+          {
+            "tex": "\\mathbf{a}",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "Our aim has been to show how close it is to classical theories of Brownian motion and Newtonian mechanics, and how the Schrödinger equation might have been discovered from this point of view.\n…\nOnly a very small part of the subject matter of quantum mechanics has been discussed here. Relativity, spin, statistics of identical particles, and systems of infinitely many degrees of freedom have all been ignored. Consequently, no firm conclusions can be drawn. However, it appears that the phenomena which first led to the abandonment of classical physics admit a simple classical interpretation which is only in a limited sense equivalent to quantum mechanics.",
+        "cite": "Nelson, “Derivation of the Schrödinger Equation from Newtonian Mechanics,” at p. 1085."
+      }
+    ],
     "footnotes": [
-      "No legally free, verifiable extract from Edward Nelson, Giorgio Parisi, or Yongshi Wu was included in this batch. Nelson’s foundational paper, “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150 (1966): 1079–1085, remains under copyright, as do his later books Dynamical Theories of Brownian Motion (Princeton University Press, 1967) and Quantum Fluctuations (Princeton University Press, 1985). No author-posted arXiv copy of these works was found. Parisi and Wu, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24 (1981): 483–496, which introduces stochastic quantization, likewise remains under copyright, and no author-posted arXiv copy was found.",
-      "The node equation dXₜ = b(Xₜ, t) dt + √(ℏ/m) dWₜ is the Itô form of Nelson’s conservative Markovian diffusion in configuration space, from which, under his dynamical assumptions, the Schrödinger equation is recovered. The Parisi–Wu Langevin equation in a fictitious time, which is this phylum’s displayed equation, is a related but distinct stochastic-quantization scheme for Euclidean field theory."
+      "Edward Nelson’s “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150 (1966): 1079–1085, is now quoted below. A short passage is quoted from a work that remains under copyright. His later books Dynamical Theories of Brownian Motion (Princeton University Press, 1967) and Quantum Fluctuations (Princeton University Press, 1985) are not quoted. No legally free, verifiable extract from Giorgio Parisi or Yongshi Wu was included. Parisi and Wu, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24 (1981): 483–496, which introduces stochastic quantization, remains under copyright, and no author-posted arXiv copy was found.",
+      "The node equation dXₜ = b(Xₜ, t) dt + √(ℏ/m) dWₜ is the Itô form of Nelson’s conservative Markovian diffusion in configuration space, from which, under his dynamical assumptions, the Schrödinger equation is recovered. The Parisi–Wu Langevin equation in a fictitious time, which is this phylum’s displayed equation, is a related but distinct stochastic-quantization scheme for Euclidean field theory.",
+      "The four Nelson passages are from “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150, no. 4 (1966): 1079–1085, received 21 April 1966 and revised 21 June 1966. The first is the opening of §I on p. 1079; the journal’s drop-cap “WE” is set here as “We.” The second is the full abstract on that page, with diffusion coefficient ħ/2m and Newton’s law F=ma; F and a are bold, as printed, and Ornstein-Uhlenbeck is hyphenated. The third is the “basic assumption” paragraph on p. 1079, ending at the requirement of no friction in order to preserve Galilean covariance. The fourth is from the Discussion on p. 1085: the sentence stating the paper’s aim, then, after an omitted paragraph on Fürth and Comisar (ellipsis), the paper’s closing paragraph, that the phenomena which first led to the abandonment of classical physics admit a simple classical interpretation “only in a limited sense equivalent to quantum mechanics.” Schrödinger is spelled with an umlaut throughout, as printed. Wording was checked against the page images of Kyle’s scan of the 1966 Physical Review printing."
     ],
     "sources": [
       {
