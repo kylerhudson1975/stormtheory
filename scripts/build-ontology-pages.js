@@ -262,12 +262,26 @@ function renderQuoteTex(tex, display) {
   }
 }
 
+function formatInlineQuote(s) {
+  const re = /\{\{em\}\}([\s\S]*?)\{\{\/em\}\}/g;
+  let out = "";
+  let last = 0;
+  let m;
+  const str = String(s ?? "");
+  while ((m = re.exec(str))) {
+    out += esc(str.slice(last, m.index)) + `<em>${esc(m[1])}</em>`;
+    last = re.lastIndex;
+  }
+  out += esc(str.slice(last));
+  return out;
+}
+
 function quoteParas(s) {
   return String(s)
     .split(/\n+/)
     .map((t) => t.trim())
     .filter(Boolean)
-    .map((t) => `<p>${esc(t)}</p>`)
+    .map((t) => `<p>${formatInlineQuote(t)}</p>`)
     .join("");
 }
 
@@ -303,7 +317,7 @@ function quoteBodyHtml(q) {
           if (segs.length === 1 && !para.trim()) continue;
           let inner = "";
           for (let i = 0; i < segs.length; i++) {
-            inner += esc(segs[i]);
+            inner += formatInlineQuote(segs[i]);
             if (i < segs.length - 1 && mathIndex < maths.length) {
               const m = maths[mathIndex++];
               if (m.display) {
@@ -321,7 +335,7 @@ function quoteBodyHtml(q) {
       }
     }
   }
-  return quoteParas(raw) || `<p>${esc(raw)}</p>`;
+  return quoteParas(raw) || `<p>${formatInlineQuote(raw)}</p>`;
 }
 
 function extrasHtml(extra) {

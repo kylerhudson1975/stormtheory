@@ -213,7 +213,7 @@
     ],
     "footnotes": [
       "The original French is chapter IV, “Le Hasard,” of Science et méthode (1908). The wording above is taken from Francis Maitland’s 1914 English translation, p. 68 of the Nelson edition. Poincaré’s point, which this phylum’s premise restates, is that the governing laws may be strictly deterministic and still yield extreme sensitivity to initial conditions.",
-      "Edward Lorenz’s 1963 paper on deterministic nonperiodic flow is quoted on the Lorenz Systems & Strange Attractors node. Mitchell Feigenbaum’s later period-doubling work is also central to this lineage, but is not quoted here."
+      "Edward Lorenz’s 1963 paper on deterministic nonperiodic flow is quoted on the Lorenz Systems & Strange Attractors node. Mitchell Feigenbaum’s later period-doubling work is quoted on the Universality & Period-Doubling Routes to Chaos node."
     ],
     "sources": [
       {
@@ -257,7 +257,7 @@
     ],
     "footnotes": [
       "The original French appeared in Science et méthode (Paris: Flammarion, 1908), chapter IV, “Le Hasard.” The wording and the comma after the second “But” follow the 1914 Maitland/Nelson English edition, p. 68. The immediately following meteorology example is quoted on the Phylum 1b page.",
-      "Edward Lorenz’s 1963 conclusion on the impossibility of precise very-long-range forecasting is quoted on the Lorenz Systems & Strange Attractors node. Mitchell Feigenbaum (1978) is also named among this node’s figures, but is not quoted here."
+      "Edward Lorenz’s 1963 conclusion on the impossibility of precise very-long-range forecasting is quoted on the Lorenz Systems & Strange Attractors node. Mitchell Feigenbaum’s 1978 statement of the universal period-doubling constant is quoted on the Universality & Period-Doubling Routes to Chaos node."
     ],
     "sources": [
       {
@@ -1277,7 +1277,7 @@
     ],
     "footnotes": [
       "The wording is that of the 1914 Maitland translation, now in the U.S. public domain. The sentence falls at the turn of pp. 67–68 and immediately precedes the longer passage on approximate initial data already quoted on the Poincaré / sensitive-dependence node of Kingdom 1. It is the same doctrine this phylum records: a fully deterministic law can still yield apparently chancy, unpredictable behaviour because trajectories diverge from arbitrarily small differences in the initial conditions (the node’s δx(t) ≈ δx(0) e^(λt) for λ > 0).",
-      "Edward Lorenz’s 1963 conclusion on the impossibility of precise very-long-range forecasting is quoted on the Lorenz Systems & Strange Attractors node. Mitchell Feigenbaum’s period-doubling papers remain under copyright and are not quoted; they are cited on the node below. Stephen Smale, also named here, is likewise not quoted in this batch."
+      "Edward Lorenz’s 1963 conclusion on the impossibility of precise very-long-range forecasting is quoted on the Lorenz Systems & Strange Attractors node. Mitchell Feigenbaum’s 1978 statement of the universal period-doubling constant is quoted on the Universality & Period-Doubling Routes to Chaos node. Stephen Smale, also named here, is likewise not quoted in this batch."
     ],
     "sources": [
       {
@@ -1295,11 +1295,25 @@
       {
         "text": "When our results concerning the instability of nonperiodic flow are applied to the atmosphere, which is ostensibly nonperiodic, they indicate that prediction of the sufficiently distant future is impossible by any method, unless the present conditions are known exactly. In view of the inevitable inaccuracy and incompleteness of weather observations, precise very-long-range forecasting would seem to be non-existent.",
         "cite": "Edward N. Lorenz, “Deterministic Nonperiodic Flow,” Journal of the Atmospheric Sciences 20, no. 2 (March 1963): 130–141, at p. 141."
+      },
+      {
+        "text": "When {{math}} is increased various new phenomena occur; (a) the fluid motion may remain steady but change its symmetry pattern; (b) the fluid motion may become periodic in time; (c) for sufficiently large {{math}}, the fluid motion becomes very complicated, irregular and chaotic, we have {{em}}turbulence{{/em}}. … We shall see however that a dissipative system like a viscous fluid will not in general have quasi-periodic motions. The idea of Landau and Lifschitz must therefore be modified.",
+        "tex": [
+          {
+            "tex": "\\mu",
+            "display": false
+          },
+          {
+            "tex": "\\mu",
+            "display": false
+          }
+        ],
+        "cite": "David Ruelle and Floris Takens, “On the Nature of Turbulence,” Communications in Mathematical Physics 20 (1971): 167–192, at pp. 167–168."
       }
     ],
     "footnotes": [
-      "The quotation is from p. 141 of Lorenz, “Deterministic Nonperiodic Flow,” Journal of the Atmospheric Sciences 20, no. 2 (March 1963): 130–141, in the journal’s wording (nonperiodic without a hyphen; very-long-range and non-existent hyphenated). Wording was checked against the page images of the Journal of the Atmospheric Sciences printing (printed page 141). A short passage is quoted from a work that remains under copyright. The three-variable system written on this node, ẋ = σ(y − x), ẏ = x(ρ − z) − y, ż = xy − βz, is the convection model Lorenz introduced in that paper, whose bounded aperiodic trajectories on a fractal attractor are the standard illustration of the butterfly effect.",
-      "David Ruelle and Floris Takens, also named on this node, are not quoted in this batch; “On the Nature of Turbulence,” Communications in Mathematical Physics 20 (1971): 167–192, remains under copyright. The deterministic sensitive dependence that this framework exemplifies is quoted, from Poincaré, on the parent Deterministic Chaos node."
+      "The first quotation is from p. 141 of Lorenz, “Deterministic Nonperiodic Flow,” Journal of the Atmospheric Sciences 20, no. 2 (March 1963): 130–141, in the journal’s wording (nonperiodic without a hyphen; very-long-range and non-existent hyphenated). Wording was checked against the page images of the Journal of the Atmospheric Sciences printing (printed page 141). A short passage is quoted from a work that remains under copyright. The three-variable system written on this node, ẋ = σ(y − x), ẏ = x(ρ − z) − y, ż = xy − βz, is the convection model Lorenz introduced in that paper, whose bounded aperiodic trajectories on a fractal attractor are the standard illustration of the butterfly effect.",
+      "The second quotation is from the opening of Ruelle and Takens, “On the Nature of Turbulence,” Communications in Mathematical Physics 20 (1971): 167–192, at pp. 167–168. Wording was checked against the page images of that printing (printed pages 167–168). An ellipsis marks the omission of an intervening paragraph, on p. 167, between the sentence that ends “we have turbulence” and the two sentences that begin at the top of p. 168. In the paper, μ is italic, and “turbulence” is italic in “we have turbulence.”; “Lifschitz” is the paper’s spelling; no commas surround “however.” μ is the paper’s external-action parameter. A short passage is quoted from a work that remains under copyright. The deterministic sensitive dependence that this framework exemplifies is quoted, from Poincaré, on the parent Deterministic Chaos node."
     ],
     "sources": [
       {
@@ -1313,10 +1327,49 @@
     ]
   },
   "fw-5c-2": {
-    "quotes": [],
+    "quotes": [
+      {
+        "text": "A large class of recursion relations {{math}} exhibiting infinite bifurcation is shown to possess a rich quantitative structure essentially independent of the recursion function. … For the class of {{math}}'s considered, there exists a {{math}} such that a {{math}}-point stable limit cycle including {{math}} exists; {{math}} ({{math}} for {{math}}).",
+        "tex": [
+          {
+            "tex": "x_{n+1} = \\lambda f(x_n)",
+            "display": false
+          },
+          {
+            "tex": "f",
+            "display": false
+          },
+          {
+            "tex": "\\lambda_n",
+            "display": false
+          },
+          {
+            "tex": "2^{n}",
+            "display": false
+          },
+          {
+            "tex": "\\bar{x}",
+            "display": false
+          },
+          {
+            "tex": "\\lambda_\\infty - \\lambda_n \\sim \\delta^{-n}",
+            "display": false
+          },
+          {
+            "tex": "\\delta = 4.669201609103\\ldots",
+            "display": false
+          },
+          {
+            "tex": "z = 2",
+            "display": false
+          }
+        ],
+        "cite": "Mitchell J. Feigenbaum, “Quantitative Universality for a Class of Nonlinear Transformations,” Journal of Statistical Physics 19, no. 1 (July 1978): 25–52, at p. 25 (abstract)."
+      }
+    ],
     "footnotes": [
-      "No legally free, verifiable extract from Mitchell Feigenbaum or Robert May was included in this batch. Feigenbaum’s papers on the universal period-doubling constant — including “Quantitative Universality for a Class of Nonlinear Transformations,” Journal of Statistical Physics 19 (1978): 25–52, and “The Universal Metric Properties of Nonlinear Transformations,” Journal of Statistical Physics 21 (1979): 669–706 — remain under copyright, as does Robert M. May, “Simple Mathematical Models with Very Complicated Dynamics,” Nature 261 (1976): 459–467.",
-      "The node equation δ ≈ 4.669… is Feigenbaum’s universal constant for the successive ratios of the parameter intervals at which period doublings accumulate, independent of the particular unimodal map (logistic and others). Poincaré’s account of small causes and large effects, quoted on the parent Deterministic Chaos node, is the older deterministic background for this route to chaos."
+      "The quotation is from the abstract of Feigenbaum, “Quantitative Universality for a Class of Nonlinear Transformations,” Journal of Statistical Physics 19, no. 1 (July 1978): 25–52, at p. 25. Only the opening sentence and the sentence that states the universal constant δ are quoted, not the full abstract; an ellipsis marks the omitted intervening sentences. Wording was checked against the page images of the Journal of Statistical Physics printing (printed page 25). A short passage is quoted from a work that remains under copyright. The node equation δ ≈ 4.669… is that constant, for the successive ratios of the parameter intervals at which period doublings accumulate.",
+      "Robert M. May, also named on this node, is not quoted in this batch; “Simple mathematical models with very complicated dynamics,” Nature 261 (10 June 1976): 459–467, remains under copyright. Poincaré’s account of small causes and large effects, quoted on the parent Deterministic Chaos node, is the older deterministic background for this route to chaos."
     ],
     "sources": [
       {
