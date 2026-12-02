@@ -1650,7 +1650,7 @@
     ],
     "footnotes": [
       "The wording is that of the 1908 French original, as transcribed on Wikisource from the Comptes rendus. A close English reading aid, provided only as a reading aid and not as a quoted translation: “In reality, this value is only an average, and because of the irregularity of the impacts of the surrounding molecules, the action of the fluid on the particle oscillates about the preceding value, so that the equation of motion is, in the direction x: [his Eq. (3)]. Concerning the complementary force X, we know that it is indifferently positive and negative, and that its magnitude is such that it maintains the agitation of the particle, which, without it, the viscous resistance would eventually bring to a stop.” Eq. (3) is the Langevin equation: inertial term, Stokes drag, and a fluctuating complementary force X.",
-      "This is the physical ancestor of the stochastic calculus named on this phylum: a trajectory driven by irregular molecular shocks, later formalized as white noise and the Wiener increment dWₜ. Norbert Wiener’s 1923 paper “Differential-Space” (Journal of Mathematics and Physics 2: 131–174) is in the U.S. public domain, but a copy was not obtained from a listed archive this pass and is not quoted. Kiyosi Itô and Ruslan Stratonovich are taken up, by citation only, on the Itô & Stratonovich node."
+      "This is the physical ancestor of the stochastic calculus named on this phylum: a trajectory driven by irregular molecular shocks, later formalized as white noise and the Wiener increment dWₜ. Norbert Wiener’s 1923 paper “Differential-Space” (Journal of Mathematics and Physics 2: 131–174) is in the U.S. public domain, but a copy was not obtained from a listed archive this pass and is not quoted. Kiyosi Itô’s 1951 memoir and Ruslan Stratonovich’s 1966 paper are now quoted on the Itô & Stratonovich node."
     ],
     "sources": [
       {
@@ -1668,11 +1668,72 @@
       {
         "text": "Using the results of the above paper, we shall here construct the solution of the above stochastic differential equation in such a way that we may be able to discuss the regularity of the solution. For this purpose we transform the stochastic differential equation into a stochastic integral equation.",
         "cite": "Kiyosi Itô, “On Stochastic Differential Equations,” Memoirs of the American Mathematical Society, no. 4 (1951), pp. 1–51, at p. 2."
+      },
+      {
+        "text": "In this article we propose another method of representing stochastic integral and differential equations and stochastic integrals. To a significant extent this method is equivalent to Ito’s method, but it has a number of advantages in computational techniques. Using this new representation we can work with stochastic integrals in the same way as with the ordinary integrals of smooth functions, for example, we can integrate by parts, etc. In stochastic equations, integral or differential, we can make a change of variables by the usual rules which are suitable in the case of differentiable functions.",
+        "cite": "R. L. Stratonovich, “A New Representation for Stochastic Integrals and Equations,” SIAM Journal on Control 4, no. 2 (1966): 362–371, at p. 362."
+      },
+      {
+        "text": "In order to avoid any misunderstanding he takes this opportunity to state explicitly that in articles [3], [4] he used stochastic integrals in the new sense and not in the sense of Ito.\nWe must remark that in some relations the Ito integral has its own advantages over the new integral, since the former is a martingale and has a mathematical expectation which can be written more concisely.",
+        "cite": "R. L. Stratonovich, “A New Representation for Stochastic Integrals and Equations,” SIAM Journal on Control 4, no. 2 (1966): 362–371, at p. 362."
+      },
+      {
+        "text": "DEFINITION. The stochastic integral {{math}} is defined as the limit-in-the-mean\n{{math}}\n… The symmetrized method of defining the integral, mentioned above, differs from the method proposed by Ito. In conformity with the assigned form of the dependency of the function {{math}} on {{math}} and on case ({{math}}) we have\n{{math}}\nwhere the asterisk denotes the integral in the sense of Ito.",
+        "cite": "Stratonovich, “A New Representation for Stochastic Integrals and Equations,” SIAM Journal on Control 4, no. 2 (1966): 362–371, at p. 363.",
+        "tex": [
+          {
+            "tex": "\\int_{a}^{b} \\mathit{\\Phi}(x(t), t)\\, dx(t)",
+            "display": false
+          },
+          {
+            "tex": "\\int_{a}^{b} \\mathit{\\Phi}(x(t), t)\\, dx(t)=\\operatorname*{l.i.m.}_{\\Delta\\to 0}\\sum_{j=1}^{N-1}\\mathit{\\Phi}\\Biggl(\\frac{x(t_{j})+x(t_{j+1})}{2}, t_{j}\\Biggr)\\bigl[x(t_{j+1})-x(t_{j})\\bigr].\\tag{3}",
+            "display": true
+          },
+          {
+            "tex": "\\mathit{\\Phi}",
+            "display": false
+          },
+          {
+            "tex": "t",
+            "display": false
+          },
+          {
+            "tex": "\\omega",
+            "display": false
+          },
+          {
+            "tex": "\\int_{T}^{*}\\mathit{\\Phi}(x(t), t)\\, dx(t)=\\operatorname*{l.i.m.}_{\\Delta\\to 0}\\sum_{j=1}^{N-1}\\mathit{\\Phi}(x(t_{j}), t_{j})\\bigl[x(t_{j+1})-x(t_{j})\\bigr],\\tag{4}",
+            "display": true
+          }
+        ]
+      },
+      {
+        "text": "{{em}}Example.{{/em}} Let us consider the example cited in [2, p. 392]. Let {{math}} be a brownian motion process with diffusion parameter {{math}}. Then, instead of the formula\n{{math}}\nwe shall have for integral (3) the simpler formula\n{{math}}\nIt can be obtained by a direct integration by parts as for ordinary integrals.",
+        "cite": "Stratonovich, “A New Representation for Stochastic Integrals and Equations,” SIAM Journal on Control 4, no. 2 (1966): 362–371, at p. 365.",
+        "tex": [
+          {
+            "tex": "x(t)",
+            "display": false
+          },
+          {
+            "tex": "b(x, t)=1",
+            "display": false
+          },
+          {
+            "tex": "\\int_{a}^{b^{*}}[x(t)-x(a)]\\,dx(t)=\\frac{1}{2}[x(b)-x(a)]^{2}-\\frac{1}{2}(b-a),",
+            "display": true
+          },
+          {
+            "tex": "\\int_{a}^{b}[x(t)-x(a)]\\,dx(t)=\\frac{1}{2}[x(b)-x(a)]^{2}.",
+            "display": true
+          }
+        ]
       }
     ],
     "footnotes": [
-      "The quotation is from p. 2 of Kiyosi Itô, “On Stochastic Differential Equations,” Memoirs of the American Mathematical Society, no. 4 (1951), pp. 1–51, in the wording of the 1951 typewritten memoir (the author’s name appears there as KIYOSI ITO). Wording was checked against the page images of that printing (printed page 2). A short passage is quoted from a work that remains under copyright. Itô’s 1944 Japanese paper, named on this node, was not reached in a verifiable copy; no extract from Ruslan Stratonovich or from Bernt Øksendal is included.",
-      "The Itô integral and the Stratonovich integral are two ways of giving a precise meaning to the pathwise integral ∫ σ dW that formalizes Langevin’s fluctuating force. Langevin’s 1908 account of that force is quoted on the parent Stochastic Calculus node. The node equation Xₜ = X₀ + ∫ μ ds + ∫ σ dWₛ is the integral form of an Itô (or Stratonovich) stochastic differential equation."
+      "The quotation is from p. 2 of Kiyosi Itô, “On Stochastic Differential Equations,” Memoirs of the American Mathematical Society, no. 4 (1951), pp. 1–51, in the wording of the 1951 typewritten memoir (the author’s name appears there as KIYOSI ITO). Wording was checked against the page images of that printing (printed page 2). A short passage is quoted from a work that remains under copyright. Itô’s 1944 Japanese paper, named on this node, was not reached in a verifiable copy. Ruslan Stratonovich is now quoted below, from “A New Representation for Stochastic Integrals and Equations,” SIAM Journal on Control 4, no. 2 (1966): 362–371. No extract from Bernt Øksendal is included.",
+      "The Itô integral and the Stratonovich integral are two ways of giving a precise meaning to the pathwise integral ∫ σ dW that formalizes Langevin’s fluctuating force. Langevin’s 1908 account of that force is quoted on the parent Stochastic Calculus node. The node equation Xₜ = X₀ + ∫ μ ds + ∫ σ dWₛ is the integral form of an Itô (or Stratonovich) stochastic differential equation.",
+      "The four Stratonovich passages are from the 1966 SIAM English translation, by N. H. Choksy, of a paper originally published in Vestnik Moskov. Univ. Ser. I Mat. Meh. 1 (1964): 3–12, and submitted on 15 January 1963. This translation writes “Ito” without a circumflex, unlike the 1951 memoir already quoted on this node; the spelling is kept as printed. The first passage is the p. 362 paragraph that proposes the new representation. The second, later on that page, states that earlier articles used the new sense of the integral and notes that the Ito integral is a martingale. The third is the p. 363 definition of the symmetrized integral, together with the contrast (4) that marks the Ito integral with an asterisk; “DEFINITION” is in small capitals, “limit-in-the-mean” is hyphenated, and l.i.m. is the paper’s abbreviation in the displays. The two sentences after display (3), about an equivalent midpoint in t and the existence of the limit, are omitted (ellipsis). The fourth passage is the brownian-motion example on p. 365; “Example.” is italic, and “brownian” is lowercase as printed. Wording was checked against the page images of Kyle’s scan of the 1966 SIAM Journal on Control printing."
     ],
     "sources": [
       {
