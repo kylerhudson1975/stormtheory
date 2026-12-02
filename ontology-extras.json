@@ -503,12 +503,25 @@
       {
         "text": "The question is only whether from now on we shall have to refrain from tying description to a clear hypothesis about the real nature of the world. There are many who wish to pronounce such abdication even today. But I believe that this means making things a little too easy for oneself.",
         "cite": "Erwin Schrödinger, “The fundamental idea of wave mechanics,” Nobel Lecture, 12 December 1933, in Nobel Lectures, Physics 1933, p. 316."
+      },
+      {
+        "text": "Thus with each succeeding observation (or interaction), the observer state “branches” into a number of different states. Each branch represents a different outcome of the measurement and the corresponding eigenstate for the object-system state. All branches exist simultaneously in the superposition after any given sequence of observations.",
+        "cite": "Hugh Everett III, “‘Relative State’ Formulation of Quantum Mechanics,” in The Many-Worlds Interpretation of Quantum Mechanics, ed. Bryce S. DeWitt and Neill Graham (Princeton: Princeton University Press, 1973), p. 146. First published in Reviews of Modern Physics 29 (July 1957): 454–462 (the paper occupies pp. 141–149 of this volume)."
+      },
+      {
+        "text": "Thus we are faced with a fundamental relativity of states, which is implied by the formalism of composite systems. It is meaningless to ask the absolute state of a subsystem—one can only ask the state relative to a given state of the remainder of the subsystem.",
+        "cite": "Everett, “‘Relative State’ Formulation of Quantum Mechanics,” in DeWitt and Graham, eds., The Many-Worlds Interpretation of Quantum Mechanics (1973), p. 143."
+      },
+      {
+        "text": "We are thus led to our present theory which results from the complete abandonment of Process 1 as a basic process. Nevertheless, within the context of this theory, which is objectively deterministic, it develops that the probabilistic aspects of Process 1 reappear at the subjective level, as relative phenomena to observers.",
+        "cite": "Hugh Everett III, “The Theory of the Universal Wave Function,” in The Many-Worlds Interpretation of Quantum Mechanics, ed. Bryce S. DeWitt and Neill Graham (Princeton: Princeton University Press, 1973), p. 117."
       }
     ],
     "footnotes": [
       "Page numbers follow the official Nobel Foundation reprint of the 12 December 1933 lecture (the lecture opens on p. 305 of that volume). A short passage is quoted; the lecture remains under copyright, and the full text is offered free by the Nobel Foundation.",
       "Schrödinger is arguing, at the close of the lecture, against giving up a hypothesis about the real nature of the world in favour of a purely observational description. That refusal to treat the wavefunction as a mere instrument is the common starting-point of the deterministic formulations gathered in this kingdom.",
-      "Hugh Everett III, David Bohm and Gerard ’t Hooft, named among the kingdom’s figures, are treated on the nodes below. Everett’s 1957 paper and theses remain under copyright and are not quoted; Bohm’s 1952 Physical Review papers likewise remain under copyright."
+      "Hugh Everett III, David Bohm and Gerard ’t Hooft, named among the kingdom’s figures, are treated on the nodes below. Three short passages from Everett, as reprinted in The Many-Worlds Interpretation of Quantum Mechanics, ed. DeWitt and Graham (Princeton, 1973), are now quoted below, from pp. 146, 143 and 117. Bohm’s 1952 Physical Review papers remain under copyright and are not quoted.",
+      "The first two passages are from Everett’s 1957 Reviews of Modern Physics paper as reprinted in this volume (pp. 141–149): the branching description is on p. 146, and the relativity-of-states definition is on p. 143 (the closing sentences of the italic “Summarizing” paragraph in §4). The third passage is from the longer “The Theory of the Universal Wave Function,” p. 117 (Chapter VI, “Discussion”). Wording was checked against the page images in Kyle’s PDF, a February 2024 Acrobat ClearScan of the 1973 Princeton edition (hardcover ISBN 0-691-08126-3; the copyright page in this file reads 0-691-88131-X for the paperback, while standard bibliographies list 0-691-08131-X). Printed page numbers appear in the running heads (printed page = PDF page − 7). In the p. 146 extract, state and superposition are in italics, “branches” is in quotation marks, and corresponding is in italics. The p. 143 definition is italic in the book; it reads “remainder of the subsystem” (not “system”), and that wording is quoted as printed. A short passage is quoted from a work that remains under copyright."
     ],
     "sources": [
       {
@@ -526,12 +539,25 @@
       {
         "text": "I defend the extremist position that the fundamental ontology of the world consists of a vector in Hilbert space evolving according to the Schrödinger equation. The laws of physics are determined solely by the energy eigenspectrum of the Hamiltonian. The structure of our observed world, including space and fields living within it, should arise as a higher-level emergent description.",
         "cite": "Sean M. Carroll, “Reality as a Vector in Hilbert Space,” arXiv:2103.09780v1, 17 March 2021, abstract."
+      },
+      {
+        "text": "Thus with each succeeding observation (or interaction), the observer state “branches” into a number of different states. Each branch represents a different outcome of the measurement and the corresponding eigenstate for the object-system state. All branches exist simultaneously in the superposition after any given sequence of observations.",
+        "cite": "Hugh Everett III, “‘Relative State’ Formulation of Quantum Mechanics,” in The Many-Worlds Interpretation of Quantum Mechanics, ed. Bryce S. DeWitt and Neill Graham (Princeton: Princeton University Press, 1973), p. 146. First published in Reviews of Modern Physics 29 (July 1957): 454–462 (the paper occupies pp. 141–149 of this volume)."
+      },
+      {
+        "text": "Thus we are faced with a fundamental relativity of states, which is implied by the formalism of composite systems. It is meaningless to ask the absolute state of a subsystem—one can only ask the state relative to a given state of the remainder of the subsystem.",
+        "cite": "Everett, “‘Relative State’ Formulation of Quantum Mechanics,” in DeWitt and Graham, eds., The Many-Worlds Interpretation of Quantum Mechanics (1973), p. 143."
+      },
+      {
+        "text": "We are thus led to our present theory which results from the complete abandonment of Process 1 as a basic process. Nevertheless, within the context of this theory, which is objectively deterministic, it develops that the probabilistic aspects of Process 1 reappear at the subjective level, as relative phenomena to observers.",
+        "cite": "Hugh Everett III, “The Theory of the Universal Wave Function,” in The Many-Worlds Interpretation of Quantum Mechanics, ed. Bryce S. DeWitt and Neill Graham (Princeton: Princeton University Press, 1973), p. 117."
       }
     ],
     "footnotes": [
       "The wording is that of the author-posted arXiv preprint (v1, 17 March 2021). A short passage is quoted from a work that remains under copyright; it is used here under the preprint’s arXiv.org non-exclusive distribution license.",
-      "Hugh Everett III’s 1957 Reviews of Modern Physics paper and his short and long theses remain under copyright (the Calisphere deposits are marked copyrighted, with permissions directed to Jeffrey A. Barrett). They are not quoted. Bryce DeWitt, David Deutsch and David Wallace, also named on this node, are not quoted in this batch for the same reason.",
-      "Carroll’s sentence is a contemporary statement of the pure-unitary position listed here: the universal state vector, evolving by the Schrödinger equation alone, is taken as a complete ontology, and apparent randomness is to be recovered as a higher-level, emergent feature."
+      "Three short passages from Hugh Everett III, as reprinted in The Many-Worlds Interpretation of Quantum Mechanics, ed. DeWitt and Graham (Princeton, 1973), are now quoted below: the branching / relative-outcome description and the relativity-of-states definition from the 1957 Reviews of Modern Physics paper (pp. 146 and 143 of this volume), and an optional line from the longer “The Theory of the Universal Wave Function,” p. 117. Bryce DeWitt, David Deutsch and David Wallace, also named on this node, are not quoted in this batch.",
+      "Carroll’s sentence is a contemporary statement of the pure-unitary position listed here: the universal state vector, evolving by the Schrödinger equation alone, is taken as a complete ontology, and apparent randomness is to be recovered as a higher-level, emergent feature.",
+      "The first two passages are from Everett’s 1957 Reviews of Modern Physics paper as reprinted in this volume (pp. 141–149): the branching description is on p. 146, and the relativity-of-states definition is on p. 143 (the closing sentences of the italic “Summarizing” paragraph in §4). The third passage is from the longer “The Theory of the Universal Wave Function,” p. 117 (Chapter VI, “Discussion”). Wording was checked against the page images in Kyle’s PDF, a February 2024 Acrobat ClearScan of the 1973 Princeton edition (hardcover ISBN 0-691-08126-3; the copyright page in this file reads 0-691-88131-X for the paperback, while standard bibliographies list 0-691-08131-X). Printed page numbers appear in the running heads (printed page = PDF page − 7). In the p. 146 extract, state and superposition are in italics, “branches” is in quotation marks, and corresponding is in italics. The p. 143 definition is italic in the book; it reads “remainder of the subsystem” (not “system”), and that wording is quoted as printed. A short passage is quoted from a work that remains under copyright."
     ],
     "sources": [
       {
@@ -553,12 +579,25 @@
       {
         "text": "For Everettians, it gives us the complete theory; a unitarily-evolving quantum state describes the entire ontology at a fundamental level. Other approaches require additional dynamical rules, physical structures, or some combination thereof.",
         "cite": "Sean M. Carroll, “Reality as a Vector in Hilbert Space,” arXiv:2103.09780v1, 17 March 2021, p. 3."
+      },
+      {
+        "text": "Thus with each succeeding observation (or interaction), the observer state “branches” into a number of different states. Each branch represents a different outcome of the measurement and the corresponding eigenstate for the object-system state. All branches exist simultaneously in the superposition after any given sequence of observations.",
+        "cite": "Hugh Everett III, “‘Relative State’ Formulation of Quantum Mechanics,” in The Many-Worlds Interpretation of Quantum Mechanics, ed. Bryce S. DeWitt and Neill Graham (Princeton: Princeton University Press, 1973), p. 146. First published in Reviews of Modern Physics 29 (July 1957): 454–462 (the paper occupies pp. 141–149 of this volume)."
+      },
+      {
+        "text": "Thus we are faced with a fundamental relativity of states, which is implied by the formalism of composite systems. It is meaningless to ask the absolute state of a subsystem—one can only ask the state relative to a given state of the remainder of the subsystem.",
+        "cite": "Everett, “‘Relative State’ Formulation of Quantum Mechanics,” in DeWitt and Graham, eds., The Many-Worlds Interpretation of Quantum Mechanics (1973), p. 143."
+      },
+      {
+        "text": "We are thus led to our present theory which results from the complete abandonment of Process 1 as a basic process. Nevertheless, within the context of this theory, which is objectively deterministic, it develops that the probabilistic aspects of Process 1 reappear at the subjective level, as relative phenomena to observers.",
+        "cite": "Hugh Everett III, “The Theory of the Universal Wave Function,” in The Many-Worlds Interpretation of Quantum Mechanics, ed. Bryce S. DeWitt and Neill Graham (Princeton: Princeton University Press, 1973), p. 117."
       }
     ],
     "footnotes": [
       "Page 3 is that of the author-posted arXiv PDF (v1, 17 March 2021). A short passage is quoted from a work that remains under copyright; it is used here under the preprint’s arXiv.org non-exclusive distribution license. The sentence follows Carroll’s display of the Schrödinger equation and contrasts the Everettian reading with approaches that add a collapse rule or further beables.",
-      "Everett’s own 1957 paper and theses remain under copyright and are not quoted (see the footnote on the Pure Unitary Wavefunction Realism node). DeWitt and Wallace, also named on this node, are likewise not quoted in this batch.",
-      "The branching structure written in this node’s equation — decoherence splitting a system-plus-environment state into non-interfering records — is the standard later account of how distinct worlds appear; it is not claimed as a quotation from Everett himself."
+      "Three short passages from Hugh Everett III, as reprinted in The Many-Worlds Interpretation of Quantum Mechanics, ed. DeWitt and Graham (Princeton, 1973), are now quoted below: the branching / relative-outcome description from p. 146 of the 1957 paper, the relativity-of-states definition from p. 143, and an optional line from “The Theory of the Universal Wave Function,” p. 117. DeWitt and Wallace, also named on this node, are not quoted in this batch.",
+      "The branching structure written in this node’s equation — decoherence splitting a system-plus-environment state into non-interfering records — is the standard later account of how distinct worlds appear; it is not claimed as a quotation from Everett himself.",
+      "The first two passages are from Everett’s 1957 Reviews of Modern Physics paper as reprinted in this volume (pp. 141–149): the branching description is on p. 146, and the relativity-of-states definition is on p. 143 (the closing sentences of the italic “Summarizing” paragraph in §4). The third passage is from the longer “The Theory of the Universal Wave Function,” p. 117 (Chapter VI, “Discussion”). Wording was checked against the page images in Kyle’s PDF, a February 2024 Acrobat ClearScan of the 1973 Princeton edition (hardcover ISBN 0-691-08126-3; the copyright page in this file reads 0-691-88131-X for the paperback, while standard bibliographies list 0-691-08131-X). Printed page numbers appear in the running heads (printed page = PDF page − 7). In the p. 146 extract, state and superposition are in italics, “branches” is in quotation marks, and corresponding is in italics. The p. 143 definition is italic in the book; it reads “remainder of the subsystem” (not “system”), and that wording is quoted as printed. A short passage is quoted from a work that remains under copyright."
     ],
     "sources": [
       {
