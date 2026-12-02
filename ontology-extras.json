@@ -358,7 +358,7 @@
     ],
     "footnotes": [
       "Minkowski’s Cologne address was first published in 1909 (Physikalische Zeitschrift 10, and Jahresbericht der Deutschen Mathematiker-Vereinigung 18). The wording above is that of the 1923 Perrett and Jeffery translation, which opens the paper at p. 73 of The Principle of Relativity. An earlier English version by Meghnad Saha appears in the 1920 Calcutta collection of the same title; its opening is close in sense but not identical in wording, and is not the text quoted here.",
-      "This kingdom’s premise—that past, present, and future events coexist in a four-dimensional causal structure—is the physical reading of Minkowski’s “union” of space and time. A complementary passage on world-lines, from later in the same address, is quoted on the Minkowski Spacetime node. Roger Penrose and Roy Kerr, named among the kingdom’s figures, are not quoted in this batch; their principal papers remain under copyright."
+      "This kingdom’s premise—that past, present, and future events coexist in a four-dimensional causal structure—is the physical reading of Minkowski’s “union” of space and time. A complementary passage on world-lines, from later in the same address, is quoted on the Minkowski Spacetime node. Roy Kerr, named among the kingdom’s figures, is not quoted in this batch; his principal paper remains under copyright. A short passage from Roger Penrose, Shadows of the Mind (1994), p. 339, is quoted on the Penrose–Diósi Gravitational Objective Reduction node."
     ],
     "sources": [
       {
@@ -871,7 +871,7 @@
     ],
     "footnotes": [
       "The wording is that of the author-posted arXiv preprint (v2, 8 April 2003), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. Ghirardi is a co-author of the original GRW model; Bassi was his student and later collaborator. The typographic en-dash in “macro–objectification” and the spelling “wavepacket” follow the preprint.",
-      "The stochastic differential equation written on this node is the continuous (CSL-type) form of that modified dynamics, with a Wiener increment dWₜ. The discrete GRW hitting process and the gravitational Penrose–Diósi proposal are taken up on the nodes below. The original GRW paper (Physical Review D 34, 470 (1986)) remains under copyright and is not quoted; nor are Penrose’s 1996 lecture-paper on gravitational state reduction or Diósi’s 1989 Physics Letters A paper."
+      "The stochastic differential equation written on this node is the continuous (CSL-type) form of that modified dynamics, with a Wiener increment dWₜ. The discrete GRW hitting process and the gravitational Penrose–Diósi proposal are taken up on the nodes below. The original GRW paper (Physical Review D 34, 470 (1986)) remains under copyright and is not quoted; nor is Diósi’s 1989 Physics Letters A paper. A short passage from Roger Penrose, Shadows of the Mind (1994), p. 339, is quoted on the Penrose–Diósi Gravitational Objective Reduction node."
     ],
     "sources": [
       {
@@ -922,13 +922,17 @@
   "fw-4b-2": {
     "quotes": [
       {
+        "text": "Instead, we regard superposed widely differing states as unstable—rather like an unstable uranium nucleus, for example—and we ask that there be a rate of state-vector reduction determined by such a difference measure. The greater the difference, the faster would be the rate at which reduction takes place. In fact, the expression for the reduction time is simply ħ/E, where E is the gravitational separation energy referred to above, with no other absolute constant appearing other than ħ.",
+        "cite": "Roger Penrose, Shadows of the Mind: A Search for the Missing Science of Consciousness (Oxford: Oxford University Press, 1994), p. 339 (§6.12; the third sentence is the footnote on that page)."
+      },
+      {
         "text": "Roger Penrose and the author share the proposal that the spatial superposition |x₁⟩ + |x₂⟩ of a massive object collapses into its localized components |x₁⟩ or |x₂⟩ with the characteristic time ħ/E_Δ where E_Δ is the gravitational self-energy excess of the superposition versus the localized states.",
         "cite": "Lajos Diósi, “On the conjectured gravity-related collapse rate E_Δ/ħ of massive quantum superpositions,” arXiv:2111.04604v2, 16 February 2022, abstract."
       }
     ],
     "footnotes": [
-      "The wording is that of the author-posted arXiv preprint (v2, 16 February 2022), used here under that preprint’s arXiv.org non-exclusive distribution license. A short passage is quoted from a work that remains under copyright. Dirac kets and the subscript Δ follow the typography of the abstract. The characteristic time ħ/E_Δ is the relation written on this node as τ ≈ ℏ / E_G.",
-      "Roger Penrose, named with Diósi on this node, is not quoted in his own words. His principal statement of the idea, “On Gravity’s Role in Quantum State Reduction,” General Relativity and Gravitation 28 (1996): 581–600, remains under copyright, as do later discussions in his books. Diósi’s earlier 1987 and 1989 papers are likewise not quoted here."
+      "The first quotation is from Roger Penrose, Shadows of the Mind: A Search for the Missing Science of Consciousness (Oxford: Oxford University Press, 1994), p. 339, in §6.12, “The new criterion.” The first two sentences are from the body of that page; the third sentence is the footnote on the same page, which gives the reduction time as ħ/E, where E is the gravitational separation energy (the relation written on this node as τ ≈ ℏ / E_G). Wording was checked against the printed page of Kyle’s PDF, the 1994 Oxford hardcover first edition (ISBN 0-19-853978-9), printed in the United States of America. In the book, unstable and rate are in italics; ħ is h-bar. A short passage is quoted from a work that remains under copyright. The preceding section, “Gravitationally induced state-vector reduction?” is §6.10, beginning at p. 335.",
+      "The second quotation is from the author-posted arXiv preprint of Lajos Diósi, “On the conjectured gravity-related collapse rate E_Δ/ħ of massive quantum superpositions,” arXiv:2111.04604v2, 16 February 2022, abstract, used here under that preprint’s arXiv.org non-exclusive distribution license. A short passage is quoted from a work that remains under copyright. Dirac kets and the subscript Δ follow the typography of the abstract. Diósi’s earlier 1987 and 1989 papers are not quoted here."
     ],
     "sources": [
       {
