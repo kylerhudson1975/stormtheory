@@ -358,7 +358,7 @@
     ],
     "footnotes": [
       "Minkowski’s Cologne address was first published in 1909 (Physikalische Zeitschrift 10, and Jahresbericht der Deutschen Mathematiker-Vereinigung 18). The wording above is that of the 1923 Perrett and Jeffery translation, which opens the paper at p. 73 of The Principle of Relativity. An earlier English version by Meghnad Saha appears in the 1920 Calcutta collection of the same title; its opening is close in sense but not identical in wording, and is not the text quoted here.",
-      "This kingdom’s premise—that past, present, and future events coexist in a four-dimensional causal structure—is the physical reading of Minkowski’s “union” of space and time. A complementary passage on world-lines, from later in the same address, is quoted on the Minkowski Spacetime node. Roy Kerr, named among the kingdom’s figures, is not quoted in this batch; his principal paper remains under copyright. A short passage from Roger Penrose, Shadows of the Mind (1994), p. 339, is quoted on the Penrose–Diósi Gravitational Objective Reduction node."
+      "This kingdom’s premise—that past, present, and future events coexist in a four-dimensional causal structure—is the physical reading of Minkowski’s “union” of space and time. A complementary passage on world-lines, from later in the same address, is quoted on the Minkowski Spacetime node. Two short passages from Roy P. Kerr, “Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics,” Physical Review Letters 11 (1963), p. 238, are quoted on the Relativistic Cosmology & Exact Black Hole Metrics node. Short passages from Roger Penrose, Shadows of the Mind (1994), p. 339, and “On Gravity’s Role in Quantum State Reduction,” General Relativity and Gravitation 28 (1996), are quoted on the Penrose–Diósi Gravitational Objective Reduction node, together with passages from Lajos Diósi (1987 and 2022)."
     ],
     "sources": [
       {
@@ -480,12 +480,64 @@
       {
         "text": "Les deux solutions ont donc leurs avantages. L’une s’accorde avec l’observation des vitesses radiales des nébuleuses, l’autre tient compte de la présence de la matière et donne une relation satisfaisante entre le rayon de l’univers et la masse qu’il contient. Il semble désirable d’obtenir une solution intermédiaire qui pourrait combiner les avantages de chacune d’elles.",
         "cite": "Georges Lemaître, “Un univers homogène de masse constante et de rayon croissant, rendant compte de la vitesse radiale des nébuleuses extra-galactiques,” Annales de la Société Scientifique de Bruxelles 47 A (1927): 49–59, at pp. 49–50, § 1."
+      },
+      {
+        "text": "Among the solutions of these equations, there is one which is stationary ({{math}}) and also is axially symmetric. Like the Schwarzschild metric, which it contains, it is Type D. Also, {{math}} is zero, and {{math}} is a real constant, the Schwarzschild mass.",
+        "cite": "Roy P. Kerr, “Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics,” Physical Review Letters 11, no. 5 (1 September 1963): 237–238, at p. 238.",
+        "tex": [
+          {
+            "tex": "c{=}0",
+            "display": false
+          },
+          {
+            "tex": "B",
+            "display": false
+          },
+          {
+            "tex": "m",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "If we expand the metric in Eq. (5) as a power series in {{math}} and {{math}}, assuming {{math}} to be of order two and {{math}} of order one, and compare it with the third-order Einstein-Infeld-Hoffmann approximation for a spinning particle, we find that {{math}} is the Schwarzschild mass and {{math}} the angular momentum about the {{math}} axis. It has no higher order multipole moments in this approximation.",
+        "cite": "Roy P. Kerr, “Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics,” Physical Review Letters 11, no. 5 (1 September 1963): 237–238, at p. 238.",
+        "tex": [
+          {
+            "tex": "m",
+            "display": false
+          },
+          {
+            "tex": "a",
+            "display": false
+          },
+          {
+            "tex": "m",
+            "display": false
+          },
+          {
+            "tex": "a",
+            "display": false
+          },
+          {
+            "tex": "m",
+            "display": false
+          },
+          {
+            "tex": "ma",
+            "display": false
+          },
+          {
+            "tex": "z",
+            "display": false
+          }
+        ]
       }
     ],
     "footnotes": [
       "Einstein’s 1917 paper introduces the cosmological-constant term in order to admit a spatially finite, static universe; the wording and the symbol λ follow the 1923 Perrett and Jeffery translation, § 4, where the sentence begins on p. 186 and the displayed equation (13a) stands on p. 187. This is still a static model. The expanding solutions named in this node’s premise come with Friedmann and Lemaître.",
       "Lemaître’s “two solutions” are de Sitter’s empty universe, which accounts for the radial velocities of the extra-galactic nebulae, and Einstein’s matter-filled static universe. The wording is that of the 1927 French original. A close English rendering, provided only as a reading aid: “The two solutions have, then, their advantages. One agrees with the observation of the radial velocities of the nebulae; the other takes account of the presence of matter and gives a satisfactory relation between the radius of the universe and the mass it contains. It seems desirable to obtain an intermediate solution which could combine the advantages of each of them.” In § 4 of the same paper Lemaître identifies the apparent Doppler effect with the variation of the universe’s radius. The 1931 English version in Monthly Notices is not quoted here (its U.S. copyright status is not relied on).",
-      "Karl Schwarzschild’s 1916 memoir on the gravitational field of a mass point (Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften, 1916, pp. 189–196) is in the public domain in the original German, but the widely circulated 1999 English translation by Antoci and Loinger is modern and is not quoted. Roy Kerr’s 1963 rotating-black-hole metric is still under copyright and is not quoted. Alexander Friedmann’s 1922 paper “Über die Krümmung des Raumes” is likewise public domain in German; no public-domain English translation was used in this batch."
+      "Karl Schwarzschild’s 1916 memoir on the gravitational field of a mass point (Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften, 1916, pp. 189–196) is in the public domain in the original German, but the widely circulated 1999 English translation by Antoci and Loinger is modern and is not quoted. Two short passages from Roy P. Kerr, “Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics,” Physical Review Letters 11, no. 5 (1 September 1963): 237–238, at p. 238, are now quoted above. Wording was checked against the page images of that printing (printed page 238). The first passage stands earlier on the page, before the line element; the second follows Eq. (5). In the paper, m, a, ma, z, c, and B are italic; Type D is roman; third-order and Einstein-Infeld-Hoffmann are hyphenated; higher order and z axis are not; and (c=0) is printed without spaces around the equals sign. “axially” is hyphenated only at a line break. A short passage is quoted from a work that remains under copyright. Alexander Friedmann’s 1922 paper “Über die Krümmung des Raumes” is likewise public domain in German; no public-domain English translation was used in this batch."
     ],
     "sources": [
       {
@@ -1013,7 +1065,7 @@
     ],
     "footnotes": [
       "The wording is that of the author-posted arXiv preprint (v2, 8 April 2003), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. Ghirardi is a co-author of the original GRW model; Bassi was his student and later collaborator. The typographic en-dash in “macro–objectification” and the spelling “wavepacket” follow the preprint.",
-      "The stochastic differential equation written on this node is the continuous (CSL-type) form of that modified dynamics, with a Wiener increment dWₜ. The discrete GRW hitting process and the gravitational Penrose–Diósi proposal are taken up on the nodes below. The original GRW paper (Physical Review D 34, 470 (1986)) remains under copyright and is not quoted; nor is Diósi’s 1989 Physics Letters A paper. A short passage from Roger Penrose, Shadows of the Mind (1994), p. 339, is quoted on the Penrose–Diósi Gravitational Objective Reduction node."
+      "The stochastic differential equation written on this node is the continuous (CSL-type) form of that modified dynamics, with a Wiener increment dWₜ. The discrete GRW hitting process and the gravitational Penrose–Diósi proposal are taken up on the nodes below. The original GRW paper (Physical Review D 34, 470 (1986)) remains under copyright and is not quoted; nor is Diósi’s 1989 Physical Review A paper. Short passages from Roger Penrose, Shadows of the Mind (1994), p. 339, and “On Gravity’s Role in Quantum State Reduction” (1996), and from Lajos Diósi’s 1987 Physics Letters A paper and 2022 arXiv preprint, are quoted on the Penrose–Diósi Gravitational Objective Reduction node."
     ],
     "sources": [
       {
@@ -1068,13 +1120,89 @@
         "cite": "Roger Penrose, Shadows of the Mind: A Search for the Missing Science of Consciousness (Oxford: Oxford University Press, 1994), p. 339 (§6.12; the third sentence is the footnote on that page)."
       },
       {
+        "text": "It is argued that the definition of the time-translation operator for the superposed space-times involves an inherent ill-definedness, leading to an essential uncertainty in the energy of the superposed state which, in the Newtonian limit, is proportional to the gravitational self-energy {{math}} of the difference between the two mass distributions. This is consistent with a suggested finite lifetime of the order of {{math}} for the superposed state, in agreement with a certain proposal made by the author for a gravitationally induced spontaneous quantum state reduction, and with closely related earlier suggestions by Diósi and by Ghirardi {{em}}et al.{{/em}}.",
+        "cite": "Roger Penrose, “On Gravity’s Role in Quantum State Reduction,” General Relativity and Gravitation 28, no. 5 (1996): 581–600, at p. 581 (abstract).",
+        "tex": [
+          {
+            "tex": "E_{\\Delta}",
+            "display": false
+          },
+          {
+            "tex": "\\hbar/E_{\\Delta}",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "Accordingly, such a state would decay, after a characteristic lifetime {{math}}, into one or the other of the two states. To compute {{math}}, we take the {{em}}difference{{/em}} between the two mass distributions under consideration (so that one counts positively and the other negatively) and compute its gravitational self-energy {{math}}. The idea is that we then have\n{{math}}",
+        "cite": "Roger Penrose, “On Gravity’s Role in Quantum State Reduction,” General Relativity and Gravitation 28, no. 5 (1996): 581–600, at pp. 583–584.",
+        "tex": [
+          {
+            "tex": "T",
+            "display": false
+          },
+          {
+            "tex": "T",
+            "display": false
+          },
+          {
+            "tex": "E_{\\Delta}",
+            "display": false
+          },
+          {
+            "tex": "T \\simeq \\hbar/E_{\\Delta}",
+            "display": true
+          }
+        ]
+      },
+      {
+        "text": "In this paper we propose a master equation which contains a damping term universally violating the quantum mechanics of massive systems. From this equation follows that the quantum mechanical superposition principle breaks down if the states have radically different mass distributions. The damping of the coherence appears on a reasonable scale of masses and distances.",
+        "cite": "Lajos Diósi, “A universal master equation for the gravitational violation of quantum mechanics,” Physics Letters A 120, no. 8 (16 March 1987): 377–381, at p. 377 (abstract)."
+      },
+      {
+        "text": "The above master equation is our central result. The second (damping) term on its r.h.s. represents a universal violation of ordinary quantum mechanics.",
+        "cite": "Lajos Diósi, “A universal master equation for the gravitational violation of quantum mechanics,” Physics Letters A 120, no. 8 (16 March 1987): 377–381, at p. 379."
+      },
+      {
+        "text": "We try to cast into words how violation of the quantum mechanics works. Due to the second term on the r.h.s. of eq. (13) the off-diagonal terms {{math}} of the density operator will tend to be damped according to the characteristic time (12). Consequently, the interference between states, say {{math}} and {{math}} will be destroyed if the difference between the corresponding mass distributions {{math}} and {{math}} is essential.",
+        "cite": "Lajos Diósi, “A universal master equation for the gravitational violation of quantum mechanics,” Physics Letters A 120, no. 8 (16 March 1987): 377–381, at p. 379.",
+        "tex": [
+          {
+            "tex": "\\langle X|\\hat{\\rho}|X'\\rangle",
+            "display": false
+          },
+          {
+            "tex": "|X\\rangle",
+            "display": false
+          },
+          {
+            "tex": "|X'\\rangle",
+            "display": false
+          },
+          {
+            "tex": "f(r|X)",
+            "display": false
+          },
+          {
+            "tex": "f(r|X')",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "Then the breakdown of the quantum mechanics would be expected for massive systems rather than in the microworld and we should elaborate experimental tests in that direction [15].",
+        "cite": "Lajos Diósi, “A universal master equation for the gravitational violation of quantum mechanics,” Physics Letters A 120, no. 8 (16 March 1987): 377–381, at p. 381."
+      },
+      {
         "text": "Roger Penrose and the author share the proposal that the spatial superposition |x₁⟩ + |x₂⟩ of a massive object collapses into its localized components |x₁⟩ or |x₂⟩ with the characteristic time ħ/E_Δ where E_Δ is the gravitational self-energy excess of the superposition versus the localized states.",
         "cite": "Lajos Diósi, “On the conjectured gravity-related collapse rate E_Δ/ħ of massive quantum superpositions,” arXiv:2111.04604v2, 16 February 2022, abstract."
       }
     ],
     "footnotes": [
       "The first quotation is from Roger Penrose, Shadows of the Mind: A Search for the Missing Science of Consciousness (Oxford: Oxford University Press, 1994), p. 339, in §6.12, “The new criterion.” The first two sentences are from the body of that page; the third sentence is the footnote on the same page, which gives the reduction time as ħ/E, where E is the gravitational separation energy (the relation written on this node as τ ≈ ℏ / E_G). Wording was checked against the printed page of Kyle’s PDF, the 1994 Oxford hardcover first edition (ISBN 0-19-853978-9), printed in the United States of America. In the book, unstable and rate are in italics; ħ is h-bar. A short passage is quoted from a work that remains under copyright. The preceding section, “Gravitationally induced state-vector reduction?” is §6.10, beginning at p. 335.",
-      "The second quotation is from the author-posted arXiv preprint of Lajos Diósi, “On the conjectured gravity-related collapse rate E_Δ/ħ of massive quantum superpositions,” arXiv:2111.04604v2, 16 February 2022, abstract, used here under that preprint’s arXiv.org non-exclusive distribution license. A short passage is quoted from a work that remains under copyright. Dirac kets and the subscript Δ follow the typography of the abstract. Diósi’s earlier 1987 and 1989 papers are not quoted here."
+      "The second and third quotations are from Roger Penrose, “On Gravity’s Role in Quantum State Reduction,” General Relativity and Gravitation 28, no. 5 (1996): 581–600. The second is the last two sentences of the abstract, p. 581; the opening sentence of the abstract is not quoted. The third is a continuous body passage spanning the p. 583–584 page turn, ending with the displayed relation T ≃ ħ/E_Δ (similar-or-equal, not a plain tilde). Wording was checked against the page images of that printing (printed pages 581, 583–584). In the paper, space-time, time-translation, ill-definedness, and self-energy are hyphenated; et al. is italic; difference is italic in the body passage; and Diósi is spelled with the acute accent. A short passage is quoted from a work that remains under copyright.",
+      "Four short passages from Lajos Diósi, “A universal master equation for the gravitational violation of quantum mechanics,” Physics Letters A 120, no. 8 (16 March 1987): 377–381, are now quoted above, from the abstract on p. 377 and from pp. 379 and 381. Wording was checked against the page images of that printing (printed pages 377, 379, and 381). The abstract is quoted in full and is roman, not italic; the author’s wording “From this equation follows that” is kept as printed. The two p. 379 extracts are separate: the “central result” sentences stand immediately after the displayed master equation (11); the later “cast into words” passage follows eq. (13), with section 5 between them, and is not joined to the earlier sentences. On p. 379, r.h.s. is printed with periods; off-diagonal is hyphenated; and there is no comma after |X'⟩ in “say |X⟩ and |X'⟩ will be destroyed.” “breakdown” on p. 381 is hyphenated only at a line break. A short passage is quoted from a work that remains under copyright. Diósi’s 1989 Physical Review A paper is not quoted here.",
+      "The last quotation is from the author-posted arXiv preprint of Lajos Diósi, “On the conjectured gravity-related collapse rate E_Δ/ħ of massive quantum superpositions,” arXiv:2111.04604v2, 16 February 2022, abstract, used here under that preprint’s arXiv.org non-exclusive distribution license. A short passage is quoted from a work that remains under copyright. Dirac kets and the subscript Δ follow the typography of the abstract. This remains the later (2022) statement of the same proposal; the 1987 paper is now also quoted on this node. The 1989 Physical Review A paper is not quoted here."
     ],
     "sources": [
       {
