@@ -721,11 +721,29 @@ function fitTypesetEquation(el) {
   function needWidth() {
     const html = el.querySelector(".katex-html") || katexEl;
     const display = el.querySelector(".katex-display");
-    let w = Math.max(html.scrollWidth || 0, katexEl.scrollWidth || 0);
-    // Include a flush-left display's overflow (the 2em fleqn indent plus the math),
-    // but not the 100% width of a centered display box that already fits.
-    if (display && display.scrollWidth > display.clientWidth + 0.5) {
-      w = Math.max(w, display.scrollWidth);
+    const measureNodes = [html, katexEl].filter(Boolean);
+    const saved = measureNodes.map((node) => ({
+      node,
+      maxWidth: node.style.maxWidth,
+      overflow: node.style.overflow
+    }));
+    measureNodes.forEach((node) => {
+      node.style.maxWidth = "none";
+      node.style.overflow = "visible";
+    });
+    let w = 0;
+    measureNodes.forEach((node) => {
+      w = Math.max(w, node.scrollWidth || 0);
+    });
+    saved.forEach(({ node, maxWidth, overflow }) => {
+      node.style.maxWidth = maxWidth;
+      node.style.overflow = overflow;
+    });
+    if (display && display.classList.contains("fleqn")) {
+      const prev = display.style.maxWidth;
+      display.style.maxWidth = "none";
+      w = Math.max(w, display.scrollWidth || 0);
+      display.style.maxWidth = prev;
     }
     return w;
   }
@@ -735,23 +753,37 @@ function fitTypesetEquation(el) {
     el.classList.add("is-fitted");
     return;
   }
+  const target = Math.max(0, avail - 4);
 
   const basePx = parseFloat(window.getComputedStyle(katexEl).fontSize);
   if (!basePx) return;
-  let scale = avail / need;
+  let scale = target / need;
   for (let i = 0; i < 4; i++) {
     katexEl.style.fontSize = basePx * scale + "px";
     const again = needWidth();
-    if (again <= avail + 0.5) break;
-    scale *= avail / again;
+    if (again <= target + 0.5) break;
+    scale *= target / again;
   }
-  if (needWidth() <= avail + 1) el.classList.add("is-fitted");
+  if (needWidth() <= avail + 0.5) el.classList.add("is-fitted");
 }
 
 function fitAllTypesetEquations() {
   document
     .querySelectorAll(".card-equation.is-typeset, #inspector-equation.is-typeset")
     .forEach(fitTypesetEquation);
+}
+
+let lateFitTimer = null;
+function scheduleEquationFits() {
+  requestAnimationFrame(() => {
+    fitAllTypesetEquations();
+    requestAnimationFrame(fitAllTypesetEquations);
+  });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(fitAllTypesetEquations);
+  }
+  if (lateFitTimer) clearTimeout(lateFitTimer);
+  lateFitTimer = setTimeout(fitAllTypesetEquations, 400);
 }
 
 function renderEquation(el, node, fontPx, opts) {
@@ -1464,10 +1496,7 @@ function renderTaxonomy() {
     // Cards are measured after they are in the layout. Refit on the next frame
     // (and once more after zoom/transform settles) so long one-line formulas
     // shrink to the box instead of growing a scrollbar.
-    requestAnimationFrame(() => {
-      fitAllTypesetEquations();
-      requestAnimationFrame(fitAllTypesetEquations);
-    });
+    scheduleEquationFits();
   } catch (err) {
     showToast("Error rendering taxonomy layout.");
   }
@@ -1924,6 +1953,9 @@ async function start() {
         document.fonts.load("italic 16px KaTeX_Math"),
         document.fonts.load("16px KaTeX_Caligraphic"),
         document.fonts.load("16px KaTeX_Size1"),
+        document.fonts.load("16px KaTeX_Size2"),
+        document.fonts.load("16px KaTeX_Size3"),
+        document.fonts.load("16px KaTeX_Size4"),
         document.fonts.load("16px KaTeX_AMS")
       ]);
     } catch (err) {
@@ -1938,6 +1970,9 @@ async function start() {
     focusNode(focusId, { animate: !reduceMotion, fromOverview: !reduceMotion });
   } else {
     fitViewToTree({ instant: true });
+  }
+  if (document.fonts && document.fonts.addEventListener) {
+    document.fonts.addEventListener("loadingdone", fitAllTypesetEquations);
   }
   window.addEventListener("hashchange", () => applyLocationHash());
   window.addEventListener("popstate", () => applyLocationHash());
