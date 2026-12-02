@@ -1104,7 +1104,7 @@
     ],
     "footnotes": [
       "The wording is that of the 1926 Cowper translation of Einstein’s 1905 Annalen der Physik paper (vol. 17, pp. 549–560). That English edition is now in the U.S. public domain; the typographic quotation marks around “Brownian molecular motion” follow the Methuen printing. A parenthetical note marker “(1)” after “matter,” pointing to Einstein’s brief remark on the contemporary literature, is omitted.",
-      "The kingdom’s premise treats this randomness as arising from unresolved molecular degrees of freedom, with the underlying evolution still fixed by the microstate. Einstein’s paper is the opening move of that programme. Paul Langevin’s 1908 stochastic equation is quoted on the Stochastic Calculus node; Ilya Prigogine’s dissipative structures are quoted on the Prigogine node. Norbert Wiener’s 1923 memoir “Differential-Space” and Kiyosi Itô’s 1944 work on the stochastic integral remain, respectively, unquoted here (no listed-archive copy of Wiener was reached this pass) and under copyright."
+      "The kingdom’s premise treats this randomness as arising from unresolved molecular degrees of freedom, with the underlying evolution still fixed by the microstate. Einstein’s paper is the opening move of that programme. Paul Langevin’s 1908 stochastic equation is quoted on the Stochastic Calculus node; Ilya Prigogine’s dissipative structures are quoted on the Prigogine node. Norbert Wiener’s 1923 memoir “Differential-Space” remains unquoted here (no listed-archive copy of Wiener was reached). Kiyosi Itô’s 1951 memoir is quoted on the Itô & Stratonovich Stochastic Differential Equations node; the 1944 Japanese paper named on that node was not reached in a verifiable copy."
     ],
     "sources": [
       {
@@ -1144,9 +1144,14 @@
     ]
   },
   "fw-5a-1": {
-    "quotes": [],
+    "quotes": [
+      {
+        "text": "Using the results of the above paper, we shall here construct the solution of the above stochastic differential equation in such a way that we may be able to discuss the regularity of the solution. For this purpose we transform the stochastic differential equation into a stochastic integral equation.",
+        "cite": "Kiyosi Itô, “On Stochastic Differential Equations,” Memoirs of the American Mathematical Society, no. 4 (1951), pp. 1–51, at p. 2."
+      }
+    ],
     "footnotes": [
-      "No legally free, verifiable extract from Kiyosi Itô, Ruslan Stratonovich, or Bernt Øksendal was included in this batch. Itô’s foundational papers — including the 1944 work named on this node and the later memoir “On Stochastic Differential Equations,” Memoirs of the American Mathematical Society 4 (1951) — remain under copyright, as do Stratonovich’s papers on the conversion between stochastic calculi and Øksendal’s textbook.",
+      "The quotation is from p. 2 of Kiyosi Itô, “On Stochastic Differential Equations,” Memoirs of the American Mathematical Society, no. 4 (1951), pp. 1–51, in the wording of the 1951 typewritten memoir (the author’s name appears there as KIYOSI ITO). Wording was checked against the page images of that printing (printed page 2). A short passage is quoted from a work that remains under copyright. Itô’s 1944 Japanese paper, named on this node, was not reached in a verifiable copy; no extract from Ruslan Stratonovich or from Bernt Øksendal is included.",
       "The Itô integral and the Stratonovich integral are two ways of giving a precise meaning to the pathwise integral ∫ σ dW that formalizes Langevin’s fluctuating force. Langevin’s 1908 account of that force is quoted on the parent Stochastic Calculus node. The node equation Xₜ = X₀ + ∫ μ ds + ∫ σ dWₛ is the integral form of an Itô (or Stratonovich) stochastic differential equation."
     ],
     "sources": [
@@ -1549,11 +1554,29 @@
       {
         "text": "This perspective suggests that it may be no more appropriate to canonically quantize the Einstein equation than it would be to quantize the wave equation for sound in air.",
         "cite": "Jacobson, arXiv:gr-qc/9504004v2, abstract."
+      },
+      {
+        "text": "The general solution to this equation is given by {{math}} where {{math}} has to be a constant because of the conditions {{math}}. Hence the thermodynamic principle leads uniquely to Einstein’s equation with a cosmological constant in four-dimensions.",
+        "tex": [
+          {
+            "tex": "G_{ab} = 8\\pi T_{ab} + \\rho_0 g_{ab}",
+            "display": false
+          },
+          {
+            "tex": "\\rho_0",
+            "display": false
+          },
+          {
+            "tex": "\\nabla_a G^{ab} = 0 = \\nabla_a T^{ab}",
+            "display": false
+          }
+        ],
+        "cite": "T. Padmanabhan, “Thermodynamical aspects of gravity: new insights,” Reports on Progress in Physics 73 (2010): 046901, at p. 4. An earlier preprint is arXiv:0911.5004v2, 19 January 2010."
       }
     ],
     "footnotes": [
       "The wording is that of Jacobson’s author-posted preprint (v2, 6 June 1995), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. Both passages are from the abstract. The relation δQ = TdS is the thermodynamic identity written on this node as F Δx = T ΔS, from which Jacobson obtains the Einstein equation as an equation of state. A closely related statement of the same principle, from p. 4 of the preprint, is quoted on the parent Stochastic Quantization & Emergent Gravity node.",
-      "Erik Verlinde’s account of gravity as an entropic force, including the claim that a relativistic generalization leads to the Einstein equations, is quoted on the Kingdom 6 node. Thanu Padmanabhan, also named here, is not quoted in this batch; his author-posted review “Thermodynamical Aspects of Gravity: New insights,” arXiv:0911.5004v2, 19 January 2010, is linked among the sources."
+      "Erik Verlinde’s account of gravity as an entropic force, including the claim that a relativistic generalization leads to the Einstein equations, is quoted on the Kingdom 6 node. The third quotation is from p. 4 of T. Padmanabhan, “Thermodynamical aspects of gravity: new insights,” Reports on Progress in Physics 73 (2010): 046901, immediately after equation (3). Wording was checked against the page images of that journal printing (printed page 4); “four-dimensions” is the journal’s wording (the earlier preprint, arXiv:0911.5004v2, 19 January 2010, has “4-dimensions” at p. 7). A short passage is quoted from a work that remains under copyright."
     ],
     "sources": [
       {
