@@ -142,9 +142,9 @@ function chrome(depth, current, title) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="${esc(title)} — Ontology of Physical Reality. By Kyle R. Hudson.">
+    <meta name="description" content="${esc(title)} — Taxonomy of Ontology &amp; Physics. By Kyle R. Hudson.">
     <meta name="robots" content="index, follow">
-    <title>${esc(title)} • Ontology of Physical Reality</title>
+    <title>${esc(title)} • Taxonomy of Ontology &amp; Physics</title>
     <link rel="icon" type="image/png" href="${fav}">
     <link rel="apple-touch-icon" href="${fav}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -163,7 +163,7 @@ function header(depth, current, treeNodeId) {
         <div class="brand-block">
             <a class="wordmark" href="${homeHref(depth)}" title="Back to Storm Theory">Storm Theory <span class="sigma-mark">σ</span></a>
             <div class="title-block">
-                <h1><a href="${treeHref(depth, treeNodeId)}">Ontology of Physical Reality</a></h1>
+                <h1><a href="${treeHref(depth, treeNodeId)}">Taxonomy of Ontology &amp; Physics</a></h1>
             </div>
         </div>
         <nav class="chrome-links" aria-label="Ontology section">
@@ -574,7 +574,7 @@ ${header(depth, "index")}
     <main id="main" class="page">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="${treeHref(depth)}">Interactive tree</a><span class="sep">/</span><span>Node pages</span></nav>
         <h1 class="page-title">Node pages</h1>
-        <p class="lead">A page for each node of the Ontology of Physical Reality, with the node’s own premise, equation, and lineage, and with links to related nodes and to the symbol glossary. The interactive tree remains the overview.</p>
+        <p class="lead">A page for each node of the Taxonomy of Ontology &amp; Physics, with the node’s own premise, equation, and lineage, and with links to related nodes and to the symbol glossary. The interactive tree remains the overview.</p>
         <p class="index-actions">
             <a class="plain-link" href="${treeHref(depth)}">Open the interactive tree</a>
             <a class="plain-link" href="${glossaryHref(depth)}">Symbol glossary</a>

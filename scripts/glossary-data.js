@@ -1,5 +1,5 @@
 /**
- * Symbol glossary for the Ontology of Physical Reality section.
+ * Symbol glossary for the Taxonomy of Ontology & Physics section.
  *
  * Storm Theory definitions are taken from the Notation Tables at the
  * beginning of Kyle R. Hudson’s two books:

@@ -1,4 +1,4 @@
-/* Storm Theory — Ontology of Physical Reality
+/* Storm Theory — Taxonomy of Ontology & Physics
    TAXONOMY_DATA is Kyle's original node text (titles, premises, equations, figures).
    It is not edited. Classification labels are applied in the app by node id.
 */
@@ -7,7 +7,7 @@ const TAXONOMY_DATA = {
       id: "root",
       rank: "PRE-PHYSICS ROOT",
       domainGroup: "root",
-      title: "Ontology of Physical Reality",
+      title: "Taxonomy of Ontology & Physics",
       figures: "Foundational Metaphysics of Nature",
       equation: "State Evolution: Deterministic Map vs. Irreducible Stochasticity",
       premise: "Before equations or physical regimes can be formulated, physics rests on a primary ontological dichotomy: does the present state uniquely fix a single future trajectory, or is fundamental indeterminism built into the fabric of reality?",
@@ -1652,7 +1652,7 @@ function renderPrintOutline() {
   wordmark.className = "print-wordmark";
   wordmark.textContent = "Storm Theory  σ";
   const heading = document.createElement("h1");
-  heading.textContent = "Ontology of Physical Reality";
+  heading.textContent = "Taxonomy of Ontology & Physics";
   const intro = document.createElement("p");
   intro.textContent =
     "Determinism vs. Indeterminism. Kingdoms 4–6 are marked as counterfeit indeterminism: apparent openness, determined ground.";
@@ -1799,7 +1799,7 @@ function setupControls() {
   });
 
   document.getElementById("btn-copy-outline").addEventListener("click", () => {
-    const markdown = `# Ontology of Physical Reality: Determinism vs. Indeterminism\n\n${buildMarkdownOutline(
+    const markdown = `# Taxonomy of Ontology & Physics: Determinism vs. Indeterminism\n\n${buildMarkdownOutline(
       TAXONOMY_DATA
     )}`;
     copyTextToClipboard(markdown, "Copied full taxonomy outline (Markdown)");
