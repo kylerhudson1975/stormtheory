@@ -704,6 +704,56 @@ const HORIZONTAL_GAP = 94;
 const VERTICAL_GAP = 22;
 const CANVAS_PADDING = 120;
 
+function fitTypesetEquation(el) {
+  if (!el || !el.classList.contains("is-typeset")) return;
+  const katexEl = el.querySelector(".katex");
+  if (!katexEl) return;
+
+  el.classList.remove("is-fitted");
+  katexEl.style.fontSize = "";
+
+  const style = window.getComputedStyle(el);
+  const pad =
+    (parseFloat(style.paddingLeft) || 0) + (parseFloat(style.paddingRight) || 0);
+  const avail = el.clientWidth - pad;
+  if (avail <= 0) return;
+
+  function needWidth() {
+    const html = el.querySelector(".katex-html") || katexEl;
+    const display = el.querySelector(".katex-display");
+    let w = Math.max(html.scrollWidth || 0, katexEl.scrollWidth || 0);
+    // Include a flush-left display's overflow (the 2em fleqn indent plus the math),
+    // but not the 100% width of a centered display box that already fits.
+    if (display && display.scrollWidth > display.clientWidth + 0.5) {
+      w = Math.max(w, display.scrollWidth);
+    }
+    return w;
+  }
+
+  const need = needWidth();
+  if (need <= avail + 0.5) {
+    el.classList.add("is-fitted");
+    return;
+  }
+
+  const basePx = parseFloat(window.getComputedStyle(katexEl).fontSize);
+  if (!basePx) return;
+  let scale = avail / need;
+  for (let i = 0; i < 4; i++) {
+    katexEl.style.fontSize = basePx * scale + "px";
+    const again = needWidth();
+    if (again <= avail + 0.5) break;
+    scale *= avail / again;
+  }
+  if (needWidth() <= avail + 1) el.classList.add("is-fitted");
+}
+
+function fitAllTypesetEquations() {
+  document
+    .querySelectorAll(".card-equation.is-typeset, #inspector-equation.is-typeset")
+    .forEach(fitTypesetEquation);
+}
+
 function renderEquation(el, node, fontPx, opts) {
   const tex = EQUATION_TEX[node.id];
   const display = !opts || opts.display !== false;
@@ -724,6 +774,9 @@ function renderEquation(el, node, fontPx, opts) {
       maxSize: 24,
       fleqn: flushLeft
     });
+    if (el.isConnected) {
+      requestAnimationFrame(() => fitTypesetEquation(el));
+    }
   } catch (err) {
     el.classList.remove("is-typeset");
     el.textContent = node.equation;
@@ -1408,6 +1461,13 @@ function renderTaxonomy() {
     renderConnectors(minX, minY, totalWidth, totalHeight);
     renderInspector();
     applyTransform();
+    // Cards are measured after they are in the layout. Refit on the next frame
+    // (and once more after zoom/transform settles) so long one-line formulas
+    // shrink to the box instead of growing a scrollbar.
+    requestAnimationFrame(() => {
+      fitAllTypesetEquations();
+      requestAnimationFrame(fitAllTypesetEquations);
+    });
   } catch (err) {
     showToast("Error rendering taxonomy layout.");
   }

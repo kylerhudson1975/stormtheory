@@ -535,6 +535,12 @@ html, body {
     white-space: nowrap;
     max-width: 100%;
 }
+.card-equation.is-typeset.is-fitted,
+#inspector-equation.is-typeset.is-fitted,
+.card-equation.is-typeset.is-fitted .katex-display,
+#inspector-equation.is-typeset.is-fitted .katex-display {
+    overflow-x: hidden;
+}
 #inspector-equation.is-typeset {
     font-size: 16px;
     text-align: center;
