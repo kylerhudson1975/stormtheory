@@ -704,67 +704,81 @@ const HORIZONTAL_GAP = 94;
 const VERTICAL_GAP = 22;
 const CANVAS_PADDING = 120;
 
+const MIN_CARD_EQ_PX = 13;
+const MIN_INSPECTOR_EQ_PX = 14;
+
+function isMultilineTex(tex) {
+  return /\\\\|\\begin\{(?:aligned|align|gather|gathered|array|cases|split|multline)/.test(
+    String(tex || "")
+  );
+}
+
+function unconstrainedMathWidth(eqEl) {
+  const katexEl = eqEl.querySelector(".katex");
+  const html = eqEl.querySelector(".katex-html") || katexEl;
+  if (!html) return 0;
+  const nodes = [html, katexEl].filter(Boolean);
+  const saved = nodes.map((node) => ({
+    node,
+    maxWidth: node.style.maxWidth,
+    overflow: node.style.overflow
+  }));
+  nodes.forEach((node) => {
+    node.style.maxWidth = "none";
+    node.style.overflow = "visible";
+  });
+  let w = 0;
+  nodes.forEach((node) => {
+    w = Math.max(w, node.scrollWidth || 0);
+  });
+  saved.forEach(({ node, maxWidth, overflow }) => {
+    node.style.maxWidth = maxWidth;
+    node.style.overflow = overflow;
+  });
+  return w;
+}
+
+function equationAvailWidth(eqEl) {
+  const style = window.getComputedStyle(eqEl);
+  const pad =
+    (parseFloat(style.paddingLeft) || 0) + (parseFloat(style.paddingRight) || 0);
+  return eqEl.clientWidth - pad;
+}
+
+function treeCardWidth() {
+  return state.treeCardWidth || CARD_WIDTH;
+}
+
+function texForEquationEl(el) {
+  const card = el.closest(".taxon-card");
+  if (card && card.dataset.nodeId) return EQUATION_TEX[card.dataset.nodeId] || "";
+  if (el.id === "inspector-equation") return EQUATION_TEX[state.selectedId] || "";
+  return "";
+}
+
 function fitTypesetEquation(el) {
   if (!el || !el.classList.contains("is-typeset")) return;
   const katexEl = el.querySelector(".katex");
   if (!katexEl) return;
 
-  el.classList.remove("is-fitted");
   katexEl.style.fontSize = "";
-
-  const style = window.getComputedStyle(el);
-  const pad =
-    (parseFloat(style.paddingLeft) || 0) + (parseFloat(style.paddingRight) || 0);
-  const avail = el.clientWidth - pad;
+  const avail = equationAvailWidth(el);
   if (avail <= 0) return;
 
-  function needWidth() {
-    const html = el.querySelector(".katex-html") || katexEl;
-    const display = el.querySelector(".katex-display");
-    const measureNodes = [html, katexEl].filter(Boolean);
-    const saved = measureNodes.map((node) => ({
-      node,
-      maxWidth: node.style.maxWidth,
-      overflow: node.style.overflow
-    }));
-    measureNodes.forEach((node) => {
-      node.style.maxWidth = "none";
-      node.style.overflow = "visible";
-    });
-    let w = 0;
-    measureNodes.forEach((node) => {
-      w = Math.max(w, node.scrollWidth || 0);
-    });
-    saved.forEach(({ node, maxWidth, overflow }) => {
-      node.style.maxWidth = maxWidth;
-      node.style.overflow = overflow;
-    });
-    if (display && display.classList.contains("fleqn")) {
-      const prev = display.style.maxWidth;
-      display.style.maxWidth = "none";
-      w = Math.max(w, display.scrollWidth || 0);
-      display.style.maxWidth = prev;
-    }
-    return w;
-  }
+  if (isMultilineTex(texForEquationEl(el))) return;
 
-  const need = needWidth();
-  if (need <= avail + 0.5) {
-    el.classList.add("is-fitted");
-    return;
-  }
-  const target = Math.max(0, avail - 4);
+  const need = unconstrainedMathWidth(el);
+  if (need <= avail + 0.5) return;
 
   const basePx = parseFloat(window.getComputedStyle(katexEl).fontSize);
   if (!basePx) return;
+  const target = Math.max(0, avail - 2);
   let scale = target / need;
-  for (let i = 0; i < 4; i++) {
-    katexEl.style.fontSize = basePx * scale + "px";
-    const again = needWidth();
-    if (again <= target + 0.5) break;
-    scale *= target / again;
+  if (el.id !== "inspector-equation") {
+    scale = Math.max(MIN_CARD_EQ_PX / basePx, scale);
   }
-  if (needWidth() <= avail + 0.5) el.classList.add("is-fitted");
+  if (scale >= 0.999) return;
+  katexEl.style.fontSize = basePx * scale + "px";
 }
 
 function fitAllTypesetEquations() {
@@ -1003,6 +1017,24 @@ function getVisibleSubtree(node) {
   };
 }
 
+function neededCardWidthFor(cardEl) {
+  const eq = cardEl.querySelector(".card-equation.is-typeset");
+  if (!eq) return CARD_WIDTH;
+  const katexEl = eq.querySelector(".katex");
+  if (!katexEl) return CARD_WIDTH;
+  const natural = unconstrainedMathWidth(eq);
+  const avail = equationAvailWidth(eq);
+  const chrome = cardEl.offsetWidth - avail;
+  const tex = EQUATION_TEX[cardEl.dataset.nodeId] || "";
+  if (isMultilineTex(tex)) {
+    return Math.max(CARD_WIDTH, Math.ceil(natural + chrome + 4));
+  }
+  if (natural <= avail + 0.5) return CARD_WIDTH;
+  const basePx = parseFloat(window.getComputedStyle(katexEl).fontSize) || 16.875;
+  const widthAtMin = natural * (MIN_CARD_EQ_PX / basePx);
+  return Math.max(CARD_WIDTH, Math.ceil(widthAtMin + chrome + 4));
+}
+
 function measureAllVisibleNodes(subtree) {
   const tempContainer = document.createElement("div");
   tempContainer.style.position = "absolute";
@@ -1012,15 +1044,29 @@ function measureAllVisibleNodes(subtree) {
   tempContainer.style.top = "0";
   document.body.appendChild(tempContainer);
 
+  state.measuredWidths = new Map();
+  let colWidth = CARD_WIDTH;
   const queue = [subtree];
   while (queue.length > 0) {
     const current = queue.shift();
     const cardEl = buildCardElement(current.node, current.hasChildren, current.isExpanded, false);
     tempContainer.appendChild(cardEl);
-    const measuredHeight = Math.max(108, Math.ceil(cardEl.getBoundingClientRect().height));
-    state.measuredHeights.set(current.node.id, measuredHeight);
+    const needW = neededCardWidthFor(cardEl);
+    state.measuredWidths.set(current.node.id, needW);
+    if (needW > colWidth) colWidth = needW;
     current.visibleChildren.forEach((ch) => queue.push(ch));
   }
+
+  state.treeCardWidth = colWidth;
+
+  // Remeasure heights at the column width the layout will actually use.
+  tempContainer.querySelectorAll(".taxon-card").forEach((cardEl) => {
+    cardEl.style.width = `${colWidth}px`;
+    cardEl.style.minWidth = `${colWidth}px`;
+    cardEl.style.maxWidth = `${colWidth}px`;
+    const measuredHeight = Math.max(108, Math.ceil(cardEl.getBoundingClientRect().height));
+    state.measuredHeights.set(cardEl.dataset.nodeId, measuredHeight);
+  });
 
   document.body.removeChild(tempContainer);
 }
@@ -1028,7 +1074,8 @@ function measureAllVisibleNodes(subtree) {
 function computeTreeLayout(subtree, depth = 0, topOffset = 0) {
   const nodeId = subtree.node.id;
   const nodeHeight = state.measuredHeights.get(nodeId) || 116;
-  const x = depth * (CARD_WIDTH + HORIZONTAL_GAP);
+  const colW = treeCardWidth();
+  const x = depth * (colW + HORIZONTAL_GAP);
 
   if (subtree.visibleChildren.length === 0) {
     const pos = {
@@ -1037,7 +1084,7 @@ function computeTreeLayout(subtree, depth = 0, topOffset = 0) {
       isExpanded: subtree.isExpanded,
       x,
       y: topOffset,
-      width: CARD_WIDTH,
+      width: colW,
       height: nodeHeight,
       subtreeTop: topOffset,
       subtreeBottom: topOffset + nodeHeight
@@ -1061,7 +1108,7 @@ function computeTreeLayout(subtree, depth = 0, topOffset = 0) {
 
   childLayouts.forEach((childRes) => {
     state.layoutLinks.push({
-      parent: { node: subtree.node, x, y: centeredY, width: CARD_WIDTH, height: nodeHeight },
+      parent: { node: subtree.node, x, y: centeredY, width: colW, height: nodeHeight },
       child: childRes.pos
     });
   });
@@ -1072,7 +1119,7 @@ function computeTreeLayout(subtree, depth = 0, topOffset = 0) {
     isExpanded: subtree.isExpanded,
     x,
     y: centeredY,
-    width: CARD_WIDTH,
+    width: colW,
     height: nodeHeight,
     subtreeTop: Math.min(topOffset, centeredY),
     subtreeBottom: Math.max(childrenSpanBottom, centeredY + nodeHeight)
@@ -1089,9 +1136,10 @@ function buildCardElement(node, hasChildren, isExpanded, isInteractive = true) {
 
   const card = document.createElement("div");
   card.dataset.nodeId = node.id;
-  card.style.width = `${CARD_WIDTH}px`;
-  card.style.minWidth = `${CARD_WIDTH}px`;
-  card.style.maxWidth = `${CARD_WIDTH}px`;
+  const width = treeCardWidth();
+  card.style.width = `${width}px`;
+  card.style.minWidth = `${width}px`;
+  card.style.maxWidth = `${width}px`;
   card.className = "taxon-card selectable-text";
   card.classList.add(theme.group);
   if (hasChildren) card.classList.add("has-children");
@@ -1151,7 +1199,7 @@ function buildCardElement(node, hasChildren, isExpanded, isInteractive = true) {
 
   const eqBox = document.createElement("div");
   eqBox.className = "card-equation font-math";
-  renderEquation(eqBox, node, null, { display: true, fleqn: true });
+  renderEquation(eqBox, node, null, { display: true, fleqn: false });
   body.appendChild(eqBox);
 
   const figuresEl = document.createElement("div");

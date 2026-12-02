@@ -516,34 +516,46 @@ html, body {
     font-size: 1.35em;
     line-height: 1.5;
 }
+/* Never put scrollbars on tree cards or the inspector. One-line formulas
+   shrink to the box down to a readable minimum; taller formulas stay at
+   full size and the card grows if it has to. */
 .card-equation.is-typeset,
-#inspector-equation.is-typeset,
+#inspector-equation.is-typeset {
+    overflow: visible;
+    word-break: normal;
+}
+.card-equation.is-typeset .katex-display,
+#inspector-equation.is-typeset .katex-display {
+    margin: 0.2em 0;
+    max-width: none;
+    overflow: visible;
+}
+.card-equation.is-typeset .katex-html,
+#inspector-equation.is-typeset .katex-html {
+    white-space: nowrap;
+    max-width: none;
+    overflow: visible;
+}
 .print-eq.is-typeset {
     overflow-x: auto;
     overflow-y: hidden;
     -webkit-overflow-scrolling: touch;
 }
-.card-equation.is-typeset .katex-display,
-#inspector-equation.is-typeset .katex-display,
 .print-eq.is-typeset .katex-display {
     margin: 0.2em 0;
     max-width: 100%;
 }
-.card-equation.is-typeset .katex-html,
-#inspector-equation.is-typeset .katex-html,
 .print-eq.is-typeset .katex-html {
     white-space: nowrap;
     max-width: 100%;
 }
-.card-equation.is-typeset.is-fitted,
-#inspector-equation.is-typeset.is-fitted,
-.card-equation.is-typeset.is-fitted .katex-display,
-#inspector-equation.is-typeset.is-fitted .katex-display {
-    overflow-x: hidden;
-}
 #inspector-equation.is-typeset {
     font-size: 16px;
     text-align: center;
+    line-height: normal;
+    height: auto;
+    padding-top: 8px;
+    padding-bottom: 8px;
 }
 @media print {
     .print-eq.is-typeset,
