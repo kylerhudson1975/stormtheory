@@ -213,7 +213,7 @@
     ],
     "footnotes": [
       "The original French is chapter IV, “Le Hasard,” of Science et méthode (1908). The wording above is taken from Francis Maitland’s 1914 English translation, p. 68 of the Nelson edition. Poincaré’s point, which this phylum’s premise restates, is that the governing laws may be strictly deterministic and still yield extreme sensitivity to initial conditions.",
-      "Edward Lorenz’s 1963 paper on deterministic nonperiodic flow, and Mitchell Feigenbaum’s later period-doubling work, are central to this lineage but are not quoted here: those papers remain under copyright and are not available as legal free primary texts."
+      "Edward Lorenz’s 1963 paper on deterministic nonperiodic flow is quoted on the Lorenz Systems & Strange Attractors node. Mitchell Feigenbaum’s later period-doubling work is also central to this lineage, but is not quoted here."
     ],
     "sources": [
       {
@@ -257,7 +257,7 @@
     ],
     "footnotes": [
       "The original French appeared in Science et méthode (Paris: Flammarion, 1908), chapter IV, “Le Hasard.” The wording and the comma after the second “But” follow the 1914 Maitland/Nelson English edition, p. 68. The immediately following meteorology example is quoted on the Phylum 1b page.",
-      "Edward Lorenz (1963) and Mitchell Feigenbaum (1978) are named among this node’s figures, but their papers are still under copyright and are not quoted here."
+      "Edward Lorenz’s 1963 conclusion on the impossibility of precise very-long-range forecasting is quoted on the Lorenz Systems & Strange Attractors node. Mitchell Feigenbaum (1978) is also named among this node’s figures, but is not quoted here."
     ],
     "sources": [
       {
@@ -1277,7 +1277,7 @@
     ],
     "footnotes": [
       "The wording is that of the 1914 Maitland translation, now in the U.S. public domain. The sentence falls at the turn of pp. 67–68 and immediately precedes the longer passage on approximate initial data already quoted on the Poincaré / sensitive-dependence node of Kingdom 1. It is the same doctrine this phylum records: a fully deterministic law can still yield apparently chancy, unpredictable behaviour because trajectories diverge from arbitrarily small differences in the initial conditions (the node’s δx(t) ≈ δx(0) e^(λt) for λ > 0).",
-      "Edward Lorenz’s 1963 Journal of the Atmospheric Sciences paper and Mitchell Feigenbaum’s period-doubling papers remain under copyright and are not quoted; they are cited on the nodes below. Stephen Smale, also named here, is likewise not quoted in this batch."
+      "Edward Lorenz’s 1963 conclusion on the impossibility of precise very-long-range forecasting is quoted on the Lorenz Systems & Strange Attractors node. Mitchell Feigenbaum’s period-doubling papers remain under copyright and are not quoted; they are cited on the node below. Stephen Smale, also named here, is likewise not quoted in this batch."
     ],
     "sources": [
       {
@@ -1291,10 +1291,15 @@
     ]
   },
   "fw-5c-1": {
-    "quotes": [],
+    "quotes": [
+      {
+        "text": "When our results concerning the instability of nonperiodic flow are applied to the atmosphere, which is ostensibly nonperiodic, they indicate that prediction of the sufficiently distant future is impossible by any method, unless the present conditions are known exactly. In view of the inevitable inaccuracy and incompleteness of weather observations, precise very-long-range forecasting would seem to be non-existent.",
+        "cite": "Edward N. Lorenz, “Deterministic Nonperiodic Flow,” Journal of the Atmospheric Sciences 20, no. 2 (March 1963): 130–141, at p. 141."
+      }
+    ],
     "footnotes": [
-      "No legally free, verifiable extract from Edward Lorenz, David Ruelle, or Floris Takens was included in this batch. Lorenz’s seminal paper, “Deterministic Nonperiodic Flow,” Journal of the Atmospheric Sciences 20 (1963): 130–141, remains under copyright, as do Ruelle and Takens, “On the Nature of Turbulence,” Communications in Mathematical Physics 20 (1971): 167–192.",
-      "The system written on this node, ẋ = σ(y − x), ẏ = x(ρ − z) − y, ż = xy − βz, is the three-variable model Lorenz introduced in that 1963 paper, whose bounded aperiodic trajectories on a fractal attractor are the standard illustration of the butterfly effect. The deterministic sensitive dependence that this framework exemplifies is quoted, from Poincaré, on the parent Deterministic Chaos node."
+      "The quotation is from p. 141 of Lorenz, “Deterministic Nonperiodic Flow,” Journal of the Atmospheric Sciences 20, no. 2 (March 1963): 130–141, in the journal’s wording (nonperiodic without a hyphen; very-long-range and non-existent hyphenated). Wording was checked against the page images of the Journal of the Atmospheric Sciences printing (printed page 141). A short passage is quoted from a work that remains under copyright. The three-variable system written on this node, ẋ = σ(y − x), ẏ = x(ρ − z) − y, ż = xy − βz, is the convection model Lorenz introduced in that paper, whose bounded aperiodic trajectories on a fractal attractor are the standard illustration of the butterfly effect.",
+      "David Ruelle and Floris Takens, also named on this node, are not quoted in this batch; “On the Nature of Turbulence,” Communications in Mathematical Physics 20 (1971): 167–192, remains under copyright. The deterministic sensitive dependence that this framework exemplifies is quoted, from Poincaré, on the parent Deterministic Chaos node."
     ],
     "sources": [
       {
