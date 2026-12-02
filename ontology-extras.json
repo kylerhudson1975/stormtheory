@@ -2140,11 +2140,102 @@
       {
         "text": "Here ω is the entropy production of the driven system measured over some time interval, P_F(ω) is the probability distribution of this entropy production, and P_R(ω) is the probability distribution of the entropy production when the system is driven in a time-reversed manner.",
         "cite": "Crooks, arXiv:cond-mat/9901352v4, p. 1, following Eq. (2)."
+      },
+      {
+        "text": "For stochastic nonequilibrium dynamics like a Langevin equation for a colloidal particle or a master equation for discrete states, entropy production along a single trajectory is studied. It involves both genuine particle entropy and entropy production in the surrounding medium. The integrated sum of both {{math}} is shown to obey a fluctuation theorem {{math}} for arbitrary initial conditions and arbitrary time-dependent driving over a finite time interval.",
+        "cite": "Udo Seifert, “Entropy Production along a Stochastic Trajectory and an Integral Fluctuation Theorem,” Physical Review Letters 95, 040602 (2005), at p. 040602-1.",
+        "tex": [
+          {
+            "tex": "\\Delta s_{\\mathrm{tot}}",
+            "display": false
+          },
+          {
+            "tex": "\\langle\\exp[-\\Delta s_{\\mathrm{tot}}]\\rangle=1",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "The purpose of this Letter is to show that consequent adaption of a previously introduced stochastic entropy [11,18] to the trajectory of a colloidal particle together with the present original discussion of its equation of motion yields a consistent interpretation of entropy production along a single stochastic trajectory. Moreover, it leads to a lucid and concise identification of boundary terms in fluctuation relations. In fact, we show for arbitrary time-dependent driving that the total entropy production obeys an integral fluctuation theorem which is related to but different from Jarzynski’s nonequilibrium work relation [19].",
+        "cite": "Seifert, “Entropy Production along a Stochastic Trajectory and an Integral Fluctuation Theorem,” at p. 040602-1."
+      },
+      {
+        "text": "The common definition of a nonequilibrium Gibbs entropy\n{{math}}\nsuggests to define a trajectory-dependent entropy for the particle (or “system”)\n{{math}}\nwhere the probability {{math}} obtained by solving the Fokker-Planck equation is evaluated along the stochastic trajectory {{math}}.",
+        "cite": "Seifert, “Entropy Production along a Stochastic Trajectory and an Integral Fluctuation Theorem,” at p. 040602-1.",
+        "tex": [
+          {
+            "tex": "S(\\tau)\\equiv-\\int dx\\,p(x,\\tau)\\ln p(x,\\tau)\\equiv\\langle s(\\tau)\\rangle\\tag{4}",
+            "display": true
+          },
+          {
+            "tex": "s(\\tau)=-\\ln p\\bigl(x(\\tau),\\tau\\bigr),\\tag{5}",
+            "display": true
+          },
+          {
+            "tex": "p(x,\\tau)",
+            "display": false
+          },
+          {
+            "tex": "x(\\tau)",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "First, for {{math}} which is the solution of the Fokker-Planck equation for the given initial distribution {{math}}, the definition (5) implies that the last term in (16) becomes the entropy change of the particle {{math}} along the trajectory. Hence (17) implies the integral fluctuation theorem\n{{math}}\nwhich is our second main result. This integral theorem for {{math}} is truly universal since it holds for any kind of initial condition (not only for {{math}}), any time dependence of force and potential, with (for {{math}}) and without (for {{math}}) detailed balance at fixed {{math}}, and any length of trajectory {{math}} without the need for waiting for relaxation.",
+        "cite": "Seifert, “Entropy Production along a Stochastic Trajectory and an Integral Fluctuation Theorem,” at p. 040602-3.",
+        "tex": [
+          {
+            "tex": "p_{1}(x_{t})=p(x,t)",
+            "display": false
+          },
+          {
+            "tex": "p_{0}(x_{0})",
+            "display": false
+          },
+          {
+            "tex": "\\Delta s",
+            "display": false
+          },
+          {
+            "tex": "\\langle e^{-\\Delta s_{\\mathrm{tot}}}\\rangle=1,\\tag{18}",
+            "display": true
+          },
+          {
+            "tex": "\\Delta s_{\\mathrm{tot}}",
+            "display": false
+          },
+          {
+            "tex": "p_{0}(x_{0})=p^{s}(x_{0},\\lambda_{0})",
+            "display": false
+          },
+          {
+            "tex": "f=0",
+            "display": false
+          },
+          {
+            "tex": "f\\neq 0",
+            "display": false
+          },
+          {
+            "tex": "\\lambda",
+            "display": false
+          },
+          {
+            "tex": "t",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "{{em}}Summarizing perspective.{{/em}}—We have expressed the entropy production along a single stochastic trajectory as a sum of an entropy production of the system and of the medium both for a colloidal particle and for general stochastic dynamics obeying a master equation. The total entropy production obeys an integral fluctuation theorem",
+        "cite": "Seifert, “Entropy Production along a Stochastic Trajectory and an Integral Fluctuation Theorem,” at p. 040602-4."
       }
     ],
     "footnotes": [
       "The wording is that of the author-posted arXiv preprint (v4, 29 July 1999), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. The first quoted sentence ends with a colon, after which Crooks displays Eq. (2): P_F(+ω) / P_R(−ω) = e^{+ω}, with roman subscripts F and R. ω is the entropy production along a trajectory (already scaled so that the right-hand side is e^{+ω}); that is the relation written on this node as P(+ΔS) / P(−ΔS) = e^(ΔS/k_B). The second quoted sentence immediately follows the displayed equation. The current arXiv PDF carries a typesetter date of 26 November 2024 at the head of the first page; the text quoted is that of v4 (29 July 1999).",
-      "Christopher Jarzynski’s nonequilibrium work equality, which Crooks uses in the same paper, is quoted on the parent Non-Equilibrium Statistical Physics node. Udo Seifert, also named here, is not quoted in this batch; later author-posted arXiv reviews of his on stochastic thermodynamics exist but are left unused."
+      "Christopher Jarzynski’s nonequilibrium work equality, which Crooks uses in the same paper, is quoted on the parent Non-Equilibrium Statistical Physics node. Udo Seifert’s “Entropy Production along a Stochastic Trajectory and an Integral Fluctuation Theorem,” Physical Review Letters 95, 040602 (2005), is now quoted below. A short passage is quoted from a work that remains under copyright. His later 2012 Reports on Progress in Physics review is not quoted.",
+      "The five Seifert passages are from “Entropy Production along a Stochastic Trajectory and an Integral Fluctuation Theorem,” Physical Review Letters 95, 040602 (2005), received 29 March 2005 and published 20 July 2005, pages 040602-1 to 040602-4. The first is the abstract on p. 040602-1, including ⟨exp[−Δs_tot]⟩ = 1; tot is a roman subscript on italic s, and the average is in angle brackets. The second is the purpose paragraph on that page; “adaption” is kept as printed, not “adaptation,” and typographic apostrophe is used in Jarzynski’s. The third is the trajectory-entropy definition (5), s(τ) = −ln p(x(τ), τ), introduced from the nonequilibrium Gibbs entropy (4), “for the particle (or “system”),” together with the following sentence that the probability is evaluated along the trajectory; “trajectory-dependent,” “nonequilibrium,” and “Fokker-Planck” are as printed, and “system” is in typographic quotes. The fourth is the integral fluctuation theorem (18), ⟨e^{−Δs_tot}⟩ = 1, “which is our second main result,” with the following sentence on its universality. The fifth is the closer on p. 040602-4; “Summarizing perspective.” is italic, including the period, and is followed by an em-dash. That last sentence, “The total entropy production obeys an integral fluctuation theorem,” is the last visible line of the body, at the foot of the left column; no further words, and no period, are visible before the page number. Wording was checked against the page images of Kyle’s scan of the 2005 Physical Review Letters printing."
     ],
     "sources": [
       {
@@ -2367,12 +2458,33 @@
       {
         "text": "Gravity is explained as an entropic force caused by changes in the information associated with the positions of material bodies. A relativistic generalization of the presented arguments directly leads to the Einstein equations.",
         "cite": "Erik Verlinde, “On the Origin of Gravity and the Laws of Newton,” arXiv:1001.0785v1, 6 January 2010, abstract."
+      },
+      {
+        "text": "Thus decoherence is caused by the interaction in which the environment in effect monitors certain observables of the system, destroying coherence between the {{em}}pointer states{{/em}} corresponding to their eigenvalues. This leads to environment-induced superselection or {{em}}einselection{{/em}}, a quantum process associated with selective loss of information. Einselected pointer states are stable. They can retain correlations with the rest of the universe in spite of the environment. Einselection enforces classicality by imposing an effective ban on the vast majority of the Hilbert space, eliminating especially the flagrantly nonlocal “Schrödinger-cat states.” The classical structure of phase space emerges from the quantum Hilbert space in the appropriate macroscopic limit. Combination of einselection with dynamics leads to the idealizations of a point and of a classical trajectory. In measurements, einselection replaces quantum entanglement between the apparatus and the measured system with the classical correlation. Only the preferred pointer observable of the apparatus can store information that has predictive power. When the measured quantum system is microscopic and isolated, this restriction on the predictive utility of its correlations with the macroscopic apparatus results in the effective “collapse of the wave packet.”",
+        "cite": "Wojciech Hubert Zurek, “Decoherence, einselection, and the quantum origins of the classical,” Reviews of Modern Physics 75, no. 3 (July 2003): 715–775, at p. 715."
+      },
+      {
+        "text": "The manner in which states of some quantum systems become effectively classical is of great significance for the foundations of quantum physics, as well as for problems of practical interest such as quantum engineering. In the past two decades it has become increasingly clear that many (perhaps all) of the symptoms of classicality can be induced in quantum systems by their environments.\n…\nThe existential interpretation implied by einselection regards observers as open quantum systems, distinguished only by their ability to acquire, store, and process information. Spreading of the correlations with the effectively classical pointer states throughout the environment allows one to understand “classical reality” as a property based on the relatively objective existence of the einselected states. Effectively classical pointer states can be “found out” without being re-prepared, e.g, by intercepting the information already present in the environment. The redundancy of the records of pointer states in the environment (which can be thought of as their “fitness” in the Darwinian sense) is a measure of their classicality. A new symmetry appears in this setting. Environment-assisted invariance or {{em}}envariance{{/em}} sheds new light on the nature of ignorance of the state of the system due to quantum correlations with the environment and leads to Born’s rules and to reduced density matrices, ultimately justifying basic principles of the program of decoherence and einselection.",
+        "cite": "Zurek, “Decoherence, einselection, and the quantum origins of the classical,” at p. 715."
+      },
+      {
+        "text": "A. The problem: Hilbert space is big\nThe interpretation problem stems from the vastness of Hilbert space, which, by the principle of superposition, admits arbitrary linear combinations of any states as a possible quantum state. This law, thoroughly tested in the microscopic domain, bears consequences that defy classical intuition: It appears to imply that the familiar classical states should be an exceedingly rare exception. And, naively, one may guess that the superposition principle should always apply literally: Everything is ultimately made out of quantum “stuff.” Therefore there is no {{em}}a priori{{/em}} reason for macroscopic objects to have definite position or momentum. As Einstein noted, localization with respect to macrocoordinates is not just independent of, but incompatible with, quantum theory. How, then, can one establish a correspondence between the quantum and the familiar classical reality?",
+        "cite": "Zurek, “Decoherence, einselection, and the quantum origins of the classical,” at p. 716."
+      },
+      {
+        "text": "B. Decoherence and einselection\nEnvironment can destroy coherence between the states of a quantum system. This is {{em}}decoherence{{/em}}. According to quantum theory, every superposition of quantum states is a legal quantum state. This egalitarian quantum principle of superposition applies in isolated systems. However, not all quantum superpositions are treated equally by decoherence. Interaction with the environment will typically single out a preferred set of states. These {{em}}pointer states{{/em}} remain untouched in spite of the environment, while their superpositions lose phase coherence and decohere. Their name—pointer states—originates from the context of quantum measurements, where they were originally introduced (Zurek, 1981). They are the preferred states of the pointer of the apparatus. They are stable and, hence, retain a faithful record of and remain correlated with the outcome of the measurement in spite of decoherence.\n{{em}}Einselection{{/em}} is this decoherence-imposed selection of the preferred set of pointer states that remain stable in the presence of the environment. As we shall see, einselected pointer states turn out to have many classical properties. {{em}}Einselection{{/em}} is an accepted nickname for environment-induced superselection (Zurek, 1982).\nDecoherence and einselection are two complementary views of the consequences of the same process of environmental monitoring. Decoherence is the destruction of quantum coherence between preferred states associated with the observables monitored by the environment. Einselection is its consequence—the {{em}}de facto{{/em}} exclusion of all but a small set, a {{em}}classical domain{{/em}} consisting of pointer states—from within a much larger Hilbert space. Einselected states are distinguished by their resilience—stability in spite of the monitoring environment.",
+        "cite": "Zurek, “Decoherence, einselection, and the quantum origins of the classical,” at p. 717."
+      },
+      {
+        "text": "2. Many-worlds interpretation\nThe approach proposed by Everett (1957a, 1957b) and elucidated by Wheeler (1957), DeWitt (1970), and others (see Zeh, 1970, 1973; DeWitt and Graham, 1973; Geroch, 1984; Deutsch, 1985, 1997; Deutsch {{em}}et al.{{/em}}, 2001) was to enlarge the quantum domain. Everything is now represented by a unitarily evolving state vector, a gigantic superposition splitting to accommodate all the alternatives consistent with the initial conditions. This is the essence of the many-worlds interpretation (MWI). It does not suffer from the dual nature of the Copenhagen interpretation. However, it also does not explain the emergence of classical reality.\nThe difficulty many have in accepting the many-worlds interpretation stems from its violation of the intuitively obvious “conservation law”—that there is just one universe, the one we perceive. But even after this question is dealt with, many a convert from the Copenhagen interpretation (which claims the allegiance of a majority of physicists) to the many-worlds interpretation (which has steadily gained popularity; see Tegmark and Wheeler, 2001, for an assessment) eventually realizes that the original many-worlds interpretation does not address the preferred-basis question posed by Einstein (see footnote 1) (see Bell, 1981, 1987; Wheeler, 1983; Stein, 1984; Kent, 1990, for critical assessments of the many-worlds interpretation). And as long as it is unclear what singles out preferred states, perception of a unique outcome of a measurement and, hence, of a single universe cannot be explained either.\nIn essence, the many-worlds interpretation does not address, but only postpones, the key question. The quantum-classical boundary is pushed all the way towards the observer, right against the border between the material universe and the consciousness, leaving it at a very uncomfortable place to do physics. The many-worlds interpretation is incomplete: it does not explain what is effectively classical and why. Nevertheless, it was a crucial conceptual breakthrough. Everett reinstated quantum mechanics as a basic tool in the search for its interpretation.",
+        "cite": "Zurek, “Decoherence, einselection, and the quantum origins of the classical,” at p. 717."
       }
     ],
     "footnotes": [
       "The first two quotations are from Sorkin’s author-posted Valdivia lecture notes (v1, 1 September 2003), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. In the second sentence the words “gains,” “by counting,” and the “and” before “volume information” are italic in the preprint. The typographic quotation marks around “volume” follow the preprint. The current arXiv PDF carries a typesetter date of 26 November 2024 on the first page; the text quoted is that of v1 (1 September 2003).",
       "The third quotation is from Verlinde’s author-posted preprint (v1, 6 January 2010), used here under the arXiv nonexclusive distribution license 1.0. A short passage is quoted from a work that remains under copyright. It is taken from the abstract; the preceding abstract sentence states that Newton’s law of gravitation arises “naturally and unavoidably in a theory in which space is emergent through a holographic scenario.”",
-      "Ted Jacobson’s derivation of the Einstein equation from δQ = TdS is quoted on the Thermodynamic & Entropic Gravity node. Edward Nelson’s 1966 Physical Review paper on stochastic mechanics is now quoted on the Nelson & Parisi–Wu node. Wojciech Zurek’s work on decoherence and einselection, named on this kingdom, remains under copyright and is not quoted in this batch."
+      "Ted Jacobson’s derivation of the Einstein equation from δQ = TdS is quoted on the Thermodynamic & Entropic Gravity node. Edward Nelson’s 1966 Physical Review paper on stochastic mechanics is now quoted on the Nelson & Parisi–Wu node. Wojciech Zurek’s “Decoherence, einselection, and the quantum origins of the classical,” Reviews of Modern Physics 75 (2003): 715–775, is now quoted below. A short passage is quoted from a work that remains under copyright.",
+      "The five Zurek passages are from “Decoherence, einselection, and the quantum origins of the classical,” Reviews of Modern Physics 75, no. 3 (July 2003): 715–775, published 22 May 2003. The first is from the p. 715 abstract, from “Thus decoherence is caused” through the effective “collapse of the wave packet.” “pointer states” and “einselection” are italic at first use; typographic quotation marks enclose “Schrödinger-cat states.” and “collapse of the wave packet.”, with the period inside each pair, and Schrödinger is spelled with an umlaut. The second is the rest of that abstract: the opening sentences, then, after an ellipsis marking the already-quoted middle, the existential interpretation through italic envariance. “re-prepared” is hyphenated; “e.g,” is printed with a comma and no period after g; typographic quotes enclose “classical reality,” “found out,” and “fitness.” The third is §I.A on p. 716, “The problem: Hilbert space is big”; “a priori” is italic, “stuff.” has typographic quotes with the period inside, and the superscript after “Einstein noted” is omitted. The fourth is §I.B on p. 717, through the complementary-views paragraph; “decoherence,” “pointer states,” “Einselection,” “de facto,” and “classical domain” are italic as printed, and the em-dashes around “pointer states” and around the classical-domain phrase are kept. The fifth is §I.A.2 on p. 717, the many-worlds paragraphs through Everett’s “crucial conceptual breakthrough”; “et al.” is italic, typographic quotes and an em-dash enclose “conservation law,” “preferred-basis” and “quantum-classical” are hyphenated, the parenthetical “see footnote 1” is kept, and the superscript 2 after “either” is omitted. After the colon, “it does not explain” is lowercase, as printed. Wording was checked against the page images of Kyle’s scan of the 2003 Reviews of Modern Physics printing."
     ],
     "sources": [
       {
@@ -2478,7 +2590,7 @@
     ],
     "footnotes": [
       "The wording is that of Jacobson’s author-posted preprint (v2, 6 June 1995), used here under the assumed 1991–2003 arXiv distribution license. A short passage is quoted from a work that remains under copyright. It states the thermodynamic side of this phylum: gravitational field equations as an equilibrium relation. Jacobson’s abstract, which identifies that relation as an equation of state, is quoted on the Thermodynamic & Entropic Gravity node.",
-      "Edward Nelson’s “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150 (1966): 1079–1085, is now quoted on the Nelson & Parisi–Wu node. No legally free, verifiable extract from Giorgio Parisi or Yongshi Wu was included. Parisi and Wu, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24 (1981): 483–496, remains under copyright, and no author-posted arXiv copy was found. The node equation ∂ϕ(x, τ)/∂τ = −δS[ϕ]/δϕ(x, τ) + η(x, τ) is the Langevin equation of Parisi–Wu stochastic quantization in a fictitious time τ. Parisi’s 2021 Nobel lecture does not discuss stochastic quantization (he lists it among topics omitted from the lecture) and is not quoted here."
+      "Edward Nelson’s “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150 (1966): 1079–1085, is now quoted on the Nelson & Parisi–Wu node. Parisi and Wu, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24 (1981): 483–496, is now quoted on the Nelson & Parisi–Wu node. The node equation ∂ϕ(x, τ)/∂τ = −δS[ϕ]/δϕ(x, τ) + η(x, τ) is the Langevin equation of Parisi–Wu stochastic quantization in a fictitious time τ. Parisi’s 2021 Nobel lecture does not discuss stochastic quantization (he lists it among topics omitted from the lecture) and is not quoted here."
     ],
     "sources": [
       {
@@ -2556,12 +2668,43 @@
       {
         "text": "Our aim has been to show how close it is to classical theories of Brownian motion and Newtonian mechanics, and how the Schrödinger equation might have been discovered from this point of view.\n…\nOnly a very small part of the subject matter of quantum mechanics has been discussed here. Relativity, spin, statistics of identical particles, and systems of infinitely many degrees of freedom have all been ignored. Consequently, no firm conclusions can be drawn. However, it appears that the phenomena which first led to the abandonment of classical physics admit a simple classical interpretation which is only in a limited sense equivalent to quantum mechanics.",
         "cite": "Nelson, “Derivation of the Schrödinger Equation from Newtonian Mechanics,” at p. 1085."
+      },
+      {
+        "text": "The aim of our work is to construct a new perturbation theory for continuum gauge theories without introducing a gauge fixing. The quantization method we propose has the advantage of working also in the non-perturbative region independently of the Gribov ambiguity. Moreover, we think that it is better to respect as far as possible the symmetry of the problem at all stages in the computation.",
+        "cite": "G. Parisi and Wu Yongshi, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24, no. 4 (April 1981): 483–496, at p. 483."
+      },
+      {
+        "text": "We propose to formulate the perturbative expansion for field theory starting from the Langevin equation which describes the approach to equilibrium. We show that this formulation can be applied to gauge theories to compute gauge invariant quantities without fixing the gauge. A very simple example is worked out in detail. We also discuss the speed of approaching to equilibrium of the solution of the Langevin equation in the framework of perturbation theory.",
+        "cite": "Parisi and Wu, “Perturbation Theory without Gauge Fixing,” at p. 483."
+      },
+      {
+        "text": "Our approach is based on the Langevin equation of non-equilibrium statistical mechanics.\n…\nThe simplest equation we can write is the so-called Langevin equation,\n{{math}}\nwhere {{math}} are Gaussian random variables:\n{{math}}",
+        "cite": "Parisi and Wu, “Perturbation Theory without Gauge Fixing,” at p. 484.",
+        "tex": [
+          {
+            "tex": "\\dfrac{\\partial\\phi(x,t)}{\\partial t}=-\\dfrac{\\delta V}{\\delta\\phi(x,t)}+\\eta(x,t)\\tag{2.2}",
+            "display": true
+          },
+          {
+            "tex": "\\eta(x,t)",
+            "display": false
+          },
+          {
+            "tex": "\\langle\\eta(x,t)\\rangle=0,",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "We note that the equality between the Green functions of a field theory and the equal-time stochastic correlation functions of the Langevin equation can be the starting point of a reformulation of field theory using a different language. In this paper, we show that this formulation may be useful to construct a perturbative expansion for systems for which a nonlinear transformation is needed in the conventional approach to obtain the correct results. It is possible that the same technique can be of a wider application. Indeed, the Langevin equation (or its discretized version, the Monte Carlo procedure) is a really constructive approach to field theory in the sense that it can be used as a practical starting point for computer simulations.",
+        "cite": "Parisi and Wu, “Perturbation Theory without Gauge Fixing,” at p. 496."
       }
     ],
     "footnotes": [
-      "Edward Nelson’s “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150 (1966): 1079–1085, is now quoted below. A short passage is quoted from a work that remains under copyright. His later books Dynamical Theories of Brownian Motion (Princeton University Press, 1967) and Quantum Fluctuations (Princeton University Press, 1985) are not quoted. No legally free, verifiable extract from Giorgio Parisi or Yongshi Wu was included. Parisi and Wu, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24 (1981): 483–496, which introduces stochastic quantization, remains under copyright, and no author-posted arXiv copy was found.",
+      "Edward Nelson’s “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150 (1966): 1079–1085, is now quoted below. A short passage is quoted from a work that remains under copyright. His later books Dynamical Theories of Brownian Motion (Princeton University Press, 1967) and Quantum Fluctuations (Princeton University Press, 1985) are not quoted. Parisi and Wu, “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24 (1981): 483–496, which introduces stochastic quantization, is now quoted below. A short passage is quoted from a work that remains under copyright.",
       "The node equation dXₜ = b(Xₜ, t) dt + √(ℏ/m) dWₜ is the Itô form of Nelson’s conservative Markovian diffusion in configuration space, from which, under his dynamical assumptions, the Schrödinger equation is recovered. The Parisi–Wu Langevin equation in a fictitious time, which is this phylum’s displayed equation, is a related but distinct stochastic-quantization scheme for Euclidean field theory.",
-      "The four Nelson passages are from “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150, no. 4 (1966): 1079–1085, received 21 April 1966 and revised 21 June 1966. The first is the opening of §I on p. 1079; the journal’s drop-cap “WE” is set here as “We.” The second is the full abstract on that page, with diffusion coefficient ħ/2m and Newton’s law F=ma; F and a are bold, as printed, and Ornstein-Uhlenbeck is hyphenated. The third is the “basic assumption” paragraph on p. 1079, ending at the requirement of no friction in order to preserve Galilean covariance. The fourth is from the Discussion on p. 1085: the sentence stating the paper’s aim, then, after an omitted paragraph on Fürth and Comisar (ellipsis), the paper’s closing paragraph, that the phenomena which first led to the abandonment of classical physics admit a simple classical interpretation “only in a limited sense equivalent to quantum mechanics.” Schrödinger is spelled with an umlaut throughout, as printed. Wording was checked against the page images of Kyle’s scan of the 1966 Physical Review printing."
+      "The four Nelson passages are from “Derivation of the Schrödinger Equation from Newtonian Mechanics,” Physical Review 150, no. 4 (1966): 1079–1085, received 21 April 1966 and revised 21 June 1966. The first is the opening of §I on p. 1079; the journal’s drop-cap “WE” is set here as “We.” The second is the full abstract on that page, with diffusion coefficient ħ/2m and Newton’s law F=ma; F and a are bold, as printed, and Ornstein-Uhlenbeck is hyphenated. The third is the “basic assumption” paragraph on p. 1079, ending at the requirement of no friction in order to preserve Galilean covariance. The fourth is from the Discussion on p. 1085: the sentence stating the paper’s aim, then, after an omitted paragraph on Fürth and Comisar (ellipsis), the paper’s closing paragraph, that the phenomena which first led to the abandonment of classical physics admit a simple classical interpretation “only in a limited sense equivalent to quantum mechanics.” Schrödinger is spelled with an umlaut throughout, as printed. Wording was checked against the page images of Kyle’s scan of the 1966 Physical Review printing.",
+      "The four Parisi–Wu passages are from “Perturbation Theory without Gauge Fixing,” Scientia Sinica 24, no. 4 (April 1981): 483–496, received 7 July 1980. Kyle’s file is an LNF-81/17 reprint whose wrapper title reads PERTURBATIVE THEORY WITHOUT GAUGE FIXING; the journal pages themselves, which begin on the second leaf and run 483–496, print the title as PERTURBATION THEORY WITHOUT GAUGE FIXING, and that journal title is the one cited. The authors appear as G. PARISI and WU YONGSHI (吴泳时). The first passage is the aim paragraph on p. 483; “non-perturbative” is hyphenated there. The second is the abstract on the same page; “the speed of approaching to equilibrium” and “gauge invariant” (unhyphenated) are kept as printed. The third is from p. 484: the opening sentence on the Langevin equation of non-equilibrium statistical mechanics, then, after an omitted stretch (ellipsis), the so-called Langevin equation (2.2), ∂φ(x,t)/∂t = −δV/δφ(x,t) + η(x,t), and ⟨η(x,t)⟩ = 0. The superscripts after “mechanics” and “equation” are omitted. The fourth is the last paragraph of VII. CONCLUSIONS on p. 496, through the Monte Carlo closer; “equal-time” is hyphenated. Wording was checked against the page images of Kyle’s scan of the 1981 Scientia Sinica pages."
     ],
     "sources": [
       {
