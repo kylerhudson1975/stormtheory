@@ -24,7 +24,7 @@
     </script>
     
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,700;1,400&amp;display=swap');
        
         * { margin: 0; padding: 0; box-sizing: border-box; }
        
@@ -195,6 +195,90 @@
             outline: none;
         }
 
+
+        /* QUOTES - Google AI Overview, and William James's reply */
+        .quotes {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 30px 6% 70px;
+            text-align: center;
+        }
+
+        .quotes-rule {
+            width: 56px;
+            height: 1px;
+            margin: 0 auto 52px;
+            background: #333;
+            border: 0;
+        }
+
+        .quote {
+            margin: 0;
+        }
+
+        .quote + .quote {
+            margin-top: 54px;
+        }
+
+        .quote-label {
+            font-family: 'Inter', system-ui, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            opacity: 0.55;
+            margin-bottom: 18px;
+        }
+
+        .quote blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-weight: 400;
+            font-size: clamp(1.3rem, 2.6vw, 1.75rem);
+            line-height: 1.5;
+            letter-spacing: -0.2px;
+            text-wrap: balance;
+        }
+
+        .quote-ai blockquote p {
+            opacity: 0.9;
+        }
+
+        .quote-cite {
+            font-family: 'Inter', system-ui, sans-serif;
+            font-size: 0.9rem;
+            line-height: 1.55;
+            opacity: 0.6;
+            margin-top: 18px;
+        }
+
+        .quote-cite a {
+            color: inherit;
+            text-decoration: none;
+            border-bottom: 1px solid #444;
+            padding-bottom: 1px;
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .quote-cite a:hover,
+        .quote-cite a:focus-visible {
+            color: #ffffff;
+            border-bottom-color: #ffffff;
+            outline: none;
+        }
+
+        .quote-reply {
+            font-family: 'Inter', system-ui, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            opacity: 0.55;
+            margin: 54px 0 22px;
+        }
+
+        .quote-reply + .quote { margin-top: 0; }
+
         @media (max-width: 1200px) {
             .hero {
                 grid-template-columns: 1fr 1fr;
@@ -209,6 +293,13 @@
                 padding: 35px 5%;
             }
             .second-cover-small, .first-cover { max-width: 340px; }
+        }
+
+        @media (max-width: 600px) {
+            .quotes { padding: 10px 7% 56px; }
+            .quotes-rule { margin-bottom: 40px; }
+            .quote + .quote { margin-top: 44px; }
+            .quote-cite { font-size: 0.85rem; }
         }
     </style>
 </head>
@@ -262,7 +353,34 @@
         </div>
         
     </section>
-    
+
+    <section class="quotes" aria-label="Two quotations">
+        <hr class="quotes-rule">
+
+        <figure class="quote quote-ai">
+            <p class="quote-label">What Google’s AI says</p>
+            <blockquote>
+                <p>“Independent, non-peer-reviewed work rather than an established theory in academic physics.”</p>
+            </blockquote>
+            <figcaption class="quote-cite">Google Search AI Overview, captured December 2026</figcaption>
+        </figure>
+
+        <p class="quote-reply">William James replied in 1903</p>
+
+        <figure class="quote quote-james">
+            <blockquote cite="https://archive.org/details/harvardmonthlyv03univgoog">
+                <p>“America is thus as a nation rapidly drifting towards a state of things in which no man of science or letters will be accounted respectable unless some kind of badge or diploma is stamped upon him, and in which bare personality will be a mark of outcast estate.”</p>
+            </blockquote>
+            <figcaption class="quote-cite">
+                William James, “The Ph.D. Octopus,” <cite>The Harvard Monthly</cite>, vol. 36, March 1903;
+                reprinted in <cite>Memories and Studies</cite> (1911).<br>
+                <a href="https://archive.org/details/harvardmonthlyv03univgoog" target="_blank" rel="noopener">Original printing</a>
+                &nbsp;·&nbsp;
+                <a href="https://www.gutenberg.org/ebooks/20768" target="_blank" rel="noopener">Read the essay</a>
+            </figcaption>
+        </figure>
+    </section>
+
     <div class="footer">
         by Kyle R. Hudson • stormtheory.io • March 2026
     </div>
