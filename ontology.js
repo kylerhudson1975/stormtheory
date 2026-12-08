@@ -1262,6 +1262,8 @@ function selectNode(id, options = {}) {
     if (card) card.focus({ preventScroll: true });
   }
   if (options.zoom) revealNode(id, options.zoom, options);
+  urlNodeId = id;
+  scheduleSaveView();
 }
 
 function toggleNode(id, options = {}) {
@@ -1271,6 +1273,8 @@ function toggleNode(id, options = {}) {
   renderTaxonomy();
   renderMobileOutline();
   if (options.reveal) revealNode(id, options.reveal, options);
+  urlNodeId = id;
+  scheduleSaveView();
 }
 
 function renderConnectors(minX, minY, totalWidth, totalHeight) {
@@ -1353,6 +1357,11 @@ const PAN_CLICK_THRESHOLD = 8;
 
 let zoomAnim = null;
 let pointerGesture = null;
+let viewTarget = null;      // where an in-flight zoom animation is heading
+let urlNodeId = null;       // node mirrored in the URL hash (null = whole-tree view)
+let viewHistoryReady = false;
+let viewRestoring = false;
+let viewSaveTimer = null;
 
 function clampScale(value) {
   return Math.min(MAX_SCALE, Math.max(MIN_SCALE, value));
@@ -1365,11 +1374,13 @@ function easeInOutCubic(t) {
 function cancelZoomAnim() {
   if (zoomAnim && zoomAnim.raf) cancelAnimationFrame(zoomAnim.raf);
   zoomAnim = null;
+  viewTarget = null;
 }
 
 function applyTransform() {
   worldEl.style.transform = `translate(${state.panX}px, ${state.panY}px) scale(${state.scale})`;
   zoomReadoutEl.textContent = `${Math.round(state.scale * 100)}%`;
+  scheduleSaveView();
 }
 
 function animateTo(targetScale, targetPanX, targetPanY, duration) {
@@ -1386,6 +1397,7 @@ function animateTo(targetScale, targetPanX, targetPanY, duration) {
   const fromX = state.panX;
   const fromY = state.panY;
   const start = performance.now();
+  viewTarget = { scale: targetScale, panX: targetPanX, panY: targetPanY };
   function step(now) {
     const t = Math.min(1, (now - start) / dur);
     const e = easeInOutCubic(t);
@@ -1401,6 +1413,7 @@ function animateTo(targetScale, targetPanX, targetPanY, duration) {
       state.panY = targetPanY;
       applyTransform();
       zoomAnim = null;
+      viewTarget = null;
     }
   }
   zoomAnim = { raf: requestAnimationFrame(step) };
@@ -1553,6 +1566,7 @@ function renderTaxonomy() {
 function fitViewToTree(options = {}) {
   const target = targetFitView();
   if (!target) return;
+  urlNodeId = null;
   const animate = options.animate !== false && !options.instant;
   if (animate) animateTo(target.scale, target.panX, target.panY, options.duration);
   else {
@@ -2014,16 +2028,161 @@ async function start() {
   renderMobileOutline();
   renderPrintOutline();
   const focusId = requestedNodeId();
-  if (focusId) {
+  const savedView = savedViewFromHistory();
+  if (savedView) {
+    // Back / Forward / reload: put the tree back exactly as it was left.
+    restoreView(savedView);
+  } else if (focusId) {
     focusNode(focusId, { animate: !reduceMotion, fromOverview: !reduceMotion });
+    scrollOutlineToSelected();
   } else {
     fitViewToTree({ instant: true });
   }
   if (document.fonts && document.fonts.addEventListener) {
     document.fonts.addEventListener("loadingdone", fitAllTypesetEquations);
   }
-  window.addEventListener("hashchange", () => applyLocationHash());
-  window.addEventListener("popstate", () => applyLocationHash());
+  viewHistoryReady = true;
+  setupViewHistory();
+}
+
+/* ---- Browser history: the tree's focus and zoom live in the URL hash
+   (#node-id) and in history.state, so Back, Forward, reload, a bfcache
+   restore, and a pasted link all return to the same zoomed view. ---- */
+
+const VIEW_STATE_KEY = "stormTreeView";
+
+function viewSnapshot() {
+  const t = viewTarget || { scale: state.scale, panX: state.panX, panY: state.panY };
+  return {
+    [VIEW_STATE_KEY]: 1,
+    id: urlNodeId,
+    sel: state.selectedId,
+    scale: t.scale,
+    panX: t.panX,
+    panY: t.panY,
+    vw: viewportEl.clientWidth,
+    vh: viewportEl.clientHeight,
+    scrollY: Math.round(window.scrollY || 0),
+    expanded: Array.from(state.expandedIds)
+  };
+}
+
+// On phones the canvas is hidden and the outline list is shown instead, so
+// "zoomed to a node" there means "scrolled to it".
+function isOutlineLayout() {
+  return !viewportEl.clientWidth || !viewportEl.clientHeight;
+}
+
+function scrollOutlineToSelected(savedY) {
+  if (!isOutlineLayout()) return;
+  if (typeof savedY === "number" && savedY > 0) {
+    window.scrollTo(0, savedY);
+    return;
+  }
+  const row = mobileOutlineEl && mobileOutlineEl.querySelector(".outline-item.is-selected");
+  if (row && state.selectedId !== "root") row.scrollIntoView({ block: "center" });
+}
+
+function saveView() {
+  if (viewSaveTimer) {
+    clearTimeout(viewSaveTimer);
+    viewSaveTimer = null;
+  }
+  if (!viewHistoryReady || viewRestoring || !window.history || !history.replaceState) return;
+  const hash = urlNodeId ? "#" + encodeURIComponent(urlNodeId) : "";
+  try {
+    history.replaceState(viewSnapshot(), "", location.pathname + location.search + hash);
+  } catch (err) {
+    /* history API unavailable (e.g. sandboxed); the tree still works */
+  }
+}
+
+function scheduleSaveView() {
+  if (!viewHistoryReady || viewRestoring) return;
+  if (viewSaveTimer) clearTimeout(viewSaveTimer);
+  viewSaveTimer = setTimeout(saveView, 150);
+}
+
+function validViewSnapshot(snap) {
+  return !!(snap && typeof snap === "object" && snap[VIEW_STATE_KEY] === 1 &&
+    isFinite(snap.scale) && isFinite(snap.panX) && isFinite(snap.panY));
+}
+
+function savedViewFromHistory() {
+  const snap = window.history && history.state;
+  return validViewSnapshot(snap) ? snap : null;
+}
+
+function restoreView(snap) {
+  viewRestoring = true;
+  try {
+    cancelZoomAnim();
+    if (Array.isArray(snap.expanded)) {
+      snap.expanded.forEach((id) => {
+        if (findNodeById(TAXONOMY_DATA, id)) state.expandedIds.add(id);
+      });
+    }
+    const sel = snap.sel && findNodeById(TAXONOMY_DATA, snap.sel) ? snap.sel : null;
+    if (sel) {
+      expandLineage(sel);
+      state.selectedId = sel;
+    }
+    urlNodeId = snap.id && findNodeById(TAXONOMY_DATA, snap.id) ? snap.id : null;
+    renderTaxonomy();
+    renderMobileOutline();
+    const sameViewport = Math.abs((snap.vw || 0) - viewportEl.clientWidth) < 3 &&
+      Math.abs((snap.vh || 0) - viewportEl.clientHeight) < 3;
+    const focusFor = urlNodeId || sel;
+    const centered = !sameViewport && focusFor ? targetForNode(focusFor, snap.scale) : null;
+    if (sameViewport || !focusFor) {
+      state.scale = clampScale(snap.scale);
+      state.panX = snap.panX;
+      state.panY = snap.panY;
+    } else if (centered) {
+      state.scale = centered.scale;
+      state.panX = centered.panX;
+      state.panY = centered.panY;
+    }
+    applyTransform();
+    const card = sel && nodesLayerEl && nodesLayerEl.querySelector(`.taxon-card[data-node-id="${CSS.escape(sel)}"]`);
+    if (card && !isOutlineLayout()) card.focus({ preventScroll: true });
+    scrollOutlineToSelected(snap.scrollY);
+  } finally {
+    viewRestoring = false;
+  }
+}
+
+function setupViewHistory() {
+  // We restore the position ourselves; the browser's own scroll restoration
+  // would race with the tree being drawn.
+  try {
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  } catch (err) {
+    /* ignore */
+  }
+  window.addEventListener("scroll", scheduleSaveView, { passive: true });
+  window.addEventListener("popstate", (e) => {
+    if (validViewSnapshot(e.state)) restoreView(e.state);
+    else applyLocationHash();
+  });
+  window.addEventListener("hashchange", () => {
+    // A same-document Back/Forward already restored the saved view in popstate.
+    if (savedViewFromHistory()) return;
+    applyLocationHash();
+  });
+  // Back from a node page restored from the back/forward cache: the page is
+  // still alive, but re-apply the saved view in case the window was resized.
+  window.addEventListener("pageshow", (e) => {
+    const snap = savedViewFromHistory();
+    if (e.persisted && snap) restoreView(snap);
+  });
+  // Leaving the page (e.g. "Open node page"): write the final view first.
+  window.addEventListener("pagehide", saveView);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") saveView();
+  });
+  // Make sure the first view is recorded too.
+  saveView();
 }
 
 function expandLineage(id) {
@@ -2050,6 +2209,7 @@ function focusNode(id, options = {}) {
   if (!findNodeById(TAXONOMY_DATA, id)) return;
   expandLineage(id);
   state.selectedId = id;
+  urlNodeId = id;
   renderTaxonomy();
   renderMobileOutline();
   const card = nodesLayerEl && nodesLayerEl.querySelector(`.taxon-card[data-node-id="${CSS.escape(id)}"]`);
