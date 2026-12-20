@@ -2765,6 +2765,260 @@
       }
     ]
   },
+  "fw-6b-3": {
+    "quotes": [
+      {
+        "text": "We develop a formalism for computing sums over random surfaces which arise in all problems containing gauge invariance (like QCD, three-dimensional Ising model etc.). These sums are reduced to the exactly solvable quantum theory of the two-dimensional Liouville lagrangian. At {{math}} the string dynamics is that of harmonic oscillators as was predicted earlier by dual theorists, otherwise it is described by the nonlinear integrable theory.",
+        "cite": "A. M. Polyakov, “Quantum Geometry of Bosonic Strings,” Physics Letters B 103, no. 3 (1981): 207–210, abstract.",
+        "tex": [
+          {
+            "tex": "D = 26",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "Classically the string is infinitely thin and has only transverse oscillations. But when I quantized it there was a surprise - an extra, longitudinal mode, which appears due to the quantum ” thickening” of the string. This new field is called the Liouville mode.",
+        "cite": "A. M. Polyakov, “From Quarks to Strings,” arXiv:0812.0183v1, 30 November 2008, p. 3."
+      },
+      {
+        "text": "We resolve renormalization problems, indicated in Ref. 1 and find explicit formulae for the spectrum of anomalous dimensions in 2d—quantum gravity. Comparison with combinatorial approximation of random surfaces and its numerical analyses shows complete agreement with all known facts.",
+        "cite": "V. G. Knizhnik, A. M. Polyakov, and A. B. Zamolodchikov, “Fractal Structure of 2D Quantum Gravity,” Modern Physics Letters A 3, no. 8 (1988): 819–826, abstract."
+      },
+      {
+        "text": "Consider a bounded planar domain {{math}}, an instance {{math}} of the Gaussian free field on {{math}}, with Dirichlet energy {{math}}, and a constant {{math}}. The Liouville quantum gravity measure on {{math}} is the weak limit as {{math}} of the measures\n{{math}}\nwhere {{math}} is Lebesgue measure on {{math}} and {{math}} denotes the mean value of {{math}} on the circle of radius {{math}} centered at {{math}}. Given a random (or deterministic) subset {{math}} of {{math}} one can define the scaling dimension of {{math}} using either Lebesgue measure or this random measure. We derive a general quadratic relation between these two dimensions, which we view as a probabilistic formulation of the Knizhnik, Polyakov, Zamolodchikov (KPZ, 1988) relation from conformal field theory. We also present a boundary analog of KPZ (for subsets of {{math}}). We discuss the connection between discrete and continuum quantum gravity and provide a framework for understanding Euclidean scaling exponents via quantum gravity.",
+        "cite": "Bertrand Duplantier and Scott Sheffield, “Liouville Quantum Gravity and KPZ,” arXiv:0808.1560v2, 2 December 2010, abstract (p. 1). Published in Inventiones Mathematicae 185 (2011): 333–393.",
+        "tex": [
+          {
+            "tex": "D",
+            "display": false
+          },
+          {
+            "tex": "h",
+            "display": false
+          },
+          {
+            "tex": "D",
+            "display": false
+          },
+          {
+            "tex": "(2\\pi)^{-1} \\int_D \\nabla h(z) \\cdot \\nabla h(z)\\, dz",
+            "display": false
+          },
+          {
+            "tex": "0 \\le \\gamma < 2",
+            "display": false
+          },
+          {
+            "tex": "D",
+            "display": false
+          },
+          {
+            "tex": "\\varepsilon \\to 0",
+            "display": false
+          },
+          {
+            "tex": "\\varepsilon^{\\gamma^2/2} e^{\\gamma h_\\varepsilon(z)}\\, dz,",
+            "display": true
+          },
+          {
+            "tex": "dz",
+            "display": false
+          },
+          {
+            "tex": "D",
+            "display": false
+          },
+          {
+            "tex": "h_\\varepsilon(z)",
+            "display": false
+          },
+          {
+            "tex": "h",
+            "display": false
+          },
+          {
+            "tex": "\\varepsilon",
+            "display": false
+          },
+          {
+            "tex": "z",
+            "display": false
+          },
+          {
+            "tex": "X",
+            "display": false
+          },
+          {
+            "tex": "D",
+            "display": false
+          },
+          {
+            "tex": "X",
+            "display": false
+          },
+          {
+            "tex": "\\partial D",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "The above suggests that one can study random simply connected Riemannian manifolds by studying random functions {{math}} on {{math}} or {{math}} or any fixed simply connected subdomain {{math}} of {{math}}. In the probabilistic formulation of the so-called critical Liouville quantum gravity, {{math}} is taken to be a multiple of the Gaussian free field (GFF), although some care will be required to make sense of this construction, since the GFF is a distribution and not a function.",
+        "cite": "Duplantier and Sheffield, arXiv:0808.1560v2, p. 3.",
+        "tex": [
+          {
+            "tex": "\\lambda",
+            "display": false
+          },
+          {
+            "tex": "\\mathbb{C}",
+            "display": false
+          },
+          {
+            "tex": "\\mathbb{C} \\cup \\{\\infty\\}",
+            "display": false
+          },
+          {
+            "tex": "D",
+            "display": false
+          },
+          {
+            "tex": "\\mathbb{C}",
+            "display": false
+          },
+          {
+            "tex": "\\lambda",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "In this paper, we rigorously construct Liouville Quantum Field Theory on the Riemann sphere introduced in the 1981 seminal work by Polyakov. We establish some of its fundamental properties like conformal covariance under {{math}}-action, Seiberg bounds, KPZ scaling laws, KPZ formula and the Weyl anomaly formula. We also make precise conjectures about the relationship of the theory to scaling limits of random planar maps conformally embedded onto the sphere.",
+        "cite": "François David, Antti Kupiainen, Rémi Rhodes, and Vincent Vargas, “Liouville Quantum Gravity on the Riemann Sphere,” arXiv:1410.7318v4, 5 June 2015, abstract (p. 1). Published in Communications in Mathematical Physics 342 (2016): 869–907.",
+        "tex": [
+          {
+            "tex": "\\mathrm{PSL}_2(\\mathbb{C})",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "Classical Liouville theory is a theory of Riemannian metrics {{math}} on a two dimensional surface {{math}}. One considers metrics {{math}} where {{math}} is some fixed smooth ”reference” metric, {{math}} is a deterministic function and {{math}} is a real parameter.",
+        "cite": "David, Kupiainen, Rhodes, and Vargas, arXiv:1410.7318v4, p. 1.",
+        "tex": [
+          {
+            "tex": "g",
+            "display": false
+          },
+          {
+            "tex": "\\Sigma",
+            "display": false
+          },
+          {
+            "tex": "g = e^{\\gamma X}\\hat{g}",
+            "display": false
+          },
+          {
+            "tex": "\\hat{g}",
+            "display": false
+          },
+          {
+            "tex": "X : \\Sigma \\to \\mathbb{R}",
+            "display": false
+          },
+          {
+            "tex": "\\gamma",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "In the quantum (or probabilistic) Liouville theory the field {{math}} becomes a random field with law given heuristically in terms of a functional integral\n{{math}}\nwhere {{math}} is a normalization constant and {{math}} stands for a formal uniform measure on some space of maps {{math}}.",
+        "cite": "David, Kupiainen, Rhodes, and Vargas, arXiv:1410.7318v4, p. 2.",
+        "tex": [
+          {
+            "tex": "X",
+            "display": false
+          },
+          {
+            "tex": "E[F(X)] = Z^{-1} \\int F(X)\\, e^{-S(X,\\hat{g})}\\, DX \\qquad (1.3)",
+            "display": true
+          },
+          {
+            "tex": "Z",
+            "display": false
+          },
+          {
+            "tex": "DX",
+            "display": false
+          },
+          {
+            "tex": "X : \\Sigma \\to \\mathbb{R}",
+            "display": false
+          }
+        ]
+      },
+      {
+        "text": "Roughly, it can be seen as an attempt to construct a canonical ”Riemannian” random metric on the sphere. Since Polyakov’s original work [125], physicists have understood that such a metric takes on the form of the exponential of a GFF [47, 125].",
+        "cite": "Rémi Rhodes and Vincent Vargas, “Gaussian Multiplicative Chaos and Applications: A Review,” arXiv:1305.6221v1, 27 May 2013, p. 4. Published in Probability Surveys 11 (2014): 315–392."
+      }
+    ],
+    "footnotes": [
+      "The first quotation is the abstract of Polyakov’s 1981 paper as recorded by INSPIRE-HEP (abstract source: Elsevier). The paper itself is not posted on arXiv, so its wording was checked against that record rather than a page image. A short passage is quoted from a work that remains under copyright. The node’s key figures list Polyakov (1981) for this paper.",
+      "The second quotation is from Polyakov’s own retrospective “From Quarks to Strings,” the author-posted arXiv preprint (v1, 30 November 2008), used here under the arXiv nonexclusive distribution license 1.0. A short passage is quoted from a work that remains under copyright. The page number is the printed page number of that preprint. The spaced hyphen in “surprise - an extra,” the space after the opening quotation mark in “quantum ” thickening”,” and the straight quotation marks are kept as printed. Later on printed p. 4, Polyakov recalls that in a subsequent joint paper with Zamolodchikov and Knizhnik, the SL(2,R) current algebra “allowed us to find the fractal dimensions of minimal models dressed by the gravitational field.”",
+      "The third quotation is the abstract of the Knizhnik–Polyakov–Zamolodchikov paper as recorded by INSPIRE-HEP (abstract source: World Scientific). The paper is not posted on arXiv, and the publisher’s DOI page did not return the text to an automated request, so its wording was checked against that record. A short passage is quoted from a work that remains under copyright. The em dash in “2d—quantum gravity” and the unhyphenated “Ref. 1” are kept as recorded.",
+      "The fourth and fifth quotations are from Duplantier and Sheffield’s author-posted preprint (v2, 2 December 2010), used here under the arXiv nonexclusive distribution license 1.0. Short passages are quoted from a work that remains under copyright. The fourth is the full abstract on p. 1. In the preprint the Dirichlet energy is printed with an integral sign carrying D beneath it, and the approximating measures are printed as ε^(γ²/2) e^(γh_ε(z)) dz; both are set here in TeX. The fifth is from §1.2, “Critical Liouville quantum gravity,” on p. 3.",
+      "The sixth, seventh, and eighth quotations are from David, Kupiainen, Rhodes, and Vargas’s author-posted preprint (v4, 5 June 2015), used here under the arXiv nonexclusive distribution license 1.0. Short passages are quoted from a work that remains under copyright. The sixth is the full abstract on p. 1. The seventh is the opening of §1 on p. 1; the straight quotation marks around ”reference” are kept as printed. The node equation g_μν(x) = e^(2γϕ(x)) ĝ_μν(x) writes the same conformal rescaling of a fixed reference metric, with the Liouville field called ϕ rather than X. The eighth is from p. 2, where the authors write the law of the Liouville field as the heuristic functional integral (1.3); that integral, including its equation number, is set here in TeX. A footnote on p. 1 of the preprint notes that their abbreviation for Liouville Quantum Gravity is “not to be confused with Loop Quantum Gravity.”",
+      "The ninth quotation is from Rhodes and Vargas’s author-posted preprint (v1, 27 May 2013), used here under the arXiv nonexclusive distribution license 1.0. A short passage is quoted from a work that remains under copyright. It is from the Introduction on p. 4, in the paragraph beginning “On the one hand”; the straight quotation marks around ”Riemannian” are kept as printed, and the bracketed numbers are the preprint’s own reference numbers."
+    ],
+    "sources": [
+      {
+        "label": "A. M. Polyakov, “Quantum Geometry of Bosonic Strings,” Physics Letters B 103 (1981): 207–210 — INSPIRE-HEP record",
+        "url": "https://inspirehep.net/literature/10702"
+      },
+      {
+        "label": "A. M. Polyakov, “Quantum Geometry of Bosonic Strings” — DOI (publisher)",
+        "url": "https://doi.org/10.1016/0370-2693(81)90743-7"
+      },
+      {
+        "label": "A. M. Polyakov, “From Quarks to Strings” (arXiv:0812.0183v1) — abstract page",
+        "url": "https://arxiv.org/abs/0812.0183"
+      },
+      {
+        "label": "A. M. Polyakov, “From Quarks to Strings” (arXiv:0812.0183v1) — PDF",
+        "url": "https://arxiv.org/pdf/0812.0183"
+      },
+      {
+        "label": "V. G. Knizhnik, A. M. Polyakov, and A. B. Zamolodchikov, “Fractal Structure of 2D Quantum Gravity,” Modern Physics Letters A 3 (1988): 819–826 — INSPIRE-HEP record",
+        "url": "https://inspirehep.net/literature/24639"
+      },
+      {
+        "label": "Bertrand Duplantier and Scott Sheffield, “Liouville Quantum Gravity and KPZ” (arXiv:0808.1560v2) — abstract page",
+        "url": "https://arxiv.org/abs/0808.1560"
+      },
+      {
+        "label": "Bertrand Duplantier and Scott Sheffield, “Liouville Quantum Gravity and KPZ” (arXiv:0808.1560v2) — PDF",
+        "url": "https://arxiv.org/pdf/0808.1560"
+      },
+      {
+        "label": "François David, Antti Kupiainen, Rémi Rhodes, and Vincent Vargas, “Liouville Quantum Gravity on the Riemann Sphere” (arXiv:1410.7318v4) — abstract page",
+        "url": "https://arxiv.org/abs/1410.7318"
+      },
+      {
+        "label": "François David, Antti Kupiainen, Rémi Rhodes, and Vincent Vargas, “Liouville Quantum Gravity on the Riemann Sphere” (arXiv:1410.7318v4) — PDF",
+        "url": "https://arxiv.org/pdf/1410.7318"
+      },
+      {
+        "label": "Rémi Rhodes and Vincent Vargas, “Gaussian Multiplicative Chaos and Applications: A Review” (arXiv:1305.6221v1) — abstract page",
+        "url": "https://arxiv.org/abs/1305.6221"
+      },
+      {
+        "label": "Rémi Rhodes and Vincent Vargas, “Gaussian Multiplicative Chaos and Applications: A Review” (arXiv:1305.6221v1) — PDF",
+        "url": "https://arxiv.org/pdf/1305.6221"
+      }
+    ]
+  },
   "phylum-7a": {
     "quotes": [
       {
