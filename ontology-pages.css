@@ -376,6 +376,16 @@ body.indeterminism .rel-list a { color: #e8dcc8; }
 }
 .source-quote blockquote p { margin: 0; }
 .source-quote blockquote p + p { margin-top: 0.85em; }
+.source-quote blockquote .quote-list {
+    margin: 0.45em 0 0.45em 0.6em;
+    padding-left: 1.5em;
+    list-style: disc;
+}
+.source-quote blockquote .quote-list li { margin: 0.1em 0; padding-left: 0.25em; }
+.source-quote blockquote .quote-list li::marker { font-style: normal; }
+.source-quote blockquote p + .quote-list { margin-top: 0.45em; }
+.source-quote blockquote .quote-list + p { margin-top: 0.85em; }
+.source-quote blockquote strong { font-weight: 700; }
 .source-quote figcaption {
     margin-top: 0.45rem;
     font-family: Inter, system-ui, sans-serif;

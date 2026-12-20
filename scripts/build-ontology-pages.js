@@ -263,26 +263,41 @@ function renderQuoteTex(tex, display) {
 }
 
 function formatInlineQuote(s) {
-  const re = /\{\{em\}\}([\s\S]*?)\{\{\/em\}\}/g;
+  const re = /\{\{(em|strong)\}\}([\s\S]*?)\{\{\/\1\}\}/g;
   let out = "";
   let last = 0;
   let m;
   const str = String(s ?? "");
   while ((m = re.exec(str))) {
-    out += esc(str.slice(last, m.index)) + `<em>${esc(m[1])}</em>`;
+    out += esc(str.slice(last, m.index)) + `<${m[1]}>${esc(m[2])}</${m[1]}>`;
     last = re.lastIndex;
   }
   out += esc(str.slice(last));
   return out;
 }
 
+// Lines that begin with "\u2022 " are rendered as an indented bulleted list,
+// keeping the line breaks of a quoted list from the book.
 function quoteParas(s) {
-  return String(s)
+  let html = "";
+  let items = [];
+  const flush = () => {
+    if (items.length) html += `<ul class="quote-list">${items.map((t) => `<li>${formatInlineQuote(t)}</li>`).join("")}</ul>`;
+    items = [];
+  };
+  String(s)
     .split(/\n+/)
     .map((t) => t.trim())
     .filter(Boolean)
-    .map((t) => `<p>${formatInlineQuote(t)}</p>`)
-    .join("");
+    .forEach((t) => {
+      if (t.startsWith("\u2022 ")) items.push(t.slice(2).trim());
+      else {
+        flush();
+        html += `<p>${formatInlineQuote(t)}</p>`;
+      }
+    });
+  flush();
+  return html;
 }
 
 function mathItem(item, defaultDisplay) {
