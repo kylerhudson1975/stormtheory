@@ -509,6 +509,16 @@ const TAXONOMY_DATA = {
                       children: []
                     },
                     {
+                      id: "fw-6b-3",
+                      rank: "FRAMEWORK",
+                      domainGroup: "determinism",
+                      title: "Liouville Quantum Gravity",
+                      figures: "Alexander Polyakov (1981), Knizhnik–Polyakov–Zamolodchikov, Bertrand Duplantier, Scott Sheffield",
+                      equation: "g_μν(x) = e^(2γϕ(x)) ĝ_μν(x)",
+                      premise: "Generates a random two-dimensional metric by conformally rescaling a smooth reference metric with the fluctuating Liouville field, so that area and distance measures emerge as a fractal random geometry (Gaussian multiplicative chaos) with KPZ scaling. Its randomness is an equilibrium Euclidean probability measure over a fixed space of field configurations, not the ontic indeterminacy σ of Storm Theory; it presupposes a stable space of metrics yet supplies no coherence C or persistence τ = C/σ_local to maintain one, and so remains counterfeit indeterminism: functional integrals over an eternal metric manifold, with the storm itself excluded.",
+                      children: []
+                    },
+                    {
                       id: "fw-6b-2",
                       rank: "FRAMEWORK",
                       domainGroup: "determinism",
@@ -677,6 +687,7 @@ const EQUATION_TEX = {
   "fw-6a-1": "\\text{Order} + \\text{Number} = \\text{Geometry}",
   "phylum-6b": "\\partial\\phi(x,\\tau)/\\partial\\tau = -\\delta S[\\phi]/\\delta\\phi(x,\\tau) + \\eta(x,\\tau)",
   "fw-6b-1": "dX_t = b(X_t, t)\\,dt + \\sqrt{\\hbar/m}\\,dW_t",
+  "fw-6b-3": "g_{\\mu\\nu}(x) = e^{2\\gamma\\phi(x)}\\hat{g}_{\\mu\\nu}(x)",
   "fw-6b-2": "F\\,\\Delta x = T\\,\\Delta S \\quad\\Rightarrow\\quad G_{\\mu\\nu} = (8\\pi G/c^4)T_{\\mu\\nu}",
 };
 const COUNTERFEIT_KINGDOM_IDS = ["kingdom-4", "kingdom-5", "kingdom-6"];

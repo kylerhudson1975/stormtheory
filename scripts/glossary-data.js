@@ -361,7 +361,7 @@ const GLOSSARY = [
       { label: "Drift", definition: "In the Kingdom 5 stochastic differential equation, μ(X_t, t) is the drift coefficient.", nodeIds: ["kingdom-5","phylum-5a","fw-5a-1","fw-5a-2"] },
       { label: "Vacuum permeability", definition: "μ₀ is the vacuum permeability, as in Maxwell’s equations and the Maxwell current.", nodeIds: ["phylum-1c","fw-1c-1"] },
       { label: "Local storm tax", definition: "In the coherence Lagrangian, μ(σ) is the “Local storm tax,” the coefficient of the linear C term.", source: "Further Derivations, Notation Table, Coherence Lagrangian & Variational Structure.", nodeIds: ["kingdom-7"] },
-      { label: "Index", definition: "As a subscript or superscript (often paired with ν), μ is a spacetime index.", nodeIds: ["phylum-7b","fw-7b-1","fw-3c-1"] }
+      { label: "Index", definition: "As a subscript or superscript (often paired with ν), μ is a spacetime index.", nodeIds: ["phylum-7b","fw-7b-1","fw-3c-1","fw-6b-3"] }
     ]
   },
   {
@@ -513,7 +513,7 @@ const GLOSSARY = [
     heading: "g_μν",
     senses: [{
       definition: "The metric tensor, as in Λ g_μν. For the σ-dependent metric g^{(σ)} of Storm Theory, see that entry above.",
-      nodeIds: ["kingdom-2","phylum-2b"]
+      nodeIds: ["kingdom-2","phylum-2b","fw-6b-3"]
     }]
   },
   {
