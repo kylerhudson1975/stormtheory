@@ -2895,7 +2895,7 @@
       },
       {
         "text": "In this paper, we rigorously construct Liouville Quantum Field Theory on the Riemann sphere introduced in the 1981 seminal work by Polyakov. We establish some of its fundamental properties like conformal covariance under {{math}}-action, Seiberg bounds, KPZ scaling laws, KPZ formula and the Weyl anomaly formula. We also make precise conjectures about the relationship of the theory to scaling limits of random planar maps conformally embedded onto the sphere.",
-        "cite": "François David, Antti Kupiainen, Rémi Rhodes, and Vincent Vargas, “Liouville Quantum Gravity on the Riemann Sphere,” arXiv:1410.7318v4, 5 June 2015, abstract (p. 1). Published in Communications in Mathematical Physics 342 (2016): 869–907.",
+        "cite": "François David, Antti Kupiainen, Rémi Rhodes, and Vincent Vargas, “Liouville Quantum Gravity on the Riemann Sphere,” Communications in Mathematical Physics 342 (2016): 869–907, abstract, p. 869. DOI 10.1007/s00220-016-2572-4.",
         "tex": [
           {
             "tex": "\\mathrm{PSL}_2(\\mathbb{C})",
@@ -2904,8 +2904,8 @@
         ]
       },
       {
-        "text": "Classical Liouville theory is a theory of Riemannian metrics {{math}} on a two dimensional surface {{math}}. One considers metrics {{math}} where {{math}} is some fixed smooth ”reference” metric, {{math}} is a deterministic function and {{math}} is a real parameter.",
-        "cite": "David, Kupiainen, Rhodes, and Vargas, arXiv:1410.7318v4, p. 1.",
+        "text": "Classical Liouville theory is a theory of Riemannian metrics {{math}} on a two dimensional surface {{math}}. One considers metrics {{math}} where {{math}} is some fixed smooth “reference” metric, {{math}} is a deterministic function and {{math}} is a real parameter.",
+        "cite": "David, Kupiainen, Rhodes, and Vargas, Communications in Mathematical Physics 342 (2016), p. 869.",
         "tex": [
           {
             "tex": "g",
@@ -2935,14 +2935,14 @@
       },
       {
         "text": "In the quantum (or probabilistic) Liouville theory the field {{math}} becomes a random field with law given heuristically in terms of a functional integral\n{{math}}\nwhere {{math}} is a normalization constant and {{math}} stands for a formal uniform measure on some space of maps {{math}}.",
-        "cite": "David, Kupiainen, Rhodes, and Vargas, arXiv:1410.7318v4, p. 2.",
+        "cite": "David, Kupiainen, Rhodes, and Vargas, Communications in Mathematical Physics 342 (2016), p. 870.",
         "tex": [
           {
             "tex": "X",
             "display": false
           },
           {
-            "tex": "E[F(X)] = Z^{-1} \\int F(X)\\, e^{-S(X,\\hat{g})}\\, DX \\qquad (1.3)",
+            "tex": "E[F(X)] = Z^{-1} \\int F(X)\\, e^{-S(X,\\hat{g})}\\, DX, \\qquad (1.3)",
             "display": true
           },
           {
@@ -2969,7 +2969,7 @@
       "The second quotation is from Polyakov’s own retrospective “From Quarks to Strings,” the author-posted arXiv preprint (v1, 30 November 2008), used here under the arXiv nonexclusive distribution license 1.0. A short passage is quoted from a work that remains under copyright. The page number is the printed page number of that preprint. The spaced hyphen in “surprise - an extra,” the space after the opening quotation mark in “quantum ” thickening”,” and the straight quotation marks are kept as printed. Later on printed p. 4, Polyakov recalls that in a subsequent joint paper with Zamolodchikov and Knizhnik, the SL(2,R) current algebra “allowed us to find the fractal dimensions of minimal models dressed by the gravitational field.”",
       "The third quotation is the abstract of the Knizhnik–Polyakov–Zamolodchikov paper as recorded by INSPIRE-HEP (abstract source: World Scientific). The paper is not posted on arXiv, and the publisher’s DOI page did not return the text to an automated request, so its wording was checked against that record. A short passage is quoted from a work that remains under copyright. The em dash in “2d—quantum gravity” and the unhyphenated “Ref. 1” are kept as recorded.",
       "The fourth and fifth quotations are from Duplantier and Sheffield’s author-posted preprint (v2, 2 December 2010), used here under the arXiv nonexclusive distribution license 1.0. Short passages are quoted from a work that remains under copyright. The fourth is the full abstract on p. 1. In the preprint the Dirichlet energy is printed with an integral sign carrying D beneath it, and the approximating measures are printed as ε^(γ²/2) e^(γh_ε(z)) dz; both are set here in TeX. The fifth is from §1.2, “Critical Liouville quantum gravity,” on p. 3.",
-      "The sixth, seventh, and eighth quotations are from David, Kupiainen, Rhodes, and Vargas’s author-posted preprint (v4, 5 June 2015), used here under the arXiv nonexclusive distribution license 1.0. Short passages are quoted from a work that remains under copyright. The sixth is the full abstract on p. 1. The seventh is the opening of §1 on p. 1; the straight quotation marks around ”reference” are kept as printed. The node equation g_μν(x) = e^(2γϕ(x)) ĝ_μν(x) writes the same conformal rescaling of a fixed reference metric, with the Liouville field called ϕ rather than X. The eighth is from p. 2, where the authors write the law of the Liouville field as the heuristic functional integral (1.3); that integral, including its equation number, is set here in TeX. A footnote on p. 1 of the preprint notes that their abbreviation for Liouville Quantum Gravity is “not to be confused with Loop Quantum Gravity.”",
+      "The sixth, seventh, and eighth quotations are from the published version: David, Kupiainen, Rhodes, and Vargas, “Liouville Quantum Gravity on the Riemann Sphere,” Communications in Mathematical Physics 342 (2016): 869–907, DOI 10.1007/s00220-016-2572-4, received 29 January 2015, accepted 21 November 2015, and published online 3 February 2016. Short passages are quoted from a work that remains under copyright. Wording was checked against the page images of that journal printing. The sixth is the full abstract on p. 869. The seventh is the opening of §1, Introduction, on p. 869; the journal sets “reference” in curly quotation marks, as kept here. The node equation g_μν(x) = e^(2γϕ(x)) ĝ_μν(x) writes the same conformal rescaling of a fixed reference metric, with the Liouville field called ϕ rather than X. The eighth is from p. 870, where the authors write the law of the Liouville field as the heuristic functional integral (1.3); that integral, including its comma and equation number, is set here in TeX. The sentence immediately after it, also on p. 870, states the paper’s aim: “The aim of this paper is to make rigorous sense of the heuristic expression (1.3) and study its properties.” Earlier in the Introduction on p. 869, the authors introduce a three-letter abbreviation for Liouville Quantum Gravity “as is now usual in the mathematics literature,” with footnote 1: “Not to be confused with Loop Quantum Gravity, another approach to quantize gravity in 3 and 4 dimensions.” The same passages appear, with the same equation number (1.3), in the authors’ arXiv preprint (v4, 5 June 2015), where “reference” is set in straight quotation marks.",
       "The ninth quotation is from Rhodes and Vargas’s author-posted preprint (v1, 27 May 2013), used here under the arXiv nonexclusive distribution license 1.0. A short passage is quoted from a work that remains under copyright. It is from the Introduction on p. 4, in the paragraph beginning “On the one hand”; the straight quotation marks around ”Riemannian” are kept as printed, and the bracketed numbers are the preprint’s own reference numbers."
     ],
     "sources": [
@@ -3000,6 +3000,10 @@
       {
         "label": "Bertrand Duplantier and Scott Sheffield, “Liouville Quantum Gravity and KPZ” (arXiv:0808.1560v2) — PDF",
         "url": "https://arxiv.org/pdf/0808.1560"
+      },
+      {
+        "label": "François David, Antti Kupiainen, Rémi Rhodes, and Vincent Vargas, “Liouville Quantum Gravity on the Riemann Sphere,” Communications in Mathematical Physics 342 (2016): 869–907 — DOI (publisher)",
+        "url": "https://doi.org/10.1007/s00220-016-2572-4"
       },
       {
         "label": "François David, Antti Kupiainen, Rémi Rhodes, and Vincent Vargas, “Liouville Quantum Gravity on the Riemann Sphere” (arXiv:1410.7318v4) — abstract page",
