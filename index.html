@@ -3,13 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Storm Theory: σ, Coherence, and the End of Singularities by Kyle R. Hudson. A new foundation for physics where Being is indeterminate (σ) and persistence is continuous coherence work. Full 774-page book free.">
+    <meta name="description" content="Storm Theory by Kyle R. Hudson: three free volumes. Storm Theory: σ, Coherence, and the End of Singularities (787-page first edition); Storm Theory: σ, Further Derivations (197 pages); and The Deterministic Cage: Einstein’s Ontological Censorship (168 pages).">
     <meta name="robots" content="index, follow">
     <title>Storm Theory • σ, Coherence, and the End of Singularities</title>
-   
-    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="favicon.png">
-    
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -22,338 +20,160 @@
       "datePublished": "2026-03"
     }
     </script>
-    
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,700;1,400&amp;display=swap');
-       
         * { margin: 0; padding: 0; box-sizing: border-box; }
-       
-        body {
-            background: #000000;
-            color: #ffffff;
-            font-family: 'Inter', system-ui, sans-serif;
-            line-height: 1.6;
-        }
-       
-        .hero {
-            min-height: 100vh;
-            display: grid;
-            grid-template-columns: 400px 1fr 520px;
-            align-items: start;
-            gap: 50px;
-            padding: 50px 4% 60px;
-            max-width: 1520px;
-            margin: 0 auto;
-        }
-       
-        /* LEFT - Second Book */
-        .left-column {
-            display: flex;
-            flex-direction: column;
-        }
-       
-        .second-cover-small {
-            width: 100%;
-            max-width: 380px;
-            height: auto;
-            border: 10px solid #111;
-            box-shadow: 0 25px 50px -15px rgba(0,0,0,0.85);
-            margin-bottom: 28px;
-        }
-       
-        .second-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.95rem;
-            font-weight: 700;
-            letter-spacing: -1.5px;
-            line-height: 1.15;
-            margin-bottom: 6px;
-        }
-       
-        .second-subtitle {
-            font-family: 'Inter', system-ui, sans-serif;
-            font-size: 1rem;
-            font-weight: 500;
-            opacity: 0.85;
-            margin-bottom: 18px;
-        }
-       
-        .second-teaser {
-            font-family: 'Inter', system-ui, sans-serif;
-            font-size: 0.95rem;
-            opacity: 0.9;
-            margin-bottom: 24px;
-            line-height: 1.55;
-        }
-       
-        .second-teaser p {
-            margin-bottom: 11px;
-        }
-       
-        /* MIDDLE - First Book Text */
-        .middle-column {
-            max-width: 560px;
-            padding-top: 20px;
-        }
-       
-        .title {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(2.6rem, 5vw, 5rem);
-            font-weight: 700;
-            letter-spacing: -3px;
-            line-height: 1.05;
-        }
-       
-        .sigma {
-            font-size: 6.8rem;
-            line-height: 0.72;
-            margin: 8px 0 4px;
-            display: block;
-        }
-       
-        .subtitle {
-            font-size: 1.2rem;
-            font-weight: 500;
-            opacity: 0.9;
-            margin-bottom: 28px;
-        }
-       
-        .teaser {
-            font-size: 1.05rem;
-            opacity: 0.92;
-            margin-bottom: 32px;
-            line-height: 1.6;
-        }
-       
-        .download-btn {
-            display: inline-block;
-            background: #ffffff;
-            color: #000000;
-            font-weight: 600;
-            font-size: 1.15rem;
-            padding: 17px 38px;
-            border-radius: 9999px;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            box-shadow: 0 10px 30px rgba(255,255,255,0.15);
-            white-space: nowrap;
-        }
-       
-        .download-btn:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 20px 40px rgba(255,255,255,0.25);
-        }
-       
-        .second-btn {
-            max-width: 310px;
-            font-size: 1rem;
-            padding: 15px 26px;
-            white-space: normal;
-            text-align: center;
-            line-height: 1.35;
-        }
-       
-        /* RIGHT - First Book Cover */
-        .right-column {
-            display: flex;
-            justify-content: flex-end;
-        }
-       
-        .first-cover {
-            width: 100%;
-            max-width: 520px;
-            height: auto;
-            border: 12px solid #111;
-            box-shadow: 0 30px 60px -15px rgba(0,0,0,0.9);
-        }
-       
-        .footer {
-            text-align: center;
-            padding: 45px 20px 40px;
-            font-size: 0.95rem;
-            opacity: 0.6;
-            border-top: 1px solid #222;
-            margin-top: 30px;
-        }
-       
+        body { background: #000000; color: #ffffff; font-family: 'Inter', system-ui, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+        .wrap { max-width: 1240px; margin: 0 auto; padding: 0 48px; }
 
-        .ontology-link {
-            margin-top: 26px;
-            font-size: 0.95rem;
-        }
-        .ontology-link a {
-            color: rgba(255,255,255,0.7);
-            text-decoration: none;
-            border-bottom: 1px solid #333;
-            padding-bottom: 2px;
-            transition: color 0.2s ease, border-color 0.2s ease;
-        }
-        .ontology-link a:hover,
-        .ontology-link a:focus-visible {
-            color: #ffffff;
-            border-bottom-color: #ffffff;
-            outline: none;
-        }
+        .cover { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover;
+                 border: 1px solid #262626; box-shadow: 0 40px 80px -30px rgba(255,255,255,0.06), 0 30px 60px -20px rgba(0,0,0,0.9); }
 
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+               background: #ffffff; color: #000000; font-weight: 600; font-size: 0.98rem; letter-spacing: 0.005em;
+               padding: 15px 32px; border-radius: 9999px; text-decoration: none; white-space: nowrap;
+               transition: transform 0.3s ease, box-shadow 0.3s ease; box-shadow: 0 10px 30px rgba(255,255,255,0.12); }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 18px 36px rgba(255,255,255,0.22); }
+        .btn .arrow { font-weight: 500; opacity: 0.8; }
+        .btn-sm { font-size: 0.9rem; padding: 13px 26px; }
 
-        /* QUOTES - Google AI Overview, and William James's reply */
-        .quotes {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 30px 6% 70px;
-            text-align: center;
-        }
+        .ontology-link { font-size: 0.95rem; }
+        .ontology-link a { color: rgba(255,255,255,0.7); text-decoration: none; border-bottom: 1px solid #333; padding-bottom: 2px; transition: color 0.2s, border-color 0.2s; }
+        .ontology-link a:hover { color: #fff; border-bottom-color: #fff; }
 
-        .quotes-rule {
-            width: 56px;
-            height: 1px;
-            margin: 0 auto 52px;
-            background: #333;
-            border: 0;
-        }
+        .divider { display: flex; align-items: center; gap: 28px; margin: 0 auto; }
+        .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: #1c1c1c; }
+        .eyebrow { font-size: 0.74rem; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: rgba(255,255,255,0.5); white-space: nowrap; }
 
-        .quote {
-            margin: 0;
-        }
+        .kicker { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
 
-        .quote + .quote {
-            margin-top: 54px;
-        }
+        .intro { text-align: center; padding-top: 96px; padding-bottom: 88px; }
+        .intro .kicker { margin-bottom: 34px; }
+        .title { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 5.6rem; letter-spacing: -3.5px; line-height: 1; }
+        .sigma { display: block; font-family: 'Playfair Display', serif; font-size: 6.6rem; line-height: 0.95; margin: 18px 0 10px; }
+        .subtitle { font-size: 1.2rem; font-weight: 500; color: rgba(255,255,255,0.9); letter-spacing: 0.01em; margin-bottom: 36px; }
+        .manifesto { max-width: 700px; margin: 0 auto 36px; font-size: 1.06rem; color: rgba(255,255,255,0.84); line-height: 1.72; text-wrap: pretty; }
 
-        .quote-label {
-            font-family: 'Inter', system-ui, sans-serif;
-            font-size: 0.78rem;
-            font-weight: 600;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
-            opacity: 0.55;
-            margin-bottom: 18px;
-        }
+        .volumes-head { margin-bottom: 68px; }
+        .shelf { display: grid; grid-template-columns: repeat(3, 1fr); gap: 64px; padding-bottom: 110px; }
+        .volume { display: flex; flex-direction: column; align-items: center; text-align: center; }
+        .volume .cover { max-width: 320px; margin-bottom: 36px; }
+        .volume .kicker { margin-bottom: 14px; }
+        .v-title { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.85rem; letter-spacing: -0.8px; line-height: 1.15; margin-bottom: 10px; }
+        .v-sub { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.02rem; color: rgba(255,255,255,0.82); line-height: 1.45; margin-bottom: 18px; }
+        .v-teaser { font-size: 0.94rem; color: rgba(255,255,255,0.78); line-height: 1.64; margin-bottom: 30px; max-width: 350px; }
+        .v-teaser p + p { margin-top: 10px; }
+        .volume .btn { margin-top: auto; }
 
-        .quote blockquote p {
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            font-weight: 400;
-            font-size: clamp(1.3rem, 2.6vw, 1.75rem);
-            line-height: 1.5;
-            letter-spacing: -0.2px;
-            text-wrap: balance;
-        }
-
-        .quote-ai blockquote p {
-            opacity: 0.9;
-        }
-
-        .quote-cite {
-            font-family: 'Inter', system-ui, sans-serif;
-            font-size: 0.9rem;
-            line-height: 1.55;
-            opacity: 0.6;
-            margin-top: 18px;
-        }
-
-        .quote-cite a {
-            color: inherit;
-            text-decoration: none;
-            border-bottom: 1px solid #444;
-            padding-bottom: 1px;
-            transition: color 0.2s ease, border-color 0.2s ease;
-        }
-
-        .quote-cite a:hover,
-        .quote-cite a:focus-visible {
-            color: #ffffff;
-            border-bottom-color: #ffffff;
-            outline: none;
-        }
-
-        .quote-reply {
-            font-family: 'Inter', system-ui, sans-serif;
-            font-size: 0.78rem;
-            font-weight: 600;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
-            opacity: 0.55;
-            margin: 54px 0 22px;
-        }
-
+        .quotes { max-width: 780px; margin: 0 auto; padding: 30px 6% 70px; text-align: center; }
+        .quotes-rule { width: 56px; height: 1px; margin: 0 auto 52px; background: #333; border: 0; }
+        .quote { margin: 0; }
+        .quote + .quote { margin-top: 54px; }
+        .quote-label { font-family: 'Inter', system-ui, sans-serif; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.55; margin-bottom: 18px; }
+        .quote blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 400; font-size: clamp(1.3rem, 2.6vw, 1.75rem); line-height: 1.5; letter-spacing: -0.2px; text-wrap: balance; }
+        .quote-ai blockquote p { opacity: 0.9; }
+        .quote-cite { font-family: 'Inter', system-ui, sans-serif; font-size: 0.9rem; line-height: 1.55; opacity: 0.6; margin-top: 18px; }
+        .quote-cite a { color: inherit; text-decoration: none; border-bottom: 1px solid #444; padding-bottom: 1px; }
+        .quote-reply { font-family: 'Inter', system-ui, sans-serif; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.55; margin: 54px 0 22px; }
         .quote-reply + .quote { margin-top: 0; }
+        .footer { text-align: center; padding: 42px 20px 44px; font-size: 0.9rem; letter-spacing: 0.04em; color: rgba(255,255,255,0.55); border-top: 1px solid #1c1c1c; }
 
-        @media (max-width: 1200px) {
-            .hero {
-                grid-template-columns: 1fr 1fr;
-                gap: 45px;
-            }
-            .right-column { justify-content: center; }
-        }
-       
-        @media (max-width: 900px) {
-            .hero {
-                grid-template-columns: 1fr;
-                padding: 35px 5%;
-            }
-            .second-cover-small, .first-cover { max-width: 340px; }
-            .hero > * { min-width: 0; }
-            .download-btn { white-space: normal; text-align: center; line-height: 1.35; }
+        @media (max-width: 1100px) {
+            .wrap { padding-left: 36px; padding-right: 36px; }
+            .shelf { gap: 36px; padding-bottom: 90px; }
+            .volume .cover { max-width: 280px; }
+            .v-title { font-size: 1.6rem; }
+            .btn-sm { font-size: 0.86rem; padding: 12px 20px; }
         }
 
-        @media (max-width: 600px) {
+        @media (max-width: 860px) {
+            .shelf { grid-template-columns: 1fr; gap: 0; }
+            .volume { padding: 56px 0; border-top: 1px solid #1c1c1c; }
+            .volume:first-child { padding-top: 8px; border-top: 0; }
+            .volume .cover { max-width: 300px; }
+            .v-title { font-size: 1.85rem; }
+            .btn-sm { font-size: 0.92rem; padding: 13px 26px; }
+        }
+
+        @media (max-width: 768px) {
+            .wrap { padding-left: 24px; padding-right: 24px; }
+            .intro { padding-top: 64px; padding-bottom: 60px; }
+            .intro .kicker { margin-bottom: 26px; }
+            .title { font-size: clamp(3rem, 13vw, 4.2rem); letter-spacing: -2px; }
+            .sigma { font-size: 5rem; margin: 14px 0 8px; }
+            .subtitle { font-size: 1.08rem; margin-bottom: 28px; }
+            .manifesto { font-size: 1rem; line-height: 1.7; margin-bottom: 30px; }
+            .divider { gap: 18px; }
+            .eyebrow { letter-spacing: 0.22em; }
+            .volumes-head { margin-bottom: 48px; }
+            .shelf { padding-bottom: 64px; }
+            .volume { padding: 48px 0; }
+            .volume .cover { max-width: 270px; margin-bottom: 30px; }
+            .v-title { font-size: 1.7rem; }
             .quotes { padding: 10px 7% 56px; }
             .quotes-rule { margin-bottom: 40px; }
             .quote + .quote { margin-top: 44px; }
             .quote-cite { font-size: 0.85rem; }
+            .footer { padding: 36px 20px 38px; font-size: 0.85rem; }
+        }
+
+        @media (max-width: 380px) {
+            .btn-sm { white-space: normal; font-size: 0.88rem; }
         }
     </style>
 </head>
 <body>
-    <section class="hero">
-        
-        <!-- LEFT: Second Book -->
-        <div class="left-column">
-            <img src="further-derivations-cover.jpg" 
-                 alt="Storm Theory: Further Derivations Book Cover" 
-                 class="second-cover-small">
-            
-            <h2 class="second-title">Storm Theory: σ,<br>Further Derivations</h2>
-            <p class="second-subtitle">Coherence-Based Gravitation and Emergent Geometry</p>
-            
-            <div class="second-teaser">
+    <header class="wrap intro">
+        <p class="kicker">Kyle R. Hudson</p>
+        <h1 class="title">Storm Theory</h1>
+        <span class="sigma">σ</span>
+        <p class="subtitle">Coherence, and the End of Singularities</p>
+        <p class="manifesto">Being is an infinite, unbounded storm of indeterminacy; every thing we study is a temporary droplet of coherence fighting to stay intact inside it. Singularities dissolve, gravity becomes a coherence gradient, and persistence is revealed as continuous self-repair. This is not another patch on the old house — this is the view from outside.</p>
+        <p class="ontology-link"><a href="ontology.html">Taxonomy of Ontology &amp; Physics</a></p>
+    </header>
+
+    <div class="wrap volumes-head">
+        <div class="divider"><span class="eyebrow">The Volumes</span></div>
+    </div>
+
+    <section class="wrap shelf">
+        <article class="volume">
+            <img src="Cover.jpg" alt="Storm Theory: σ, Coherence, and the End of Singularities — book cover" class="cover">
+            <p class="kicker">Book One · 787 pages</p>
+            <h2 class="v-title">Storm Theory: σ,<br>Coherence, and the End of Singularities</h2>
+            <p class="v-sub">A New Foundation for Physics</p>
+            <div class="v-teaser">
+                <p>The ontological foundation: Being is indeterminate σ, persistence is continuous coherence work, and singularities dissolve.</p>
+            </div>
+            <a href="Storm-Theory.pdf" class="btn btn-sm" download><span class="arrow">↓</span> Download Free PDF — 787 pp.</a>
+        </article>
+
+        <article class="volume">
+            <img src="further-derivations-cover.jpg" alt="Storm Theory: σ, Further Derivations — book cover" class="cover">
+            <p class="kicker">Book Two · 197 pages</p>
+            <h2 class="v-title">Storm Theory: σ,<br>Further Derivations</h2>
+            <p class="v-sub">Coherence-Based Gravitation and Emergent Geometry</p>
+            <div class="v-teaser">
                 <p>The complete mathematical bridge from ontology to observable physics.</p>
                 <p>Derives the σ-dependent metric, soft-core black holes, coherence-gradient force law, modified ringdown, and the full Einstein-to-Storm reduction.</p>
             </div>
-            
-            <a href="Storm-Theory-Further-Derivations.pdf" class="download-btn second-btn" download>
-                ↓ Download Hudson's Second Book — Storm Theory: Further Derivations — FREE
-            </a>
-        </div>
-        
-        <!-- MIDDLE: First Book Main Text -->
-        <div class="middle-column">
-            <h1 class="title">Storm Theory</h1>
-            <span class="sigma">σ</span>
-            <p class="subtitle">Coherence, and the End of Singularities<br>A New Foundation for Physics</p>
-           
-            <div class="teaser">
-                What if the universe is not calm, stable, or deterministic?<br><br>
-                What if Being itself is an infinite, unbounded storm of indeterminacy — and every “thing” you’ve ever studied (atoms, stars, minds, black holes) is only a temporary droplet of coherence fighting to stay intact inside it?<br><br>
-                Storm Theory removes the cataracts of assumption that have blinded physics for centuries. Singularities dissolve. Gravity becomes a coherence gradient. Persistence is revealed as continuous self-repair, not metaphysical guarantee.<br><br>
-                This is not another patch on the old house.<br>This is the view from outside.
-            </div>
-           
-            <a href="Storm-Theory.pdf" class="download-btn" download>
-                ↓ Download the full 788-page first edition — FREE
-            </a>
+            <a href="Storm-Theory-Further-Derivations.pdf" class="btn btn-sm" download><span class="arrow">↓</span> Download Free PDF — 197 pp.</a>
+        </article>
 
-            <p class="ontology-link">
-                <a href="ontology.html">Taxonomy of Ontology &amp; Physics</a>
-            </p>
-        </div>
-        
-        <!-- RIGHT: First Book Cover (far right) -->
-        <div class="right-column">
-            <img src="Cover.jpg" alt="Storm Theory Book Cover" class="first-cover">
-        </div>
-        
+        <article class="volume">
+            <img src="deterministic-cage-cover.jpg" alt="The Deterministic Cage: Einstein’s Ontological Censorship — book cover" class="cover">
+            <p class="kicker">Book Three · 168 pages</p>
+            <h2 class="v-title">The Deterministic Cage</h2>
+            <p class="v-sub">Einstein’s Ontological Censorship</p>
+            <div class="v-teaser">
+                <p>In August 1913, Einstein glimpsed the open ledger of indeterminacy — and spent the next forty years sealing physics inside determinism.</p>
+                <p>This volume traces that censorship, and asks what opens when the cage comes off.</p>
+            </div>
+            <a href="The-Deterministic-Cage.pdf" class="btn btn-sm" download><span class="arrow">↓</span> Download Free PDF — 168 pp.</a>
+        </article>
     </section>
 
     <section class="quotes" aria-label="Two quotations">
@@ -383,8 +203,6 @@
         </figure>
     </section>
 
-    <div class="footer">
-        by Kyle R. Hudson • stormtheory.io • March 2026
-    </div>
+    <footer class="footer">by Kyle R. Hudson • stormtheory.io • 2026</footer>
 </body>
 </html>
