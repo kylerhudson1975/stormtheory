@@ -67,6 +67,16 @@
         .v-teaser { font-size: 0.94rem; color: rgba(255,255,255,0.78); line-height: 1.64; margin-bottom: 30px; max-width: 350px; }
         .v-teaser p + p { margin-top: 10px; }
         .volume .btn { margin-top: auto; }
+        .cover-link { display: block; width: 100%; max-width: 320px; margin-bottom: 36px; border-radius: 2px; transition: transform 0.35s ease; }
+        .cover-link .cover { margin-bottom: 0; transition: border-color 0.3s ease, box-shadow 0.3s ease; }
+        .cover-link:hover { transform: translateY(-4px); }
+        .cover-link:hover .cover { border-color: #3a3a3a; box-shadow: 0 46px 90px -30px rgba(255,255,255,0.09), 0 30px 60px -20px rgba(0,0,0,0.9); }
+        .cover-link:focus-visible { outline: 2px solid rgba(255,255,255,0.6); outline-offset: 6px; }
+        .read-online { margin-top: 18px; font-size: 0.9rem; letter-spacing: 0.03em; }
+        .read-online a { color: rgba(255,255,255,0.66); text-decoration: none; border-bottom: 1px solid #333; padding-bottom: 2px; transition: color 0.2s, border-color 0.2s; }
+        .read-online a:hover { color: #fff; border-bottom-color: #fff; }
+        .read-online-spacer { visibility: hidden; }
+        @media (max-width: 860px) { .read-online-spacer { display: none; } }
 
         .quotes { max-width: 780px; margin: 0 auto; padding: 30px 6% 70px; text-align: center; }
         .quotes-rule { width: 56px; height: 1px; margin: 0 auto 52px; background: #333; border: 0; }
@@ -85,6 +95,7 @@
             .wrap { padding-left: 36px; padding-right: 36px; }
             .shelf { gap: 36px; padding-bottom: 90px; }
             .volume .cover { max-width: 280px; }
+            .cover-link { max-width: 280px; }
             .v-title { font-size: 1.6rem; }
             .btn-sm { font-size: 0.86rem; padding: 12px 20px; }
         }
@@ -94,6 +105,7 @@
             .volume { padding: 56px 0; border-top: 1px solid #1c1c1c; }
             .volume:first-child { padding-top: 8px; border-top: 0; }
             .volume .cover { max-width: 300px; }
+            .cover-link { max-width: 300px; }
             .v-title { font-size: 1.85rem; }
             .btn-sm { font-size: 0.92rem; padding: 13px 26px; }
         }
@@ -112,6 +124,7 @@
             .shelf { padding-bottom: 64px; }
             .volume { padding: 48px 0; }
             .volume .cover { max-width: 270px; margin-bottom: 30px; }
+            .cover-link { max-width: 270px; margin-bottom: 30px; }
             .v-title { font-size: 1.7rem; }
             .quotes { padding: 10px 7% 56px; }
             .quotes-rule { margin-bottom: 40px; }
@@ -149,6 +162,7 @@
                 <p>The ontological foundation: Being is indeterminate σ, persistence is continuous coherence work, and singularities dissolve.</p>
             </div>
             <a href="Storm-Theory.pdf" class="btn btn-sm" download><span class="arrow">↓</span> Download Free PDF — 787 pp.</a>
+            <p class="read-online read-online-spacer" aria-hidden="true">&nbsp;</p>
         </article>
 
         <article class="volume">
@@ -161,10 +175,11 @@
                 <p>Derives the σ-dependent metric, soft-core black holes, coherence-gradient force law, modified ringdown, and the full Einstein-to-Storm reduction.</p>
             </div>
             <a href="Storm-Theory-Further-Derivations.pdf" class="btn btn-sm" download><span class="arrow">↓</span> Download Free PDF — 197 pp.</a>
+            <p class="read-online read-online-spacer" aria-hidden="true">&nbsp;</p>
         </article>
 
         <article class="volume">
-            <img src="deterministic-cage-cover.jpg" alt="The Deterministic Cage: Einstein’s Ontological Censorship — book cover" class="cover">
+            <a href="read/deterministic-cage/" class="cover-link" aria-label="Read The Deterministic Cage online"><img src="deterministic-cage-cover.jpg" alt="The Deterministic Cage: Einstein’s Ontological Censorship — book cover" class="cover"></a>
             <p class="kicker">Book Three · 168 pages</p>
             <h2 class="v-title">The Deterministic Cage</h2>
             <p class="v-sub">Einstein’s Ontological Censorship</p>
@@ -173,6 +188,7 @@
                 <p>This volume traces that censorship, and asks what opens when the cage comes off.</p>
             </div>
             <a href="The-Deterministic-Cage.pdf" class="btn btn-sm" download><span class="arrow">↓</span> Download Free PDF — 168 pp.</a>
+            <p class="read-online"><a href="read/deterministic-cage/">Read Online <span aria-hidden="true">→</span></a></p>
         </article>
     </section>
 
