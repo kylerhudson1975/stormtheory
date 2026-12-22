@@ -617,9 +617,28 @@ var s=localStorage.getItem('st-reader-size');if(s)document.documentElement.setAt
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--docx", required=True)
+    ap.add_argument("--docx", help="master .docx (not needed for --book further-derivations)")
     ap.add_argument("--book", default="deterministic-cage")
     a = ap.parse_args()
+    if a.book == "further-derivations":
+        from build_reader_fd import build_fd, FD_SOURCES, SRC
+        b, path = build_fd(a.book)
+        ctx = b.ctx
+        stats = {
+            "sources": [os.path.join(SRC, rel) for _, rel in FD_SOURCES],
+            "sections": len(b.sections),
+            "section_slugs": [s["slug"] for s in b.sections],
+            "subsections_in_toc": sum(len(s["headings"]) for s in b.sections),
+            "math_total": ctx.math_inline + ctx.math_display,
+            "math_inline": ctx.math_inline,
+            "math_display": ctx.math_display,
+            "tables": b.stats.get("tables", 0),
+            "footnote_refs": ctx.fn_refs,
+            "taxonomy_links": b.stats.get("taxonomy_links", 0),
+            "output": path,
+        }
+        print(json.dumps(stats, indent=1, ensure_ascii=False))
+        return
     cfg = BOOKS[a.book]
     b = Builder(a.docx, a.book)
     front, secs = b.build()

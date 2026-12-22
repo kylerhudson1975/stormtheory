@@ -21,6 +21,10 @@ SYMBOLS = {
     "χ": r"\chi ", "ψ": r"\psi ", "ω": r"\omega ", "Γ": r"\Gamma ", "Δ": r"\Delta ", "Θ": r"\Theta ",
     "Λ": r"\Lambda ", "Ξ": r"\Xi ", "Π": r"\Pi ", "Σ": r"\Sigma ", "Φ": r"\Phi ", "Ψ": r"\Psi ", "Ω": r"\Omega ",
     "{": r"\{", "}": r"\}", "%": r"\%", "&": r"\&", "#": r"\#", "$": r"\$", "_": r"\_",
+    "\u03d5": r"\phi ", "\u221d": r"\propto ", "\u2223": "|", "\u2225": r"\|", "\u2272": r"\lesssim ",
+    "\u2273": r"\gtrsim ", "\u2299": r"\odot ", "\u22ef": r"\cdots ", "\u25a1": r"\square ",
+    "\u27e8": r"\langle ", "\u27e9": r"\rangle ", "\u2061": "", "\u2009": r"\,", "\u2003": r"\quad ",
+    "\u2002": r"\;",
 }
 FUNCS = {"exp", "log", "ln", "sin", "cos", "tan", "lim", "max", "min", "det"}
 DELIM = {"(": "(", ")": ")", "[": "[", "]": "]", "{": r"\{", "}": r"\}", "|": "|",
@@ -88,6 +92,7 @@ def text_tokens(t, upright=False, script=False, bolditalic=False):
 
 def run_props(r):
     upright = script = bi = False
+    bold = nor = False
     rpr = r.find(M + "rPr")
     if rpr is not None:
         s = rpr.find(M + "sty")
@@ -97,17 +102,30 @@ def run_props(r):
                 upright = True
             elif v == "bi":
                 bi = True
+            elif v == "b":
+                bold = True
         s = rpr.find(M + "scr")
         if s is not None and s.get(M + "val") == "script":
             script = True
         if rpr.find(M + "nor") is not None:
             upright = True
+            nor = True
     wrpr = r.find(W + "rPr")
     if wrpr is not None:
         it = wrpr.find(W + "i")
         if it is not None and it.get(W + "val") in ("0", "false"):
             upright = True
-    return upright, script, bi
+    return upright, script, bi, bold, nor
+
+def nor_text(t):
+    """A normal-text (m:nor) math run -> \\text{...}, keeping edge spaces."""
+    if not t.strip("\u2009 \u00a0"):
+        return r"\," if "\u2009" in t else " "
+    lead = " " if t[:1].isspace() else ""
+    trail = " " if t[-1:].isspace() else ""
+    core = t.strip().replace("\u2009", " ")
+    core = core.replace("\\", r"\textbackslash ").replace("{", r"\{").replace("}", r"\}")
+    return lead + r"\text{" + core + "}" + trail
 
 def children(el):
     return "".join(conv(k) for k in el if ln(k) not in ("ctrlPr",) and not ln(k).endswith("Pr"))
@@ -124,8 +142,15 @@ def conv(el):
         for k in el:
             if ln(k) == "t":
                 t += k.text or ""
-        up, sc, bi = run_props(el)
-        return text_tokens(t, up, sc, bi)
+        up, sc, bi, bold, nor = run_props(el)
+        if nor and any(c.isalpha() for c in t):
+            return nor_text(t)
+        if nor and "\u2009" in t:
+            return r"\,"
+        out = text_tokens(t, up, sc, bi)
+        if bold and any(c.isalpha() for c in t):
+            return r"\mathbf{" + out.strip() + "}"
+        return out
     if name == "sSub":
         return children(el.find(M + "e")) + "_" + grp(el.find(M + "sub"))
     if name == "sSup":
@@ -186,12 +211,22 @@ def conv(el):
         if not hide_sup and sup is not None and children(sup).strip():
             s += "^" + grp(sup)
         return s + " " + children(el.find(M + "e"))
+    if name == "limLow":
+        base = children(el.find(M + "e")).replace("\u2061", "").strip()
+        lim = children(el.find(M + "lim"))
+        if base in ("\\lim", "lim"):
+            base = r"\lim"
+        return base + "_{" + lim + "} "
+    if name == "limUpp":
+        base = children(el.find(M + "e")).replace("\u2061", "").strip()
+        return base + "^{" + children(el.find(M + "lim")) + "} "
     if name == "acc":
         pr = el.find(M + "accPr")
         ch = "̂"
         if pr is not None and pr.find(M + "chr") is not None:
             ch = pr.find(M + "chr").get(M + "val")
-        cmd = {"̂": r"\hat", "~": r"\tilde", "˜": r"\tilde", "̄": r"\bar", "˙": r"\dot", "→": r"\vec"}.get(ch, r"\hat")
+        cmd = {"̂": r"\hat", "\u02c6": r"\hat", "~": r"\tilde", "˜": r"\tilde", "̄": r"\bar", "\u02c9": r"\bar",
+               "˙": r"\dot", "\u0307": r"\dot", "\u0308": r"\ddot", "¨": r"\ddot", "→": r"\vec"}.get(ch, r"\hat")
         return cmd + "{" + children(el.find(M + "e")) + "}"
     if name.endswith("Pr") or name in ("ctrlPr",):
         return ""

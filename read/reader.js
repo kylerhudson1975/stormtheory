@@ -24,6 +24,64 @@
     });
   }
 
+
+  /* ---------- display-equation auto-fit ----------
+     Wide display equations are scaled down so they fit the reading column
+     instead of scrolling sideways. On narrow (mobile) screens the scale never
+     drops below FIT_MIN_MOBILE, so extreme equations stay legible and fall back
+     to smooth sideways scrolling inside their own box only if still too wide. */
+  var FIT_MIN_MOBILE = 0.64;
+  var FIT_MOBILE_MQ = "(max-width: 699px)";
+  function eqAvail(block) {
+    var st = window.getComputedStyle(block);
+    return block.clientWidth - (parseFloat(st.paddingLeft) || 0) - (parseFloat(st.paddingRight) || 0);
+  }
+  function eqNeed(k) { return k.scrollWidth; }
+  function fitEquation(block) {
+    var k = block.querySelector(".katex-display > .katex") || block.querySelector(".katex");
+    if (!k) return;
+    k.style.fontSize = "";
+    block.classList.remove("eq-fitted", "eq-scroll");
+    block.removeAttribute("data-fit-scale");
+    var avail = eqAvail(block);
+    if (avail <= 0) return; /* not laid out / hidden */
+    var need = eqNeed(k);
+    if (need <= avail + 1) { block.classList.add("eq-fitted"); return; }
+    var base = parseFloat(window.getComputedStyle(k).fontSize);
+    if (!base) return;
+    var scale = avail / need;
+    if (window.matchMedia(FIT_MOBILE_MQ).matches && scale < FIT_MIN_MOBILE) {
+      k.style.fontSize = (base * FIT_MIN_MOBILE).toFixed(3) + "px";
+      block.setAttribute("data-fit-scale", FIT_MIN_MOBILE.toFixed(3));
+      block.classList.add(block.scrollWidth <= block.clientWidth + 1 ? "eq-fitted" : "eq-scroll");
+      return;
+    }
+    for (var i = 0; i < 6; i++) {
+      k.style.fontSize = (base * scale).toFixed(3) + "px";
+      need = eqNeed(k);
+      if (need <= avail) break;
+      scale *= (avail - 1) / need;
+    }
+    block.setAttribute("data-fit-scale", scale.toFixed(3));
+    block.classList.add(block.scrollWidth <= block.clientWidth + 1 ? "eq-fitted" : "eq-scroll");
+  }
+  function fitAllEquations() {
+    var blocks = document.querySelectorAll(".equation");
+    for (var i = 0; i < blocks.length; i++) fitEquation(blocks[i]);
+  }
+  var fitRaf = null, fitLate = null;
+  function scheduleFit(laterMs) {
+    if (fitRaf) cancelAnimationFrame(fitRaf);
+    fitRaf = requestAnimationFrame(function () { fitRaf = null; fitAllEquations(); });
+    if (laterMs) { clearTimeout(fitLate); fitLate = setTimeout(fitAllEquations, laterMs); }
+  }
+  var fitResizeTimer = null;
+  window.addEventListener("resize", function () {
+    clearTimeout(fitResizeTimer);
+    fitResizeTimer = setTimeout(function () { scheduleFit(0); }, 120);
+  });
+  window.addEventListener("orientationchange", function () { scheduleFit(250); });
+
   /* ---------- theme ---------- */
   var themeBtns = document.querySelectorAll("[data-theme-set]");
   function setTheme(t) {
@@ -42,6 +100,7 @@
     root.setAttribute("data-size", String(n));
     store.set("st-reader-size", String(n));
     closePop();
+    scheduleFit(0);
   }
   function curSize() { var n = parseInt(root.getAttribute("data-size"), 10); return isNaN(n) ? 1 : n; }
   document.querySelectorAll("[data-size-step]").forEach(function (b) {
@@ -65,6 +124,8 @@
   var savedToc = store.get("st-reader-toc");
   setToc(narrow() ? false : savedToc !== "0");
   tocToggle.addEventListener("click", function () { setToc(!body.classList.contains("toc-open")); });
+  tocToggle.addEventListener("click", function () { scheduleFit(360); });
+  if (scrim) scrim.addEventListener("click", function () { scheduleFit(360); });
   if (scrim) scrim.addEventListener("click", function () { setToc(false); });
   document.querySelectorAll(".toc a").forEach(function (a) {
     a.addEventListener("click", function () { if (narrow()) setToc(false); });
@@ -204,6 +265,9 @@
 
   function init() {
     renderMath();
+    fitAllEquations();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fitAllEquations(); });
+    window.addEventListener("load", function () { fitAllEquations(); });
     onScroll();
     openTargetNotes();
     document.documentElement.dataset.readerReady = "1";
