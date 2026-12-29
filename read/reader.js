@@ -128,7 +128,19 @@
   if (scrim) scrim.addEventListener("click", function () { scheduleFit(360); });
   if (scrim) scrim.addEventListener("click", function () { setToc(false); });
   document.querySelectorAll(".toc a").forEach(function (a) {
-    a.addEventListener("click", function () { if (narrow()) setToc(false); });
+    a.addEventListener("click", function (e) {
+      if (narrow()) setToc(false);
+      var href = a.getAttribute("href") || "";
+      if (href.charAt(0) === "#") {
+        var el = document.getElementById(decodeURIComponent(href.slice(1)));
+        if (el && Math.abs(el.getBoundingClientRect().top) > 3000) {
+          e.preventDefault();
+          history.pushState(null, "", href);
+          el.scrollIntoView({ behavior: "instant", block: "start" });
+          onScroll();
+        }
+      }
+    });
   });
   window.addEventListener("resize", function () { if (scrim) scrim.hidden = !(body.classList.contains("toc-open") && narrow()); });
 
@@ -263,10 +275,21 @@
   }
   window.addEventListener("hashchange", openTargetNotes);
 
+  function jumpToHash() {
+    var h = location.hash;
+    if (!h || h.length < 2) return;
+    var el = document.getElementById(decodeURIComponent(h.slice(1)));
+    if (el) {
+      el.scrollIntoView({ behavior: "instant", block: "start" });
+      onScroll();
+    }
+  }
+
   function init() {
     renderMath();
     fitAllEquations();
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fitAllEquations(); });
+    jumpToHash();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fitAllEquations(); jumpToHash(); });
     window.addEventListener("load", function () { fitAllEquations(); });
     onScroll();
     openTargetNotes();

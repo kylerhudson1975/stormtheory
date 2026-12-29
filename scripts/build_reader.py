@@ -620,6 +620,25 @@ def main():
     ap.add_argument("--docx", help="master .docx (not needed for --book further-derivations)")
     ap.add_argument("--book", default="deterministic-cage")
     a = ap.parse_args()
+    if a.book == "storm-theory":
+        from build_reader_st import build_st, BODY_DOCX, COMPANION_DIR
+        b, path = build_st(a.book)
+        ctx = b.ctx
+        stats = {
+            "sources": [BODY_DOCX, COMPANION_DIR],
+            "sections": len(b.sections),
+            "section_slugs": [s["slug"] for s in b.sections],
+            "subsections_in_toc": sum(len(s["headings"]) for s in b.sections),
+            "math_total": ctx.math_inline + ctx.math_display,
+            "math_inline": ctx.math_inline,
+            "math_display": ctx.math_display,
+            "tables": b.stats.get("tables", 0),
+            "footnote_refs": ctx.fn_refs,
+            "taxonomy_links": b.stats.get("taxonomy_links", 0),
+            "output": path,
+        }
+        print(json.dumps(stats, indent=1, ensure_ascii=False))
+        return
     if a.book == "further-derivations":
         from build_reader_fd import build_fd, FD_SOURCES, SRC
         b, path = build_fd(a.book)
