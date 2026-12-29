@@ -315,8 +315,9 @@ def para_blocks(p, ctx):
         elif n == "oMathPara":
             flush_p()
             br_run = 0
-            inner = "".join(math_span(om, True, ctx) for om in k.findall(M + "oMath"))
-            blocks.append(("eq", '<div class="equation">' + inner + "</div>", "", False))
+            inner = math_span(k, True, ctx)
+            if inner:
+                blocks.append(("eq", '<div class="equation">' + inner + "</div>", "", False))
     flush_p()
 
     out = []

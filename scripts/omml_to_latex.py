@@ -25,10 +25,18 @@ SYMBOLS = {
     "\u2273": r"\gtrsim ", "\u2299": r"\odot ", "\u22ef": r"\cdots ", "\u25a1": r"\square ",
     "\u27e8": r"\langle ", "\u27e9": r"\rangle ", "\u2061": "", "\u2009": r"\,", "\u2003": r"\quad ",
     "\u2002": r"\;",
+    "ϰ": r"\varkappa ", "ϱ": r"\varrho ", "ϵ": r"\epsilon ", "‖": r"\| ", "†": r"\dagger ",
+    "…": r"\dots ", "↑": r"\uparrow ", "↓": r"\downarrow ", "↔": r"\leftrightarrow ",
+    "↗": r"\nearrow ", "↘": r"\searrow ", "↛": r"\nrightarrow ", "↦": r"\mapsto ", "⇏": r"\nRightarrow ",
+    "∀": r"\forall ", "∃": r"\exists ", "∅": r"\emptyset ", "∈": r"\in ", "∉": r"\notin ",
+    "∖": r"\setminus ", "∘": r"\circ ", "√": r"\surd ", "∧": r"\wedge ", "∩": r"\cap ", "∪": r"\cup ",
+    "≢": r"\not\equiv ", "≺": r"\prec ", "⊂": r"\subset ", "⊄": r"\not\subset ",
+    "⊕": r"\oplus ", "⊗": r"\otimes ", "⋙": r"\ggg ", "◻": r"\square ",
+    "⟶": r"\longrightarrow ", "⟹": r"\Longrightarrow ", "⟺": r"\Longleftrightarrow ",
 }
 FUNCS = {"exp", "log", "ln", "sin", "cos", "tan", "lim", "max", "min", "det"}
 DELIM = {"(": "(", ")": ")", "[": "[", "]": "]", "{": r"\{", "}": r"\}", "|": "|",
-         "‖": r"\|", "⟨": r"\langle ", "〉": r"\rangle ", "": "."}
+         "‖": r"\|", "⟨": r"\langle ", "⟩": r"\rangle ", "〈": r"\langle ", "〉": r"\rangle ", "": "."}
 
 unknown = set()
 
@@ -118,14 +126,14 @@ def run_props(r):
     return upright, script, bi, bold, nor
 
 def nor_text(t):
-    """A normal-text (m:nor) math run -> \\text{...}, keeping edge spaces."""
+    """A normal-text (m:nor) math run -> \text{...}, preserving edge spaces inside \text."""
     if not t.strip("\u2009 \u00a0"):
-        return r"\," if "\u2009" in t else " "
+        return r"\," if "\u2009" in t else r"\ "
     lead = " " if t[:1].isspace() else ""
     trail = " " if t[-1:].isspace() else ""
-    core = t.strip().replace("\u2009", " ")
+    core = t.strip().replace("\u2009", " ").replace("\u00a0", " ")
     core = core.replace("\\", r"\textbackslash ").replace("{", r"\{").replace("}", r"\}")
-    return lead + r"\text{" + core + "}" + trail
+    return r"\text{" + lead + core + trail + "}"
 
 def children(el):
     return "".join(conv(k) for k in el if ln(k) not in ("ctrlPr",) and not ln(k).endswith("Pr"))
@@ -133,10 +141,147 @@ def children(el):
 def grp(el):
     return "{" + children(el) + "}"
 
+def _collapse_blank_rows(rows):
+    """Drop leading/trailing blank rows and collapse internal blank spacer rows into gap flags."""
+    kept = []
+    gaps = []  # gaps[i] is True if >=1 blank row preceded kept[i]
+    saw_blank = False
+    for r in rows:
+        is_blank = (not r.strip()) if isinstance(r, str) else all(not c.strip() for c in r)
+        if is_blank:
+            if kept:
+                saw_blank = True
+        else:
+            kept.append(r)
+            gaps.append(saw_blank)
+            saw_blank = False
+    return kept, gaps
+
+def _join_rows(row_strs, gaps, gap_vspace="0.85em"):
+    out = []
+    for i, rs in enumerate(row_strs):
+        if i > 0:
+            out.append(r" \\[" + gap_vspace + "] " if gaps[i] else r" \\ ")
+        out.append(rs)
+    return "".join(out)
+
+def _matrix_col_aligns(el, ncols):
+    aligns = []
+    mpr = el.find(M + "mPr")
+    if mpr is not None:
+        mcs = mpr.find(M + "mcs")
+        if mcs is not None:
+            for mc in mcs.findall(M + "mc"):
+                mcpr = mc.find(M + "mcPr")
+                cnt = 1
+                jc = "c"
+                if mcpr is not None:
+                    c_el = mcpr.find(M + "count")
+                    if c_el is not None and c_el.get(M + "val"):
+                        try:
+                            cnt = int(c_el.get(M + "val"))
+                        except ValueError:
+                            cnt = 1
+                    j_el = mcpr.find(M + "mcJc")
+                    if j_el is not None and j_el.get(M + "val"):
+                        jc = {"left": "l", "center": "c", "right": "r"}.get(j_el.get(M + "val"), "c")
+                aligns.extend([jc] * cnt)
+    while len(aligns) < ncols:
+        aligns.append("c")
+    return aligns[:ncols]
+
+def conv_matrix(el):
+    raw_rows = [[children(c).strip() for c in r.findall(M + "e")] for r in el.findall(M + "mr")]
+    if not raw_rows:
+        return ""
+    parent = el.getparent()
+    gparent = parent.getparent() if parent is not None else None
+    in_delim = (parent is not None and ln(parent) == "e" and gparent is not None and ln(gparent) == "d")
+    if in_delim:
+        body = r" \\ ".join(" & ".join(r) for r in raw_rows)
+        return r"\begin{matrix} " + body + r" \end{matrix}"
+
+    rows, gaps = _collapse_blank_rows(raw_rows)
+    if not rows:
+        return ""
+    ncols = max(len(r) for r in rows)
+    rows = [r + [""] * (ncols - len(r)) for r in rows]
+    aligns = _matrix_col_aligns(el, ncols)
+
+    if len(rows) == 1 and ncols == 1:
+        return rows[0][0]
+
+    if ncols == 1:
+        jc = aligns[0]
+        if jc == "c":
+            body = _join_rows([r[0] for r in rows], gaps)
+            return r"\begin{gathered} " + body + r" \end{gathered}"
+        if jc == "l":
+            body = _join_rows(["& " + r[0] for r in rows], gaps)
+            return r"\begin{aligned} " + body + r" \end{aligned}"
+        body = _join_rows([r[0] for r in rows], gaps)
+        return r"\begin{aligned} " + body + r" \end{aligned}"
+
+    if ncols == 2 and aligns == ["r", "l"]:
+        body = _join_rows([r[0] + " & " + r[1] for r in rows], gaps)
+        return r"\begin{aligned} " + body + r" \end{aligned}"
+
+    # General multi-column undelimited matrix: preserve exact column alignments
+    def fmt_cell(c):
+        if c and any(tok in c for tok in (r"\frac", r"\sum", r"\int")):
+            return r"\displaystyle " + c
+        return c
+
+    body = _join_rows([" & ".join(fmt_cell(c) for c in r) for r in rows], gaps)
+    return r"\begin{array}{" + "".join(aligns) + "} " + body + r" \end{array}"
+
 def conv(el):
     name = ln(el)
-    if name in ("oMath", "oMathPara", "e", "num", "den", "sub", "sup", "deg", "lim", "fName"):
+    if name == "oMathPara":
+        parts = [conv(k).strip() for k in el if ln(k) == "oMath"]
+        parts = [p for p in parts if p]
+        if not parts:
+            return ""
+        if len(parts) == 1:
+            return parts[0]
+        return r"\begin{gathered} " + r" \\ ".join(parts) + r" \end{gathered}"
+    if name in ("oMath", "e", "num", "den", "sub", "sup", "deg", "lim", "fName", "hyperlink"):
         return children(el)
+    if name == "eqArr":
+        raw_rows = [children(r).strip() for r in el.findall(M + "e")]
+        rows, gaps = _collapse_blank_rows(raw_rows)
+        if not rows:
+            return ""
+        if len(rows) == 1:
+            return rows[0]
+        body = _join_rows(rows, gaps)
+        env = "aligned" if any("&" in r for r in rows) else "gathered"
+        return r"\begin{" + env + "} " + body + r" \end{" + env + "}"
+    if name == "m":
+        return conv_matrix(el)
+    if name == "groupChr":
+        pr = el.find(M + "groupChrPr")
+        ch = "⏟"
+        pos = "bot"
+        if pr is not None:
+            c = pr.find(M + "chr")
+            if c is not None and c.get(M + "val"):
+                ch = c.get(M + "val")
+            p = pr.find(M + "pos")
+            if p is not None and p.get(M + "val"):
+                pos = p.get(M + "val")
+        body = children(el.find(M + "e"))
+        if pos == "top" or ch in ("⏞", "\u23de"):
+            return r"\overbrace{" + body + "}"
+        return r"\underbrace{" + body + "}"
+    if name == "phant":
+        pr = el.find(M + "phantPr")
+        if pr is not None:
+            sh = pr.find(M + "show")
+            if sh is not None and sh.get(M + "val") in ("0", "false"):
+                return ""
+        e = el.find(M + "e")
+        return children(e) if e is not None else ""
     if name == "r":
         t = ""
         for k in el:
@@ -213,13 +358,20 @@ def conv(el):
         return s + " " + children(el.find(M + "e"))
     if name == "limLow":
         base = children(el.find(M + "e")).replace("\u2061", "").strip()
-        lim = children(el.find(M + "lim"))
+        lim = children(el.find(M + "lim")).strip()
         if base in ("\\lim", "lim"):
             base = r"\lim"
-        return base + "_{" + lim + "} "
+        if base in (r"\lim", r"\max", r"\min", r"\sup", r"\inf") or base.startswith((r"\underbrace{", r"\overbrace{")):
+            return base + "_{" + lim + "} "
+        return r"\underset{" + lim + "}{" + base + "} "
     if name == "limUpp":
         base = children(el.find(M + "e")).replace("\u2061", "").strip()
-        return base + "^{" + children(el.find(M + "lim")) + "} "
+        lim = children(el.find(M + "lim")).strip()
+        if base.startswith((r"\overbrace{", r"\underbrace{")):
+            return base + "^{" + lim + "} "
+        if base in (r"\to", r"\longrightarrow"):
+            return r"\xrightarrow{" + lim + "} "
+        return r"\overset{" + lim + "}{" + base + "} "
     if name == "acc":
         pr = el.find(M + "accPr")
         ch = "̂"
